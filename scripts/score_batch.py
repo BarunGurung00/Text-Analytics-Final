@@ -14,14 +14,20 @@ from transformers import pipeline
 
 BASE = Path(__file__).resolve().parents[1]
 RAW = BASE / "data" / "raw" / "news_raw.jl"
+MERGED = BASE / "data" / "processed" / "news_raw.csv"
 OUT = BASE / "data" / "processed" / "news_scored.csv"
 BATCH = 32
 CHECKPOINT = 2000
 
 
 def load_raw():
-    rows = [json.loads(line) for line in RAW.open(encoding="utf8")]
-    df = pd.DataFrame(rows)
+    if MERGED.exists():
+        df = pd.read_csv(MERGED, parse_dates=["published"])
+        df["headline"] = df["clean_headline"]
+    else:
+        rows = [json.loads(line) for line in RAW.open(encoding="utf8")]
+        df = pd.DataFrame(rows)
+        df["headline"] = df["headline"]
     df["published"] = pd.to_datetime(df["published"], errors="coerce", utc=True)
     df = df.dropna(subset=["published", "headline"]).reset_index(drop=True)
     df["key"] = df["url"].fillna("") + "|" + df["headline"].str.lower().str.strip()
