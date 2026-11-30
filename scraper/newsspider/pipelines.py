@@ -9,11 +9,13 @@ import json
 import os
 import re
 from datetime import datetime, timezone
+from pathlib import Path
 
 from scrapy.exceptions import DropItem
 
-STATE_DIR = os.path.join("data", "state")
-STATE_FILE = os.path.join(STATE_DIR, "last_seen.json")
+BASE_DIR = Path(__file__).resolve().parents[2]
+STATE_DIR = BASE_DIR / "data" / "state"
+STATE_FILE = STATE_DIR / "last_seen.json"
 DAILY_CAP = 100
 
 
@@ -78,7 +80,7 @@ class DedupeCapPipeline:
         self.state["last_run"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         self.state["total_seen"] = len(self.seen)
 
-        tmp = STATE_FILE + ".tmp"
+        tmp = str(STATE_FILE) + ".tmp"
         with open(tmp, "w", encoding="utf8") as fh:
             json.dump(self.state, fh)
         os.replace(tmp, STATE_FILE)      # atomic: never a half-written state file

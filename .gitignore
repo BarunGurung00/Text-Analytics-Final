@@ -18,3 +18,4 @@ out/
 
 # temp writes
 *.tmp
+data/state/jobdir/

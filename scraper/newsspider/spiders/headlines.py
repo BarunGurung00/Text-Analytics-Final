@@ -1,74 +1,81 @@
-"""Headline spider.
+"""Headline spider - going-forward collection.
 
-Pulls per-ticker news from Google News RSS, which aggregates CNBC, Reuters,
-Yahoo, Seeking Alpha and the rest into a single, scrapable feed per query.
-RSS is used rather than raw HTML because it is stable, allowed, and carries
-title + publication date + source + link in one document.
+Google News RSS disallows /rss/search in its robots.txt, so this spider uses
+publisher feeds that are published for syndication. Those feeds are market-wide
+rather than per-ticker, so each article is attributed to a ticker by matching the
+company name in the headline.
+
+Feeds are polled daily (or hourly); the dedupe pipeline keyed on
+data/state/last_seen.json guarantees an article is only ever stored once, which
+is what makes repeated runs cheap.
 
 Usage:
-    scrapy crawl headlines                      # last 2 days, all tickers
-    scrapy crawl headlines -a days=14           # backfill two weeks
-    scrapy crawl headlines -a tickers=NVDA,AMD  # subset
+    scrapy crawl headlines                 # all feeds, last 2 days
+    scrapy crawl headlines -a days=7       # ignore anything older than 7 days
 """
+import re
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import quote_plus
 
 import scrapy
 
 from newsspider.items import NewsItem
 
-# ticker -> search phrase used against Google News
-TICKERS = {
-    "NVDA": "NVIDIA",
-    "AMD": "AMD",
-    "AVGO": "Broadcom",
-    "MU": "Micron",
-    "TSM": "TSMC",
-    "INTC": "Intel",
+FEEDS = {
+    "CNBC": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "MarketWatch": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+    "SeekingAlpha": "https://seekingalpha.com/market_currents.xml",
+    "WSJ": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
 }
 
-FEED = "https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
+# word boundaries so "MU" does not match "must" and "INTC" not "intact"
+PATTERNS = {
+    "NVDA": re.compile(r"\b(nvidia|nvda)\b", re.I),
+    "AMD": re.compile(r"\b(amd|advanced micro devices)\b", re.I),
+    "AVGO": re.compile(r"\b(broadcom|avgo)\b", re.I),
+    "MU": re.compile(r"\b(micron|mu)\b", re.I),
+    "TSM": re.compile(r"\b(tsmc|taiwan semiconductor)\b", re.I),
+    "INTC": re.compile(r"\b(intel|intc)\b", re.I),
+}
+
+
+def attribute_ticker(title: str):
+    """Return the first ticker mentioned in the headline, or None."""
+    for ticker, pattern in PATTERNS.items():
+        if pattern.search(title):
+            return ticker
+    return None
 
 
 class HeadlinesSpider(scrapy.Spider):
     name = "headlines"
-    allowed_domains = ["news.google.com"]
+    allowed_domains = ["cnbc.com", "dowjones.io", "seekingalpha.com", "a.dj.com"]
 
-    def __init__(self, days: int = 2, tickers: str | None = None, *args, **kwargs):
+    def __init__(self, days: int = 2, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.days = int(days)
         self.cutoff = datetime.now(timezone.utc) - timedelta(days=self.days)
+        self.unmatched = 0
 
-        wanted = [t.strip().upper() for t in tickers.split(",")] if tickers else list(TICKERS)
-        unknown = [t for t in wanted if t not in TICKERS]
-        if unknown:
-            raise ValueError(f"unknown tickers: {unknown}")
-        self.tickers = wanted
-
-    def start_requests(self):
-        for ticker in self.tickers:
-            query = quote_plus(f"{TICKERS[ticker]} stock when:{self.days}d")
+    async def start(self):
+        for source, url in FEEDS.items():
             yield scrapy.Request(
-                FEED.format(q=query),
+                url,
                 callback=self.parse_feed,
-                cb_kwargs={"ticker": ticker},
+                cb_kwargs={"source": source},
                 dont_filter=True,
             )
 
-    def parse_feed(self, response, ticker):
-        items = response.xpath("//item")
-        self.logger.info("%s: %d items in feed", ticker, len(items))
+    def parse_feed(self, response, source):
+        nodes = response.xpath("//item")
+        self.logger.info("%s: %d items", source, len(nodes))
 
-        for node in items:
+        for node in nodes:
             title = (node.xpath("./title/text()").get() or "").strip()
             link = (node.xpath("./link/text()").get() or "").strip()
             pub = (node.xpath("./pubDate/text()").get() or "").strip()
-
-            # Google News appends " - Publisher" to every title; split it off.
-            source = ""
-            if " - " in title:
-                title, source = title.rsplit(" - ", 1)
+            if not title or not link:
+                continue
 
             try:
                 published = parsedate_to_datetime(pub)
@@ -79,11 +86,16 @@ class HeadlinesSpider(scrapy.Spider):
             if published < self.cutoff:
                 continue
 
+            ticker = attribute_ticker(title)
+            if not ticker:
+                self.unmatched += 1
+                continue
+
             yield NewsItem(
                 ticker=ticker,
-                headline=title.strip(),
+                headline=title,
                 published=published.astimezone(timezone.utc).isoformat(timespec="seconds"),
-                source=source.strip(),
+                source=source,
                 url=link,
-                query=f"{TICKERS[ticker]} stock",
+                query=source,
             )
