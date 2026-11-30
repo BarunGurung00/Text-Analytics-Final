@@ -1,0 +1,19 @@
+# scraping
+scrapy>=2.11
+beautifulsoup4>=4.12
+lxml>=5.0
+requests>=2.31
+python-dotenv>=1.0
+
+# data
+pandas>=2.2
+numpy>=1.26
+
+# nlp
+transformers>=4.40
+torch>=2.2
+
+# finance + models
+yfinance>=0.2.40
+statsmodels>=0.14
+scikit-learn>=1.4
