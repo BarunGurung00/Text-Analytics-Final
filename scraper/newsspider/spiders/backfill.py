@@ -50,7 +50,7 @@ class BackfillSpider(scrapy.Spider):
     }
 
     def __init__(self, start="2024-12-01", end=None, tickers=None, split=False,
-                 *args, **kwargs):
+                 window_days=7, *args, **kwargs):
         super().__init__(*args, **kwargs)
 
         self.start_dt = datetime.strptime(start, "%Y-%m-%d").replace(tzinfo=timezone.utc)
@@ -71,6 +71,7 @@ class BackfillSpider(scrapy.Spider):
         # default we accept the 250-record cap and use wide windows instead of
         # splitting, which would multiply the request count.
         self.split = str(split).lower() in ("1", "true", "yes")
+        self.window_days = int(window_days)
 
         if self.end_dt <= self.start_dt:
             raise ValueError("end must be after start")
@@ -80,8 +81,16 @@ class BackfillSpider(scrapy.Spider):
             yield req
 
     def start_requests(self):
-        for ticker in self.tickers:
-            yield self._request(ticker, self.start_dt, self.end_dt)
+        # One request per ticker per window: the API caps a response at 250
+        # records, so a single request for a whole year would return only a
+        # sliver of it.
+        lo = self.start_dt
+        step = timedelta(days=self.window_days)
+        while lo < self.end_dt:
+            hi = min(lo + step, self.end_dt)
+            for ticker in self.tickers:
+                yield self._request(ticker, lo, hi)
+            lo = hi
 
     def _request(self, ticker, lo, hi):
         query = f'{TICKERS[ticker]} sourcelang:english'
