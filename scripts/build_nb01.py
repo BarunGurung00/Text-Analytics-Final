@@ -39,6 +39,11 @@ A2_URL = "https://raw.githubusercontent.com/BarunGurung00/Text-Analytics-A2/main
 
 rows = [json.loads(line) for line in RAW.open(encoding="utf8")] if RAW.exists() else []
 raw = pd.DataFrame(rows)
+
+# Standalone fallback: no raw jsonl, but the merged corpus is already on disk.
+if raw.empty and OUT.exists():
+    raw = pd.read_csv(OUT, parse_dates=["published"])
+    print(f"[fallback] raw scrape absent, using {OUT}")
 print("scraped rows:", f"{len(raw):,}")
 if len(raw):
     raw["published"] = pd.to_datetime(raw["published"], errors="coerce", utc=True)
