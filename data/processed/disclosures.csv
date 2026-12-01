@@ -1,0 +1,1621 @@
+ticker,action,txn_date,amount_low,amount_high,asset,member,state_district,filed,amount_mid,lag_days
+,sell,2026-11-24,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-11-29,8000.5,5
+LRCX,buy,2026-11-24,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-11-29,8000.5,5
+,sell,2026-11-24,1001,15000,Procter & Gamble Company (PG) [ST],David J. Taylor,OH02,2026-11-29,8000.5,5
+ACLLY,sell,2026-11-10,1001,15000,JT ACCELLERON INDS U/ADR,Kevin Hern,OK01,2026-11-24,8000.5,14
+AMP,sell,2026-10-29,1001,15000,"Ameriprise Financial, Inc. Common",Robert For Onder,MO03,2026-11-24,8000.5,26
+CMCSA,sell,2026-10-29,1001,15000,Comcast Corporation - Class A,Robert For Onder,MO03,2026-11-24,8000.5,26
+GEHCV,sell,2026-10-29,1001,15000,GE HealthCare Technologies Inc.,Robert For Onder,MO03,2026-11-24,8000.5,26
+,sell,2026-10-29,1001,15000,HP Inc. Common Stock (HPQ) [ST],Robert For Onder,MO03,2026-11-24,8000.5,26
+MDT,sell,2026-10-29,1001,15000,Medtronic plc. Ordinary Shares,Robert For Onder,MO03,2026-11-24,8000.5,26
+,sell,2026-10-29,1001,15000,US Bancorp Del DEPOSITARY SH S G,Robert For Onder,MO03,2026-11-24,8000.5,26
+VZ,sell,2026-10-29,1001,15000,Verizon Communications Inc.,Robert For Onder,MO03,2026-11-24,8000.5,26
+,sell,2026-10-29,1001,15000,Walt Disney Company (DIS) [ST],Robert For Onder,MO03,2026-11-24,8000.5,26
+ABT,buy,2026-09-08,1001,15000,SP Abbott Laboratories Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,76
+ACN,buy,2026-02-13,1001,15000,SP Accenture plc Class A Ordinary Shares,Harriet Hageman,WY00,2026-11-23,8000.5,283
+ACN,buy,2026-02-13,1001,15000,SP Accenture plc Class A Ordinary Shares,Harriet Hageman,WY00,2026-11-23,8000.5,283
+ACN,buy,2026-01-21,1001,15000,SP Accenture plc Class A Ordinary Shares,Harriet Hageman,WY00,2026-11-23,8000.5,306
+ACN,buy,2026-01-21,1001,15000,SP Accenture plc Class A Ordinary Shares,Harriet Hageman,WY00,2026-11-23,8000.5,306
+,sell,2026-10-14,1001,15000,"SP Advanced Micro Devices, Inc. (AMD)",Harriet Hageman,WY00,2026-11-23,8000.5,40
+APD,sell,2026-10-14,1001,15000,"SP Air Products and Chemicals, Inc.",Harriet Hageman,WY00,2026-11-23,8000.5,40
+APD,buy,2026-04-29,1001,15000,"SP Air Products and Chemicals, Inc.",Harriet Hageman,WY00,2026-11-23,8000.5,208
+ABNB,buy,2026-04-29,1001,15000,"SP Airbnb, Inc. - Class A Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,208
+ABNB,sell,2026-07-02,1001,15000,"SP Airbnb, Inc. - Class A Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,144
+ABNB,buy,2026-02-24,1001,15000,"SP Airbnb, Inc. - Class A Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,272
+GOOG,buy,2026-07-02,1001,15000,SP Alphabet Inc. - Class C Capital Stock,Harriet Hageman,WY00,2026-11-23,8000.5,144
+,buy,2026-06-01,1001,15000,"SP AMETEK, Inc. (AME) [ST]",Harriet Hageman,WY00,2026-11-23,8000.5,175
+ASML,buy,2026-03-31,1001,15000,SP ASML Holding N.V. - New York,Harriet Hageman,WY00,2026-11-23,8000.5,237
+AZN,buy,2026-03-31,1001,15000,SP AstraZeneca PLC - American,Harriet Hageman,WY00,2026-11-23,8000.5,237
+,buy,2026-04-29,1001,15000,SP AT&T Inc. (T) [ST],Harriet Hageman,WY00,2026-11-23,8000.5,208
+AVGO,buy,2026-07-02,1001,15000,SP Broadcom Inc. - Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,144
+,buy,2026-04-29,1001,15000,SP Charles Schwab Corporation (SCHW),Harriet Hageman,WY00,2026-11-23,8000.5,208
+CVX,buy,2026-04-29,1001,15000,SP Chevron Corporation Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,208
+,buy,2026-04-29,1001,15000,"SP Citigroup, Inc. Common Stock (C)",Harriet Hageman,WY00,2026-11-23,8000.5,208
+,buy,2026-04-21,1001,15000,"SP Citigroup, Inc. Common Stock (C)",Harriet Hageman,WY00,2026-11-23,8000.5,216
+COST,buy,2026-01-14,1001,15000,SP Costco Wholesale Corporation -,Harriet Hageman,WY00,2026-11-23,8000.5,313
+CRWD,sell,2026-10-14,1001,15000,"SP CrowdStrike Holdings, Inc. - Class A",Harriet Hageman,WY00,2026-11-23,8000.5,40
+CCI,buy,2026-04-29,1001,15000,SP Crown Castle Inc. Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,208
+FANG,sell,2026-07-02,1001,15000,"SP Diamondback Energy, Inc. - Common",Harriet Hageman,WY00,2026-11-23,8000.5,144
+EME,buy,2026-06-01,1001,15000,"SP EMCOR Group, Inc. Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,175
+,sell,2026-10-20,1001,15000,SP Flex Ltd. - Ordinary Shares (FLEX),Harriet Hageman,WY00,2026-11-23,8000.5,34
+,buy,2026-04-29,1001,15000,SP Flex Ltd. - Ordinary Shares (FLEX),Harriet Hageman,WY00,2026-11-23,8000.5,208
+,buy,2026-04-21,1001,15000,SP Flex Ltd. - Ordinary Shares (FLEX),Harriet Hageman,WY00,2026-11-23,8000.5,216
+GNRC,sell,2026-06-01,1001,15000,SP Generac Holdlings Inc. Common,Harriet Hageman,WY00,2026-11-23,8000.5,175
+GIS,buy,2026-08-27,1001,15000,"SP General Mills, Inc. Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,88
+GIS,buy,2026-05-06,1001,15000,"SP General Mills, Inc. Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,201
+GIS,buy,2026-08-26,1001,15000,"SP General Mills, Inc. Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,89
+,buy,2026-04-29,1001,15000,"SP Home Depot, Inc. (HD) [ST]",Harriet Hageman,WY00,2026-11-23,8000.5,208
+ISRG,buy,2026-09-16,1001,15000,"SP Intuitive Surgical, Inc. - Common",Harriet Hageman,WY00,2026-11-23,8000.5,68
+KLAC,buy,2026-04-21,1001,15000,SP KLA Corporation - Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,216
+LOW,buy,2026-04-29,1001,15000,"SP Lowe's Companies, Inc. Common",Harriet Hageman,WY00,2026-11-23,8000.5,208
+LYB,sell,2026-10-14,1001,15000,SP LyondellBasell Industries NV,Harriet Hageman,WY00,2026-11-23,8000.5,40
+,buy,2026-08-27,1001,15000,SP Marsh Common Stock (MRSH) [ST],Harriet Hageman,WY00,2026-11-23,8000.5,88
+,buy,2026-08-26,1001,15000,SP Marsh Common Stock (MRSH) [ST],Harriet Hageman,WY00,2026-11-23,8000.5,89
+MRVL,buy,2026-09-16,1001,15000,"SP Marvell Technology, Inc. - Common",Harriet Hageman,WY00,2026-11-23,8000.5,68
+MCD,buy,2026-08-27,1001,15000,SP McDonald's Corporation Common,Harriet Hageman,WY00,2026-11-23,8000.5,88
+MCD,buy,2026-08-27,1001,15000,SP McDonald's Corporation Common,Harriet Hageman,WY00,2026-11-23,8000.5,88
+MCD,buy,2026-08-26,1001,15000,SP McDonald's Corporation Common,Harriet Hageman,WY00,2026-11-23,8000.5,89
+MU,buy,2026-07-02,1001,15000,"SP Micron Technology, Inc. - Common",Harriet Hageman,WY00,2026-11-23,8000.5,144
+MSFT,buy,2026-04-29,1001,15000,SP Microsoft Corporation - Common,Harriet Hageman,WY00,2026-11-23,8000.5,208
+,buy,2026-04-29,1001,15000,"SP Nike, Inc. Common Stock (NKE) [ST]",Harriet Hageman,WY00,2026-11-23,8000.5,208
+NVDA,buy,2026-04-29,1001,15000,SP NVIDIA Corporation - Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,208
+ORCL,buy,2026-04-29,1001,15000,SP Oracle Corporation Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,208
+PLTR,buy,2026-03-31,1001,15000,SP Palantir Technologies Inc. - Class A,Harriet Hageman,WY00,2026-11-23,8000.5,237
+,sell,2026-10-14,1001,15000,"SP Palo Alto Networks, Inc. (PANW) [ST]",Harriet Hageman,WY00,2026-11-23,8000.5,40
+,buy,2026-04-29,1001,15000,"SP Pepsico, Inc. (PEP) [ST]",Harriet Hageman,WY00,2026-11-23,8000.5,208
+,buy,2026-04-29,1001,15000,"SP Pfizer, Inc. Common Stock (PFE) [ST]",Harriet Hageman,WY00,2026-11-23,8000.5,208
+,buy,2026-04-29,1001,15000,SP Procter & Gamble Company (PG) [ST],Harriet Hageman,WY00,2026-11-23,8000.5,208
+,buy,2026-02-17,1001,15000,SP Procter & Gamble Company (PG) [ST],Harriet Hageman,WY00,2026-11-23,8000.5,279
+,buy,2026-02-17,1001,15000,SP Procter & Gamble Company (PG) [ST],Harriet Hageman,WY00,2026-11-23,8000.5,279
+,buy,2026-02-13,1001,15000,SP Procter & Gamble Company (PG) [ST],Harriet Hageman,WY00,2026-11-23,8000.5,283
+,buy,2026-08-26,1001,15000,"SP Prologis, Inc. Common Stock (PLD)",Harriet Hageman,WY00,2026-11-23,8000.5,89
+,buy,2026-05-18,1001,15000,"SP Prologis, Inc. Common Stock (PLD)",Harriet Hageman,WY00,2026-11-23,8000.5,189
+,buy,2026-08-27,1001,15000,"SP Prologis, Inc. Common Stock (PLD)",Harriet Hageman,WY00,2026-11-23,8000.5,88
+,buy,2026-04-29,1001,15000,SP Public Storage Common Stock (PSA),Harriet Hageman,WY00,2026-11-23,8000.5,208
+R,buy,2026-06-01,1001,15000,"SP Ryder System, Inc. Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,175
+NOW,buy,2026-10-20,1001,15000,"SP ServiceNow, Inc. Common Stock",Harriet Hageman,WY00,2026-11-23,8000.5,34
+SHOP,buy,2026-09-16,1001,15000,SP Shopify Inc. - Class A Subordinate,Harriet Hageman,WY00,2026-11-23,8000.5,68
+SNOW,sell,2026-10-14,1001,15000,SP Snowflake Inc. Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,40
+SNOW,buy,2026-04-26,1001,15000,SP Snowflake Inc. Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,211
+,buy,2026-04-29,1001,15000,SP Southern Company (SO) [ST],Harriet Hageman,WY00,2026-11-23,8000.5,208
+TSM,buy,2026-03-31,1001,15000,SP Taiwan Semiconductor,Harriet Hageman,WY00,2026-11-23,8000.5,237
+TSM,buy,2026-07-02,1001,15000,SP Taiwan Semiconductor,Harriet Hageman,WY00,2026-11-23,8000.5,144
+TGT,buy,2026-04-29,1001,15000,SP Target Corporation Common Stock,Harriet Hageman,WY00,2026-11-23,8000.5,208
+,buy,2026-03-31,1001,15000,"SP Tesla, Inc. - Common Stock (TSLA)",Harriet Hageman,WY00,2026-11-23,8000.5,237
+TXN,buy,2026-10-14,1001,15000,SP Texas Instruments Incorporated -,Harriet Hageman,WY00,2026-11-23,8000.5,40
+UBER,sell,2026-07-02,1001,15000,"SP Uber Technologies, Inc. Common",Harriet Hageman,WY00,2026-11-23,8000.5,144
+UNP,buy,2026-04-29,1001,15000,SP Union Pacific Corporation Common,Harriet Hageman,WY00,2026-11-23,8000.5,208
+UPS,buy,2026-02-13,1001,15000,"SP United Parcel Service, Inc. Common",Harriet Hageman,WY00,2026-11-23,8000.5,283
+VZ,buy,2026-04-29,1001,15000,SP Verizon Communications Inc.,Harriet Hageman,WY00,2026-11-23,8000.5,208
+WM,buy,2026-02-17,1001,15000,"SP Waste Management, Inc. Common",Harriet Hageman,WY00,2026-11-23,8000.5,279
+WM,buy,2026-01-21,1001,15000,"SP Waste Management, Inc. Common",Harriet Hageman,WY00,2026-11-23,8000.5,306
+WM,buy,2026-01-21,1001,15000,"SP Waste Management, Inc. Common",Harriet Hageman,WY00,2026-11-23,8000.5,306
+WM,buy,2026-02-13,1001,15000,"SP Waste Management, Inc. Common",Harriet Hageman,WY00,2026-11-23,8000.5,283
+,sell,2026-06-01,1001,15000,SP Xylem Inc. Common Stock New (XYL),Harriet Hageman,WY00,2026-11-23,8000.5,175
+,buy,2026-11-16,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-11-21,8000.5,5
+WBD,sell,2026-10-07,1001,15000,"Warner Bros. Discovery, Inc. - Series",Thomas H. Kean,NJ07,2026-11-19,8000.5,43
+WBD,sell,2026-10-07,1001,15000,"SP Warner Bros. Discovery, Inc. - Series",Thomas H. Kean,NJ07,2026-11-19,8000.5,43
+WBD,sell,2026-10-07,1001,15000,"Warner Bros. Discovery, Inc. - Series",Steve Cohen,TN09,2026-11-18,8000.5,42
+MSFT,buy,2026-11-04,1001,15000,Microsoft Corporation - Common,Michael Rulli,OH06,2026-11-18,8000.5,14
+,sell,2026-11-05,1001,15000,"Tapestry, Inc. Common Stock (TPR)",Terri A. Sewell,AL07,2026-11-18,8000.5,13
+ADSK,sell,2026-10-02,1001,15000,"Autodesk, Inc. - Common Stock",Byron Donalds,FL19,2026-11-16,8000.5,45
+ADSK,sell,2026-10-02,1001,15000,"SP Autodesk, Inc. - Common Stock",Byron Donalds,FL19,2026-11-16,8000.5,45
+IBKR,buy,2026-10-02,1001,15000,"SP Interactive Brokers Group, Inc. -",Byron Donalds,FL19,2026-11-16,8000.5,45
+IBKR,buy,2026-10-02,1001,15000,"Interactive Brokers Group, Inc. -",Byron Donalds,FL19,2026-11-16,8000.5,45
+,sell,2026-10-02,1001,15000,"SP Netflix, Inc. - Common Stock (NFLX)",Byron Donalds,FL19,2026-11-16,8000.5,45
+,sell,2026-10-02,1001,15000,"Netflix, Inc. - Common Stock (NFLX)",Byron Donalds,FL19,2026-11-16,8000.5,45
+ZTS,sell,2026-10-02,1001,15000,SP Zoetis Inc. Class A Common Stock,Byron Donalds,FL19,2026-11-16,8000.5,45
+ZTS,sell,2026-10-02,1001,15000,Zoetis Inc. Class A Common Stock,Byron Donalds,FL19,2026-11-16,8000.5,45
+JBGS,sell,2026-11-09,1001,15000,JBG SMITH Properties Common,James French Hill,AR02,2026-11-13,8000.5,4
+,buy,2026-10-07,1001,15000,SP Allocate Alpha Fund II LP [OT],Scott H. Peters,CA50,2026-11-13,8000.5,37
+,buy,2026-10-01,1001,15000,SP Allocate Premier Access Fund [OT],Scott H. Peters,CA50,2026-11-13,8000.5,43
+,buy,2026-10-28,1001,15000,JT Black Belt Energy Gas Dist Ala Gas,Suzan K. DelBene,WA01,2026-11-13,8000.5,16
+,buy,2026-10-30,1001,15000,JT Black Belt Energy Gas Dist Ala Gas,Suzan K. DelBene,WA01,2026-11-13,8000.5,14
+,buy,2026-10-26,1001,15000,JT Tarrant CNTY Tex Cultural Ed Facs,Suzan K. DelBene,WA01,2026-11-13,8000.5,18
+DDOG,buy,2026-10-22,1001,15000,"Datadog, Inc. - Class A Common",Jonathan Jackson,IL01,2026-11-13,8000.5,22
+,buy,2026-10-12,1001,15000,"SP Estee Lauder Companies, Inc. (EL)",Jonathan Jackson,IL01,2026-11-13,8000.5,32
+SPHR,sell,2026-10-12,1001,15000,SP Sphere Entertainment Co. Class A,Jonathan Jackson,IL01,2026-11-13,8000.5,32
+GOOGL,buy,2026-11-03,1001,15000,Alphabet Inc. - Class A Common,David J. Taylor,OH02,2026-11-12,8000.5,9
+GOOGL,buy,2026-11-03,1001,15000,Alphabet Inc. - Class A Common,David J. Taylor,OH02,2026-11-12,8000.5,9
+,sell,2026-11-03,1001,15000,Amgen Inc. - Common Stock (AMGN),David J. Taylor,OH02,2026-11-12,8000.5,9
+,sell,2026-11-03,1001,15000,Amgen Inc. - Common Stock (AMGN),David J. Taylor,OH02,2026-11-12,8000.5,9
+,buy,2026-11-03,1001,15000,AT&T Inc. (T) [ST],David J. Taylor,OH02,2026-11-12,8000.5,9
+,buy,2026-11-03,1001,15000,AT&T Inc. (T) [ST],David J. Taylor,OH02,2026-11-12,8000.5,9
+AVGO,buy,2026-11-05,1001,15000,Broadcom Inc. - Common Stock,David J. Taylor,OH02,2026-11-12,8000.5,7
+ETN,buy,2026-11-03,1001,15000,"Eaton Corporation, PLC Ordinary",David J. Taylor,OH02,2026-11-12,8000.5,9
+ETN,buy,2026-11-03,1001,15000,"Eaton Corporation, PLC Ordinary",David J. Taylor,OH02,2026-11-12,8000.5,9
+LLY,sell,2026-11-03,1001,15000,Eli Lilly and Company Common Stock,David J. Taylor,OH02,2026-11-12,8000.5,9
+LLY,sell,2026-11-03,1001,15000,Eli Lilly and Company Common Stock,David J. Taylor,OH02,2026-11-12,8000.5,9
+,sell,2026-11-05,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-11-12,8000.5,7
+IBP,buy,2026-11-03,1001,15000,"Installed Building Products, Inc.",David J. Taylor,OH02,2026-11-12,8000.5,9
+,sell,2026-11-03,1001,15000,Kroger Company (KR) [ST],David J. Taylor,OH02,2026-11-12,8000.5,9
+,sell,2026-11-03,1001,15000,Kroger Company (KR) [ST],David J. Taylor,OH02,2026-11-12,8000.5,9
+LRCX,buy,2026-11-05,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-11-12,8000.5,7
+,sell,2026-11-05,1001,15000,Procter & Gamble Company (PG) [ST],David J. Taylor,OH02,2026-11-12,8000.5,7
+,sell,2026-11-03,1001,15000,Visa Inc. (V) [ST],David J. Taylor,OH02,2026-11-12,8000.5,9
+,sell,2026-11-03,1001,15000,Visa Inc. (V) [ST],David J. Taylor,OH02,2026-11-12,8000.5,9
+,buy,2026-10-01,1001,15000,Coca-Cola Company (KO) [ST],Lloyd Doggett,TX37,2026-11-11,8000.5,41
+ARE,buy,2026-10-20,1001,15000,"Alexandria Real Estate Equities,",Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+,buy,2026-10-20,1001,15000,Alliant Energy Corporation (LNT),Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+APP,sell,2026-10-20,1001,15000,Applovin Corporation - Class A,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+ARGX,buy,2026-10-15,1001,15000,argenx SE - American Depositary,Gilbert Cisneros,CA31,2026-11-10,8000.5,26
+ARGX,buy,2026-10-27,1001,15000,argenx SE - American Depositary,Gilbert Cisneros,CA31,2026-11-10,8000.5,14
+BNS,buy,2026-10-09,1001,15000,Bank Nova Scotia Halifax Pfd 3,Gilbert Cisneros,CA31,2026-11-10,8000.5,32
+,sell,2026-10-13,1001,15000,BNP PARIBAS ORD (BNPQF) [ST],Gilbert Cisneros,CA31,2026-11-10,8000.5,28
+BBIO,buy,2026-10-27,1001,15000,"BridgeBio Pharma, Inc. - Common",Gilbert Cisneros,CA31,2026-11-10,8000.5,14
+BBIO,buy,2026-11-02,1001,15000,"BridgeBio Pharma, Inc. - Common",Gilbert Cisneros,CA31,2026-11-10,8000.5,8
+CF,buy,2026-10-20,1001,15000,"CF Industries Holdings, Inc.",Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+CMG,sell,2026-10-20,1001,15000,"Chipotle Mexican Grill, Inc.",Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+,sell,2026-10-21,1001,15000,Ciena Corporation (CIEN) [ST],Gilbert Cisneros,CA31,2026-11-10,8000.5,20
+CINF,sell,2026-10-20,1001,15000,Cincinnati Financial Corporation -,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+CSCO,buy,2026-10-20,1001,15000,"Cisco Systems, Inc. - Common",Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+CMS,buy,2026-10-20,1001,15000,CMS Energy Corporation Common,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+CMCSA,buy,2026-10-20,1001,15000,Comcast Corporation - Class A,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+EIX,buy,2026-10-20,1001,15000,Edison International Common,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+LLY,buy,2026-10-20,1001,15000,Eli Lilly and Company Common,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+,sell,2026-10-13,1001,15000,ENGIE SA ORD (ENGQF) [ST],Gilbert Cisneros,CA31,2026-11-10,8000.5,28
+FIS,buy,2026-10-20,1001,15000,Fidelity National Information,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+FOXA,buy,2026-10-20,1001,15000,Fox Corporation - Class A Common,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+GIS,sell,2026-10-20,1001,15000,"General Mills, Inc. Common Stock",Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+PODD,buy,2026-10-20,1001,15000,Insulet Corporation - Common,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+LNTH,sell,2026-10-15,1001,15000,"Lantheus Holdings, Inc. - Common",Gilbert Cisneros,CA31,2026-11-10,8000.5,26
+LITE,buy,2026-10-20,1001,15000,Lumentum Holdings Inc. -,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+MTSI,buy,2026-10-27,1001,15000,MACOM Technology Solutions,Gilbert Cisneros,CA31,2026-11-10,8000.5,14
+META,buy,2026-10-09,1001,15000,"Meta Platforms, Inc. - Class A",Gilbert Cisneros,CA31,2026-11-10,8000.5,32
+MRNA,buy,2026-10-20,1001,15000,"Moderna, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+MRAAF,buy,2026-10-08,1001,15000,Murata Manufacturing Ordinary,Gilbert Cisneros,CA31,2026-11-10,8000.5,33
+,buy,2026-10-20,1001,15000,Norwegian Cruise Line Holdings,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+ON,buy,2026-10-14,1001,15000,ON Semiconductor Corporation -,Gilbert Cisneros,CA31,2026-11-10,8000.5,27
+NOW,buy,2026-10-21,1001,15000,"ServiceNow, Inc. Common Stock",Gilbert Cisneros,CA31,2026-11-10,8000.5,20
+,buy,2026-10-14,1001,15000,SONY GROUP CORP (SNEJF) [ST],Gilbert Cisneros,CA31,2026-11-10,8000.5,27
+SARO,buy,2026-10-14,1001,15000,"StandardAero, Inc. Common Stock",Gilbert Cisneros,CA31,2026-11-10,8000.5,27
+TXRH,buy,2026-10-16,1001,15000,"Texas Roadhouse, Inc. - Common",Gilbert Cisneros,CA31,2026-11-10,8000.5,25
+CPB,sell,2026-10-20,1001,15000,The Campbell's Company -,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+,buy,2026-10-14,1001,15000,"The Cooper Companies, Inc. (COO)",Gilbert Cisneros,CA31,2026-11-10,8000.5,27
+TTD,sell,2026-10-20,1001,15000,"The Trade Desk, Inc. - Class A",Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+TKO,sell,2026-10-06,1001,15000,"TKO Group Holdings, Inc. Class A",Gilbert Cisneros,CA31,2026-11-10,8000.5,35
+TOELF,sell,2026-10-30,1001,15000,Tokyo Electron Ltd Ordinary,Gilbert Cisneros,CA31,2026-11-10,8000.5,11
+UBER,sell,2026-10-20,1001,15000,"Uber Technologies, Inc. Common",Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+WBD,sell,2026-10-07,1001,15000,"Warner Bros. Discovery, Inc. -",Gilbert Cisneros,CA31,2026-11-10,8000.5,34
+WFC,buy,2026-10-20,1001,15000,Wells Fargo & Company Common,Gilbert Cisneros,CA31,2026-11-10,8000.5,21
+WBD,sell,2026-10-07,1001,15000,"JT Warner Bros. Discovery, Inc. - Series",Julie Johnson,TX32,2026-11-10,8000.5,34
+WBD,sell,2026-10-07,1001,15000,"JT Warner Bros. Discovery, Inc. - Series",David Kustoff,TN08,2026-11-09,8000.5,33
+WDC,sell,2026-10-15,1001,15000,SP Western Digital Corporation -,John J Mr McGuire,VA05,2026-11-06,8000.5,22
+CSCO,sell,2026-10-23,1001,15000,"Cisco Systems, Inc. - Common Stock",Maria Elvira Salazar,FL27,2026-11-05,8000.5,13
+NVDA,buy,2026-10-23,1001,15000,NVIDIA Corporation - Common Stock,Maria Elvira Salazar,FL27,2026-11-05,8000.5,13
+NVDA,buy,2026-10-23,1001,15000,NVIDIA Corporation - Common Stock,Maria Elvira Salazar,FL27,2026-11-05,8000.5,13
+,buy,2026-10-23,1001,15000,Procter & Gamble Company (PG) [ST],Maria Elvira Salazar,FL27,2026-11-05,8000.5,13
+,buy,2026-10-23,1001,15000,Procter & Gamble Company (PG) [ST],Maria Elvira Salazar,FL27,2026-11-05,8000.5,13
+AMAT,buy,2026-10-26,1001,15000,"JT Applied Materials, Inc. - Common",Josh Gottheimer,NJ05,2026-11-05,8000.5,10
+BHE,buy,2026-10-12,1001,15000,"JT Benchmark Electronics, Inc. Common",Josh Gottheimer,NJ05,2026-11-05,8000.5,24
+TLK,sell,2026-10-15,1001,15000,"JT PT Telekomunikasi Indonesia, Tbk",Josh Gottheimer,NJ05,2026-11-05,8000.5,21
+FMAO,buy,2026-10-20,1001,15000,"SP Farmers & Merchants Bancorp, Inc.",Robert E. Latta,OH05,2026-11-03,8000.5,14
+MU,buy,2026-09-24,1001,15000,"SP Micron Technology, Inc. - Common",John J Mr McGuire,VA05,2026-11-01,8000.5,38
+MU,buy,2026-09-25,1001,15000,"SP Micron Technology, Inc. - Common",John J Mr McGuire,VA05,2026-11-01,8000.5,37
+MU,buy,2026-10-01,1001,15000,"SP Micron Technology, Inc. - Common",John J Mr McGuire,VA05,2026-11-01,8000.5,31
+ESAB,buy,2026-09-29,1001,15000,ESAB Corporation Common Stock,Thomas H. Kean,NJ07,2026-10-30,8000.5,31
+TXN,buy,2026-09-17,1001,15000,Texas Instruments Incorporated -,Thomas H. Kean,NJ07,2026-10-30,8000.5,43
+,buy,2026-10-15,1001,15000,AT&T Inc. (T) [ST],David J. Taylor,OH02,2026-10-29,8000.5,14
+LRCX,buy,2026-10-15,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-10-29,8000.5,14
+MPC,sell,2026-10-15,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-10-29,8000.5,14
+MPC,sell,2026-10-15,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-10-29,8000.5,14
+,buy,2026-10-15,1001,15000,"Prologis, Inc. Common Stock (PLD)",David J. Taylor,OH02,2026-10-29,8000.5,14
+,buy,2026-10-15,1001,15000,"Prologis, Inc. Common Stock (PLD)",David J. Taylor,OH02,2026-10-29,8000.5,14
+RPM,buy,2026-10-15,1001,15000,RPM International Inc. Common,David J. Taylor,OH02,2026-10-29,8000.5,14
+,sell,2026-10-15,1001,15000,Visa Inc. (V) [ST],David J. Taylor,OH02,2026-10-29,8000.5,14
+,buy,2026-09-30,1001,15000,SP Oaktree Strategic Credit Fund Class S,Sheri Biggs,SC03,2026-10-27,8000.5,27
+XOM,sell,2026-10-14,1001,15000,ExxonMobil Holdings Corporation,Pete Sessions,TX17,2026-10-27,8000.5,13
+,sell,2026-10-22,1001,15000,"Home Depot, Inc. (HD) [ST]",Pete Sessions,TX17,2026-10-27,8000.5,5
+,sell,2026-10-01,1001,15000,Honeywell International Inc. (HON),Pete Sessions,TX17,2026-10-27,8000.5,26
+IBM,sell,2026-10-20,1001,15000,International Business Machines,Pete Sessions,TX17,2026-10-27,8000.5,7
+MCD,sell,2026-10-27,1001,15000,SP McDonald's Corporation Common,Pete Sessions,TX17,2026-10-27,8000.5,0
+,sell,2026-10-21,1001,15000,"Pepsico, Inc. (PEP) [ST]",Pete Sessions,TX17,2026-10-27,8000.5,6
+,sell,2026-10-08,1001,15000,Procter & Gamble Company (PG) [ST],Pete Sessions,TX17,2026-10-27,8000.5,19
+SOLS,sell,2026-10-21,1001,15000,Solstice Advanced Materials Inc. -,Pete Sessions,TX17,2026-10-27,8000.5,6
+,sell,2026-10-28,1001,15000,Walt Disney Company (DIS) [ST],Pete Sessions,TX17,2026-10-27,8000.5,-1
+NVDA,buy,2026-10-01,1001,15000,NVIDIA Corporation - Common Stock,Cleo Fields,LA06,2026-10-22,8000.5,21
+NVDA,buy,2026-10-01,1001,15000,NVIDIA Corporation - Common Stock,Cleo Fields,LA06,2026-10-22,8000.5,21
+NVDA,buy,2026-10-01,1001,15000,NVIDIA Corporation - Common Stock,Cleo Fields,LA06,2026-10-22,8000.5,21
+TSM,buy,2026-10-09,1001,15000,Taiwan Semiconductor,Cleo Fields,LA06,2026-10-22,8000.5,13
+WSBC,sell,2026-10-16,1001,15000,"WesBanco, Inc. - Common Stock",Michael Rulli,OH06,2026-10-19,8000.5,3
+TYG,sell,2026-09-04,1001,15000,SP Tortoise Energy Infrastructure,Jonathan Jackson,IL01,2026-10-19,8000.5,45
+,buy,2026-10-09,1001,15000,AT&T Inc. (T) [ST],David J. Taylor,OH02,2026-10-15,8000.5,6
+FITB,buy,2026-10-09,1001,15000,Fifth Third Bancorp - Common Stock,David J. Taylor,OH02,2026-10-15,8000.5,6
+,sell,2026-10-12,1001,15000,Procter & Gamble Company (PG) [ST],David J. Taylor,OH02,2026-10-15,8000.5,3
+RPM,buy,2026-10-09,1001,15000,RPM International Inc. Common,David J. Taylor,OH02,2026-10-15,8000.5,6
+BRK.B,buy,2026-09-18,1001,15000,Berkshire Hathaway Inc. New,Richard Dean Dr McCormick,GA06,2026-10-14,8000.5,26
+COST,sell,2026-09-18,1001,15000,SP Costco Wholesale Corporation -,Richard W. Allen,GA12,2026-10-14,8000.5,26
+,sell,2026-09-23,1001,15000,JT Chubb Limited Common Stock (CB),Kevin Hern,OK01,2026-10-13,8000.5,20
+,sell,2026-09-23,1001,15000,"JT Home Depot, Inc. (HD) [ST]",Kevin Hern,OK01,2026-10-13,8000.5,20
+,buy,2026-09-28,1001,15000,"SP Caterpillar, Inc. Common Stock (CAT)",Lisa McClain,MI09,2026-10-12,8000.5,14
+IBRX,buy,2026-09-30,1001,15000,"SP ImmunityBio, Inc. - Common Stock",Lisa McClain,MI09,2026-10-12,8000.5,12
+IBRX,buy,2026-09-28,1001,15000,"SP ImmunityBio, Inc. - Common Stock",Lisa McClain,MI09,2026-10-12,8000.5,14
+MSFT,buy,2026-09-30,1001,15000,SP Microsoft Corporation - Common,Lisa McClain,MI09,2026-10-12,8000.5,12
+,buy,2026-09-14,1001,15000,SP Novagold Resources Inc. (NG) [ST],Lisa McClain,MI09,2026-10-12,8000.5,28
+ABT,buy,2026-09-18,1001,15000,Abbott Laboratories Common Stock,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+AEIS,buy,2026-09-29,1001,15000,"Advanced Energy Industries, Inc. -",Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+ALKS,buy,2026-09-29,1001,15000,Alkermes plc - Ordinary Shares,Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+ALGM,buy,2026-09-29,1001,15000,"Allegro MicroSystems, Inc. - Common",Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+APP,buy,2026-09-18,1001,15000,Applovin Corporation - Class A,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+BCPC,buy,2026-09-17,1001,15000,Balchem Corporation - Common,Gilbert Cisneros,CA31,2026-10-12,8000.5,25
+CINF,buy,2026-09-18,1001,15000,Cincinnati Financial Corporation -,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+CYTK,buy,2026-09-29,1001,15000,"Cytokinetics, Incorporated - Common",Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+,sell,2026-09-18,1001,15000,Deckers Outdoor Corporation (DECK),Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+DPZ,sell,2026-09-18,1001,15000,Domino's Pizza Inc - Common Stock,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+EPAC,buy,2026-09-21,1001,15000,Enerpac Tool Group Corp. Common,Gilbert Cisneros,CA31,2026-10-12,8000.5,21
+FSS,buy,2026-09-21,1001,15000,Federal Signal Corporation Common,Gilbert Cisneros,CA31,2026-10-12,8000.5,21
+FIS,sell,2026-09-18,1001,15000,Fidelity National Information,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+GTES,buy,2026-09-29,1001,15000,Gates Industrial Corporation Ltd.,Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+GMED,buy,2026-09-03,1001,15000,"Globus Medical, Inc. Class A Common",Gilbert Cisneros,CA31,2026-10-12,8000.5,39
+MOG.A,buy,2026-09-17,1001,15000,Moog Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-10-12,8000.5,25
+NXPI,buy,2026-09-17,1001,15000,NXP Semiconductors N.V. - Common,Gilbert Cisneros,CA31,2026-10-12,8000.5,25
+OXM,sell,2026-09-29,1001,15000,"Oxford Industries, Inc. Common",Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+PRAX,buy,2026-09-29,1001,15000,"Praxis Precision Medicines, Inc. -",Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+STAG,buy,2026-09-17,1001,15000,"Stag Industrial, Inc. Common Stock",Gilbert Cisneros,CA31,2026-10-12,8000.5,25
+TSM,buy,2026-09-22,1001,15000,Taiwan Semiconductor,Gilbert Cisneros,CA31,2026-10-12,8000.5,20
+TNDM,buy,2026-09-29,1001,15000,"Tandem Diabetes Care, Inc. -",Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+COCO,buy,2026-09-17,1001,15000,"The Vita Coco Company, Inc. -",Gilbert Cisneros,CA31,2026-10-12,8000.5,25
+RARE,buy,2026-09-29,1001,15000,Ultragenyx Pharmaceutical Inc. -,Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+VZ,buy,2026-09-18,1001,15000,Verizon Communications Inc.,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+WDC,sell,2026-09-18,1001,15000,Western Digital Corporation -,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+WUXIF,buy,2026-09-18,1001,15000,WUXI APPTEC CO REG SHS H,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+YETI,buy,2026-09-29,1001,15000,"YETI Holdings, Inc. Common Stock",Gilbert Cisneros,CA31,2026-10-12,8000.5,13
+ZTS,buy,2026-09-18,1001,15000,Zoetis Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-10-12,8000.5,24
+ADI,buy,2026-10-08,1001,15000,"Analog Devices, Inc. - Common Stock",Rick Larsen,WA02,2026-10-12,8000.5,4
+FDX,sell,2026-10-08,1001,15000,FedEx Corporation Common Stock,Rick Larsen,WA02,2026-10-12,8000.5,4
+,sell,2026-10-08,1001,15000,"Home Depot, Inc. (HD) [ST]",Rick Larsen,WA02,2026-10-12,8000.5,4
+WSM,buy,2026-10-08,1001,15000,"Williams-Sonoma, Inc. Common",Rick Larsen,WA02,2026-10-12,8000.5,4
+BEP,sell,2026-09-24,1001,15000,Brookfield Renewable Partners L.P.,Maria Elvira Salazar,FL27,2026-10-07,8000.5,13
+CVX,buy,2026-09-02,1001,15000,Chevron Corporation Common Stock,Maria Elvira Salazar,FL27,2026-10-07,8000.5,35
+GLW,buy,2026-09-08,1001,15000,Corning Incorporated Common Stock,Maria Elvira Salazar,FL27,2026-10-07,8000.5,29
+GLW,buy,2026-09-08,1001,15000,Corning Incorporated Common Stock,Maria Elvira Salazar,FL27,2026-10-07,8000.5,29
+IBM,sell,2026-09-04,1001,15000,International Business Machines,Maria Elvira Salazar,FL27,2026-10-07,8000.5,33
+IBM,sell,2026-09-04,1001,15000,International Business Machines,Maria Elvira Salazar,FL27,2026-10-07,8000.5,33
+META,buy,2026-09-22,1001,15000,"Meta Platforms, Inc. - Class A",Maria Elvira Salazar,FL27,2026-10-07,8000.5,15
+META,buy,2026-09-22,1001,15000,"Meta Platforms, Inc. - Class A",Maria Elvira Salazar,FL27,2026-10-07,8000.5,15
+OKTA,buy,2026-09-04,1001,15000,"Okta, Inc. - Class A Common Stock",Maria Elvira Salazar,FL27,2026-10-07,8000.5,33
+OKTA,buy,2026-09-04,1001,15000,"Okta, Inc. - Class A Common Stock",Maria Elvira Salazar,FL27,2026-10-07,8000.5,33
+SNOW,buy,2026-09-04,1001,15000,Snowflake Inc. Common Stock,Maria Elvira Salazar,FL27,2026-10-07,8000.5,33
+AMAT,sell,2026-09-15,1001,15000,"JT Applied Materials, Inc. - Common",Josh Gottheimer,NJ05,2026-10-07,8000.5,22
+,buy,2026-09-17,1001,15000,"Home Depot, Inc. (HD) [ST]",Lloyd Doggett,TX37,2026-10-05,8000.5,18
+IBM,buy,2026-09-10,1001,15000,International Business Machines,Lloyd Doggett,TX37,2026-10-05,8000.5,25
+JNJ,buy,2026-09-08,1001,15000,Johnson & Johnson Common Stock,Lloyd Doggett,TX37,2026-10-05,8000.5,27
+PPG,buy,2026-09-11,1001,15000,"PPG Industries, Inc. Common Stock",Lloyd Doggett,TX37,2026-10-05,8000.5,24
+,buy,2026-09-03,1001,15000,"Goldman Sachs Group, Inc. (GS) [ST]",Michael Rulli,OH06,2026-10-02,8000.5,29
+,buy,2026-09-22,1001,15000,Amgen Inc. - Common Stock (AMGN),David J. Taylor,OH02,2026-10-01,8000.5,9
+,buy,2026-09-22,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-10-01,8000.5,9
+,buy,2026-09-22,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-10-01,8000.5,9
+MPC,sell,2026-09-22,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-10-01,8000.5,9
+MPC,sell,2026-09-22,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-10-01,8000.5,9
+GOOG,buy,2026-09-14,1001,15000,Alphabet Inc. - Class C Capital Stock,Cleo Fields,LA06,2026-10-01,8000.5,17
+,buy,2026-09-08,1001,15000,Apple Inc. - Common Stock (AAPL),Cleo Fields,LA06,2026-10-01,8000.5,23
+MSFT,buy,2026-09-10,1001,15000,Microsoft Corporation - Common,Cleo Fields,LA06,2026-10-01,8000.5,21
+MSFT,buy,2026-09-10,1001,15000,Microsoft Corporation - Common,Cleo Fields,LA06,2026-10-01,8000.5,21
+,buy,2026-09-14,1001,15000,"Netflix, Inc. - Common Stock (NFLX)",Cleo Fields,LA06,2026-10-01,8000.5,17
+,buy,2026-09-04,1001,15000,"Mercato Partners Traverse IV QP, LP",Max Miller,OH07,2026-09-27,8000.5,23
+BSX,sell,2026-09-03,1001,15000,DC Boston Scientific Corporation,Kevin Hern,OK01,2026-09-25,8000.5,22
+BSX,sell,2026-09-03,1001,15000,DC Boston Scientific Corporation,Kevin Hern,OK01,2026-09-25,8000.5,22
+BSX,sell,2026-09-03,1001,15000,DC Boston Scientific Corporation,Kevin Hern,OK01,2026-09-25,8000.5,22
+,buy,2026-08-31,1001,15000,JT Chubb Limited Common Stock (CB),Kevin Hern,OK01,2026-09-25,8000.5,25
+,buy,2026-08-31,1001,15000,JT Coca-Cola Company (KO) [ST],Kevin Hern,OK01,2026-09-25,8000.5,25
+CL,sell,2026-08-31,1001,15000,Colgate-Palmolive Company Common,Kevin Hern,OK01,2026-09-25,8000.5,25
+,sell,2026-09-08,1001,15000,DC Eaton Vance Corporation Eaton,Kevin Hern,OK01,2026-09-25,8000.5,17
+F,sell,2026-08-31,1001,15000,Ford Motor Company Common Stock,Kevin Hern,OK01,2026-09-25,8000.5,25
+,sell,2026-08-27,1001,15000,"Home Depot, Inc. (HD) [ST]",Kevin Hern,OK01,2026-09-25,8000.5,29
+IQV,sell,2026-09-08,1001,15000,"DC IQVIA Holdings, Inc. Common Stock",Kevin Hern,OK01,2026-09-25,8000.5,17
+IQV,sell,2026-09-03,1001,15000,"DC IQVIA Holdings, Inc. Common Stock",Kevin Hern,OK01,2026-09-25,8000.5,22
+NVO,sell,2026-09-10,1001,15000,Novo Nordisk A/S Common Stock,Kevin Hern,OK01,2026-09-25,8000.5,15
+,sell,2026-09-15,1001,15000,"TJX Companies, Inc. (TJX) [ST]",Kevin Hern,OK01,2026-09-25,8000.5,10
+,sell,2026-09-03,1001,15000,DC Virtus Artificial Intelligence &,Kevin Hern,OK01,2026-09-25,8000.5,22
+,sell,2026-09-03,1001,15000,DC Vuzix Corporation (VUZI) [ST],Kevin Hern,OK01,2026-09-25,8000.5,22
+,sell,2026-09-03,1001,15000,DC Vuzix Corporation (VUZI) [ST],Kevin Hern,OK01,2026-09-25,8000.5,22
+,buy,2026-08-31,1001,15000,SP ALPHAKEYS BLACKSTONE LIFE,Sheri Biggs,SC03,2026-09-22,8000.5,22
+,buy,2026-08-28,1001,15000,SP Apollo Debt Solutions BDC Class S,Sheri Biggs,SC03,2026-09-22,8000.5,25
+AVGO,buy,2026-08-12,1001,15000,SP Broadcom Inc. - Common Stock,Richard W. Allen,GA12,2026-09-22,8000.5,41
+TSM,buy,2026-08-12,1001,15000,SP Taiwan Semiconductor,Richard W. Allen,GA12,2026-09-22,8000.5,41
+,buy,2026-08-05,15001,50000,SP Smash Capital Fund II LP [OT],Scott H. Peters,CA50,2026-09-21,32500.5,47
+IBP,buy,2026-09-08,1001,15000,"Installed Building Products, Inc.",David J. Taylor,OH02,2026-09-17,8000.5,9
+,buy,2026-09-08,1001,15000,Procter & Gamble Company (PG),David J. Taylor,OH02,2026-09-17,8000.5,9
+ACN,buy,2026-08-26,1001,15000,Accenture plc Class A Ordinary,Scott Scott Franklin,FL18,2026-09-17,8000.5,22
+ACN,buy,2026-08-26,1001,15000,SP Accenture plc Class A Ordinary,Scott Scott Franklin,FL18,2026-09-17,8000.5,22
+LSYIX,buy,2026-08-26,1001,15000,SP Lord Abbett Short Duration High,Scott Scott Franklin,FL18,2026-09-17,8000.5,22
+MCD,buy,2026-08-26,1001,15000,SP McDonald's Corporation Common,Scott Scott Franklin,FL18,2026-09-17,8000.5,22
+NVO,buy,2026-08-26,1001,15000,Novo Nordisk A/S Common Stock,Scott Scott Franklin,FL18,2026-09-17,8000.5,22
+,buy,2026-08-26,1001,15000,"Pepsico, Inc. (PEP) [ST]",Scott Scott Franklin,FL18,2026-09-17,8000.5,22
+,buy,2026-08-26,1001,15000,"SP Pepsico, Inc. (PEP) [ST]",Scott Scott Franklin,FL18,2026-09-17,8000.5,22
+,buy,2026-08-12,1001,15000,"SP Netflix, Inc. - Common Stock (NFLX)",Byron Donalds,FL19,2026-09-15,8000.5,34
+,buy,2026-08-12,1001,15000,"Netflix, Inc. - Common Stock (NFLX)",Byron Donalds,FL19,2026-09-15,8000.5,34
+AMAT,buy,2026-08-06,1001,15000,"JT Applied Materials, Inc. - Common",Josh Gottheimer,NJ05,2026-09-14,8000.5,39
+,buy,2026-08-06,1001,15000,"JT Republic Services, Inc. Common",Josh Gottheimer,NJ05,2026-09-14,8000.5,39
+QSR,buy,2026-08-06,1001,15000,JT Restaurant Brands International Inc.,Josh Gottheimer,NJ05,2026-09-14,8000.5,39
+,buy,2026-08-10,1001,15000,Linde plc - Ordinary Shares (LIN),Thomas H. Kean,NJ07,2026-09-12,8000.5,33
+,buy,2026-08-21,1001,15000,"MasTec, Inc. Common Stock (MTZ)",Thomas H. Kean,NJ07,2026-09-12,8000.5,22
+AGIO,buy,2026-08-20,1001,15000,"Agios Pharmaceuticals, Inc. -",Gilbert Cisneros,CA31,2026-09-10,8000.5,21
+APH,buy,2026-08-18,1001,15000,Amphenol Corporation Common,Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+APG,buy,2026-08-04,1001,15000,APi Group Corporation Common,Gilbert Cisneros,CA31,2026-09-10,8000.5,37
+,buy,2026-08-20,1001,15000,"Artivion, Inc. Common Stock (AORT)",Gilbert Cisneros,CA31,2026-09-10,8000.5,21
+ATRC,buy,2026-08-20,1001,15000,"AtriCure, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-09-10,8000.5,21
+BSX,buy,2026-08-18,1001,15000,Boston Scientific Corporation,Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+,buy,2026-08-19,1001,15000,CarMax Inc (KMX) [ST],Gilbert Cisneros,CA31,2026-09-10,8000.5,22
+CDW,buy,2026-08-19,1001,15000,CDW Corporation - Common Stock,Gilbert Cisneros,CA31,2026-09-10,8000.5,22
+CECO,buy,2026-08-20,1001,15000,CECO Environmental Corp. -,Gilbert Cisneros,CA31,2026-09-10,8000.5,21
+,sell,2026-08-18,1001,15000,Coherent Corp. (COHR) [ST],Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+COIN,sell,2026-08-18,1001,15000,"Coinbase Global, Inc. - Class A",Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+CSGP,buy,2026-08-19,1001,15000,"CoStar Group, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-09-10,8000.5,22
+,buy,2026-08-07,1001,15000,"CrowdStrike Holdings, Inc. - Class A",Gilbert Cisneros,CA31,2026-09-10,8000.5,34
+EA,sell,2026-08-05,1001,15000,Electronic Arts Inc. - Common Stock,Gilbert Cisneros,CA31,2026-09-10,8000.5,36
+FSV,buy,2026-08-19,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-09-10,8000.5,22
+,buy,2026-08-18,1001,15000,GoDaddy Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+,buy,2026-08-26,1001,15000,"Goldman Sachs Group, Inc. (GS) [ST]",Gilbert Cisneros,CA31,2026-09-10,8000.5,15
+HMN,buy,2026-08-20,1001,15000,Horace Mann Educators Corporation,Gilbert Cisneros,CA31,2026-09-10,8000.5,21
+HLI,buy,2026-08-07,1001,15000,"Houlihan Lokey, Inc. Class A",Gilbert Cisneros,CA31,2026-09-10,8000.5,34
+PODD,buy,2026-08-18,1001,15000,Insulet Corporation - Common Stock,Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+IBM,buy,2026-08-18,1001,15000,International Business Machines,Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+,buy,2026-08-18,1001,15000,Intuit Inc. - Common Stock (INTU),Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+NEO,buy,2026-08-07,1001,15000,"NeoGenomics, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-09-10,8000.5,34
+,sell,2026-08-26,1001,15000,"Phreesia, Inc. Common Stock (PHR)",Gilbert Cisneros,CA31,2026-09-10,8000.5,15
+SHAK,buy,2026-08-11,1001,15000,"Shake Shack, Inc. Class A Common",Gilbert Cisneros,CA31,2026-09-10,8000.5,30
+SKHY,buy,2026-08-07,1001,15000,SK hynix Inc. - American Depositary,Gilbert Cisneros,CA31,2026-09-10,8000.5,34
+SNOW,buy,2026-08-07,1001,15000,Snowflake Inc. Common Stock,Gilbert Cisneros,CA31,2026-09-10,8000.5,34
+TTD,buy,2026-08-18,1001,15000,"The Trade Desk, Inc. - Class A",Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+TYL,buy,2026-08-18,1001,15000,"Tyler Technologies, Inc. Common",Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+,buy,2026-08-26,1001,15000,Walmart Inc. - Common Stock (WMT),Gilbert Cisneros,CA31,2026-09-10,8000.5,15
+WPM,buy,2026-08-26,1001,15000,Wheaton Precious Metals Corp,Gilbert Cisneros,CA31,2026-09-10,8000.5,15
+WDAY,buy,2026-08-18,1001,15000,"Workday, Inc. - Class A Common",Gilbert Cisneros,CA31,2026-09-10,8000.5,23
+BWXT,buy,2026-08-03,1001,15000,"DC BWX Technologies, Inc. Common",April McClain Delaney,MD06,2026-09-09,8000.5,37
+CHRW,buy,2026-08-14,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-09-09,8000.5,26
+CHRW,buy,2026-08-12,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-09-09,8000.5,28
+,buy,2026-08-05,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-09-09,8000.5,35
+ESE,buy,2026-08-24,1001,15000,DC ESCO Technologies Inc. Common,April McClain Delaney,MD06,2026-09-09,8000.5,16
+ESE,buy,2026-08-20,1001,15000,DC ESCO Technologies Inc. Common,April McClain Delaney,MD06,2026-09-09,8000.5,20
+ESE,buy,2026-08-19,1001,15000,DC ESCO Technologies Inc. Common,April McClain Delaney,MD06,2026-09-09,8000.5,21
+,buy,2026-08-18,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-09-09,8000.5,22
+,buy,2026-08-14,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-09-09,8000.5,26
+,buy,2026-08-03,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-09-09,8000.5,37
+FWONK,buy,2026-08-24,1001,15000,DC Liberty Media Corporation - Series C,April McClain Delaney,MD06,2026-09-09,8000.5,16
+LTH,buy,2026-08-24,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-09-09,8000.5,16
+LTH,buy,2026-08-06,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-09-09,8000.5,34
+LTH,buy,2026-08-07,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-09-09,8000.5,33
+MLM,buy,2026-08-19,1001,15000,"DC Martin Marietta Materials, Inc.",April McClain Delaney,MD06,2026-09-09,8000.5,21
+BRK.B,buy,2026-08-07,1001,15000,Berkshire Hathaway Inc. New,Maria Elvira Salazar,FL27,2026-09-09,8000.5,33
+MRNA,buy,2026-08-19,1001,15000,"Moderna, Inc. - Common Stock",Maria Elvira Salazar,FL27,2026-09-09,8000.5,21
+QCOM,sell,2026-08-19,1001,15000,QUALCOMM Incorporated -,Maria Elvira Salazar,FL27,2026-09-09,8000.5,21
+QCOM,sell,2026-08-12,1001,15000,QUALCOMM Incorporated -,Maria Elvira Salazar,FL27,2026-09-09,8000.5,28
+SPCX,buy,2026-08-12,1001,15000,Space Exploration Technologies Corp.,Maria Elvira Salazar,FL27,2026-09-09,8000.5,28
+SPCX,buy,2026-08-12,1001,15000,Space Exploration Technologies Corp.,Maria Elvira Salazar,FL27,2026-09-09,8000.5,28
+,buy,2026-08-17,1001,15000,Procter & Gamble Company (PG) [ST],Lloyd Doggett,TX37,2026-09-08,8000.5,22
+AEP,buy,2026-08-26,1001,15000,"American Electric Power Company,",David J. Taylor,OH02,2026-09-05,8000.5,10
+AEP,buy,2026-08-26,1001,15000,"American Electric Power Company,",David J. Taylor,OH02,2026-09-05,8000.5,10
+,sell,2026-08-26,1001,15000,Amgen Inc. - Common Stock (AMGN),David J. Taylor,OH02,2026-09-05,8000.5,10
+,sell,2026-08-26,1001,15000,Amgen Inc. - Common Stock (AMGN),David J. Taylor,OH02,2026-09-05,8000.5,10
+AVGO,buy,2026-08-26,1001,15000,Broadcom Inc. - Common Stock,David J. Taylor,OH02,2026-09-05,8000.5,10
+AVGO,buy,2026-08-26,1001,15000,Broadcom Inc. - Common Stock,David J. Taylor,OH02,2026-09-05,8000.5,10
+FITB,buy,2026-08-26,1001,15000,Fifth Third Bancorp - Common Stock,David J. Taylor,OH02,2026-09-05,8000.5,10
+MSFT,sell,2026-08-26,1001,15000,Microsoft Corporation - Common,David J. Taylor,OH02,2026-09-05,8000.5,10
+VRTX,sell,2026-08-26,1001,15000,Vertex Pharmaceuticals Incorporated,David J. Taylor,OH02,2026-09-05,8000.5,10
+ACN,buy,2026-07-17,1001,15000,Accenture plc Class A Ordinary Shares,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+,buy,2026-07-17,1001,15000,"Advanced Micro Devices, Inc. (AMD)",Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+AVAV,sell,2026-07-02,1001,15000,"AeroVironment, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-09-04,8000.5,64
+ABCB,buy,2026-07-10,1001,15000,Ameris Bancorp - Common Stock,Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+APP,buy,2026-07-17,1001,15000,Applovin Corporation - Class A,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+,buy,2026-07-16,1001,15000,"Artivion, Inc. Common Stock (AORT)",Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+BCPC,buy,2026-07-10,1001,15000,Balchem Corporation - Common,Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+BCRX,buy,2026-07-10,1001,15000,"BioCryst Pharmaceuticals, Inc. -",Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+COIN,buy,2026-07-17,1001,15000,"Coinbase Global, Inc. - Class A",Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+CMCSA,sell,2026-07-17,1001,15000,Comcast Corporation - Class A,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+COMP,buy,2026-07-16,1001,15000,"Compass, Inc. Class A Common Stock",Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+STZ,sell,2026-07-17,1001,15000,"Constellation Brands, Inc. Common",Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+CRDO,sell,2026-07-02,1001,15000,Credo Technology Group Holding Ltd,Gilbert Cisneros,CA31,2026-09-04,8000.5,64
+CRWD,buy,2026-07-17,1001,15000,"CrowdStrike Holdings, Inc. - Class A",Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+CSW,buy,2026-07-16,1001,15000,"CSW Industrials, Inc. Common Stock",Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+DCO,buy,2026-07-10,1001,15000,Ducommun Incorporated Common,Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+DD,sell,2026-07-17,1001,15000,"DuPont de Nemours, Inc. Common",Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+EPAC,buy,2026-07-10,1001,15000,Enerpac Tool Group Corp. Common,Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+EPAC,buy,2026-07-16,1001,15000,Enerpac Tool Group Corp. Common,Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+FDX,sell,2026-07-21,1001,15000,FedEx Corporation Common Stock,Gilbert Cisneros,CA31,2026-09-04,8000.5,45
+FERG,buy,2026-07-16,1001,15000,Ferguson Enterprises Inc. Common,Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+,buy,2026-07-21,1001,15000,"Glacier Bancorp, Inc. (GBCI) [ST]",Gilbert Cisneros,CA31,2026-09-04,8000.5,45
+HQY,buy,2026-07-10,1001,15000,"HealthEquity, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+HMN,buy,2026-07-10,1001,15000,Horace Mann Educators Corporation,Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+HLI,buy,2026-07-16,1001,15000,"Houlihan Lokey, Inc. Class A Common",Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+IRT,buy,2026-07-10,1001,15000,"Independence Realty Trust, Inc.",Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+IBM,sell,2026-07-17,1001,15000,International Business Machines,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+LITE,sell,2026-07-17,1001,15000,Lumentum Holdings Inc. - Common,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+MRVL,buy,2026-07-17,1001,15000,"Marvell Technology, Inc. - Common",Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+MTX,buy,2026-07-10,1001,15000,Minerals Technologies Inc. Common,Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+NHI,buy,2026-07-10,1001,15000,"National Health Investors, Inc.",Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+NVDA,buy,2026-07-17,1001,15000,NVIDIA Corporation - Common Stock,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+PLTR,buy,2026-07-17,1001,15000,Palantir Technologies Inc. - Class A,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+PSKY,sell,2026-07-17,1001,15000,Paramount Skydance Corporation -,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+PRAX,buy,2026-07-30,1001,15000,"Praxis Precision Medicines, Inc. -",Gilbert Cisneros,CA31,2026-09-04,8000.5,36
+,buy,2026-07-21,1001,15000,"SailPoint, Inc. - Common Stock (SAIL)",Gilbert Cisneros,CA31,2026-09-04,8000.5,45
+SKWD,buy,2026-07-16,1001,15000,"Skyward Specialty Insurance Group,",Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+SKWD,buy,2026-07-10,1001,15000,"Skyward Specialty Insurance Group,",Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+SF,buy,2026-07-10,1001,15000,Stifel Financial Corporation Common,Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+TTD,buy,2026-07-17,1001,15000,"The Trade Desk, Inc. - Class A",Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+COCO,buy,2026-07-10,1001,15000,"The Vita Coco Company, Inc. -",Gilbert Cisneros,CA31,2026-09-04,8000.5,56
+,buy,2026-07-16,1001,15000,"U.S. Physical Therapy, Inc. Common",Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+,buy,2026-07-16,1001,15000,"Vaxcyte, Inc. - Common Stock (PCVX)",Gilbert Cisneros,CA31,2026-09-04,8000.5,50
+WDC,buy,2026-07-17,1001,15000,Western Digital Corporation -,Gilbert Cisneros,CA31,2026-09-04,8000.5,49
+,sell,2026-08-12,1001,15000,Allstate Corporation (ALL) [ST],Michael Rulli,OH06,2026-09-02,8000.5,21
+,buy,2026-08-07,1001,15000,"Equinix, Inc. - Common Stock (EQIX)",Michael Rulli,OH06,2026-09-02,8000.5,26
+,buy,2026-08-13,1001,15000,Apple Inc. - Common Stock (AAPL),Cleo Fields,LA06,2026-09-02,8000.5,20
+NVDA,buy,2026-08-18,1001,15000,SP NVIDIA Corporation - Common Stock,John J Mr McGuire,VA05,2026-09-02,8000.5,15
+,sell,2026-08-05,1001,15000,Alcon Inc. Ordinary Shares (ALC),Kevin Hern,OK01,2026-09-01,8000.5,27
+BUD,sell,2026-08-18,1001,15000,Anheuser-Busch Inbev SA Sponsored,Kevin Hern,OK01,2026-09-01,8000.5,14
+,sell,2026-08-18,1001,15000,Biogen Inc. - Common Stock (BIIB),Kevin Hern,OK01,2026-09-01,8000.5,14
+,sell,2026-08-13,1001,15000,JT Boeing Company (BA) [ST],Kevin Hern,OK01,2026-09-01,8000.5,19
+CARR,sell,2026-08-14,1001,15000,JT Carrier Global Corporation Common,Kevin Hern,OK01,2026-09-01,8000.5,18
+CL,sell,2026-08-19,1001,15000,JT Colgate-Palmolive Company,Kevin Hern,OK01,2026-09-01,8000.5,13
+,sell,2026-08-13,1001,15000,"Gap, Inc. (GAP) [ST]",Kevin Hern,OK01,2026-09-01,8000.5,19
+HRL,sell,2026-08-13,1001,15000,Hormel Foods Corporation Common,Kevin Hern,OK01,2026-09-01,8000.5,19
+KMB,sell,2026-08-18,1001,15000,Kimberly-Clark Corporation -,Kevin Hern,OK01,2026-09-01,8000.5,14
+LOW,sell,2026-08-24,1001,15000,"JT Lowe's Companies, Inc. Common",Kevin Hern,OK01,2026-09-01,8000.5,8
+,sell,2026-08-24,1001,15000,JT Marsh Common Stock (MRSH) [ST],Kevin Hern,OK01,2026-09-01,8000.5,8
+OTIS,sell,2026-08-10,1001,15000,JT Otis Worldwide Corporation,Kevin Hern,OK01,2026-09-01,8000.5,22
+,sell,2026-08-05,1001,15000,JT Procter & Gamble Company (PG),Kevin Hern,OK01,2026-09-01,8000.5,27
+SOLS,sell,2026-08-05,1001,15000,JT Solstice Advanced Materials Inc. -,Kevin Hern,OK01,2026-09-01,8000.5,27
+,sell,2026-08-10,1001,15000,JT Veralto Corp Common Stock (VLTO),Kevin Hern,OK01,2026-09-01,8000.5,22
+,sell,2026-08-21,1001,15000,JT Veralto Corp Common Stock (VLTO),Kevin Hern,OK01,2026-09-01,8000.5,11
+WAT,sell,2026-08-13,1001,15000,JT Waters Corporation Common Stock,Kevin Hern,OK01,2026-09-01,8000.5,19
+AMAT,buy,2026-07-13,1001,15000,"Applied Materials, Inc. - Common",Jared Moskowitz,FL23,2026-08-27,8000.5,45
+,sell,2026-07-13,1001,15000,STERIS plc (STE) [ST],Jared Moskowitz,FL23,2026-08-27,8000.5,45
+ACN,sell,2026-08-11,1001,15000,SP Accenture plc Class A Ordinary,Kelly Louise Morrison,MN03,2026-08-25,8000.5,14
+ACN,sell,2026-08-11,1001,15000,Accenture plc Class A Ordinary,Kelly Louise Morrison,MN03,2026-08-25,8000.5,14
+MBGL,sell,2026-08-11,1001,15000,SP Mobility Global Inc. Common Stock,Kelly Louise Morrison,MN03,2026-08-25,8000.5,14
+MBGL,sell,2026-08-11,1001,15000,SP Mobility Global Inc. Common Stock,Kelly Louise Morrison,MN03,2026-08-25,8000.5,14
+MBGL,sell,2026-08-11,1001,15000,Mobility Global Inc. Common Stock,Kelly Louise Morrison,MN03,2026-08-25,8000.5,14
+SOLS,sell,2026-08-11,1001,15000,SP Solstice Advanced Materials Inc. -,Kelly Louise Morrison,MN03,2026-08-25,8000.5,14
+,buy,2026-08-11,1001,15000,Alphabet Inc Note Coupon,William R. Keating,MA09,2026-08-25,8000.5,14
+GOOGL,buy,2026-08-11,1001,15000,Alphabet Inc. - Class A Common,David J. Taylor,OH02,2026-08-20,8000.5,9
+GOOGL,buy,2026-08-11,1001,15000,Alphabet Inc. - Class A Common,David J. Taylor,OH02,2026-08-20,8000.5,9
+IBP,buy,2026-08-14,1001,15000,"Installed Building Products, Inc.",David J. Taylor,OH02,2026-08-20,8000.5,6
+,buy,2026-08-11,1001,15000,Procter & Gamble Company (PG) [ST],David J. Taylor,OH02,2026-08-20,8000.5,9
+,buy,2026-08-13,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-08-18,8000.5,5
+AMZN,buy,2026-07-08,1001,15000,"Amazon.com, Inc. - Common Stock",Thomas H. Kean,NJ07,2026-08-18,8000.5,41
+EQT,buy,2026-07-07,1001,15000,EQT Corporation Common Stock,Thomas H. Kean,NJ07,2026-08-18,8000.5,42
+ESAB,buy,2026-07-07,1001,15000,ESAB Corporation Common Stock,Thomas H. Kean,NJ07,2026-08-18,8000.5,42
+TOST,buy,2026-07-08,1001,15000,"Toast, Inc. Class A Common Stock",Thomas H. Kean,NJ07,2026-08-18,8000.5,41
+,buy,2026-07-14,1001,15000,"SP Advanced Micro Devices, Inc. (AMD)",Richard W. Allen,GA12,2026-08-18,8000.5,35
+AVGO,buy,2026-07-14,1001,15000,SP Broadcom Inc. - Common Stock,Richard W. Allen,GA12,2026-08-18,8000.5,35
+,buy,2026-07-22,15001,50000,"SP Valo Ventures GP II, LP [OT]",Scott H. Peters,CA50,2026-08-17,32500.5,26
+ABT,sell,2026-07-30,1001,15000,Abbott Laboratories Common Stock,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+APD,sell,2026-07-30,1001,15000,"Air Products and Chemicals, Inc.",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+AWK,sell,2026-07-30,1001,15000,"American Water Works Company, Inc.",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+ADI,sell,2026-07-30,1001,15000,"Analog Devices, Inc. - Common Stock",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+,sell,2026-07-30,1001,15000,Apple Inc. - Common Stock (AAPL),Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+ADP,sell,2026-07-30,1001,15000,"Automatic Data Processing, Inc. -",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+BRK.B,buy,2026-07-30,1001,15000,Berkshire Hathaway Inc. New,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+,sell,2026-07-30,1001,15000,"BlackRock, Inc. Common Stock (BLK)",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+CSCO,sell,2026-07-30,1001,15000,"Cisco Systems, Inc. - Common Stock",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+COST,sell,2026-07-30,1001,15000,Costco Wholesale Corporation -,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+EMR,sell,2026-07-30,1001,15000,Emerson Electric Company Common,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+,sell,2026-07-30,1001,15000,"Home Depot, Inc. (HD) [ST]",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+ITW,sell,2026-07-30,1001,15000,Illinois Tool Works Inc. Common,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+ICE,sell,2026-07-30,1001,15000,Intercontinental Exchange Inc.,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+JNJ,sell,2026-07-30,1001,15000,Johnson & Johnson Common Stock,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+LHX,sell,2026-07-30,1001,15000,"L3Harris Technologies, Inc. Common",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+MCD,sell,2026-07-30,1001,15000,McDonald's Corporation Common,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+MDT,sell,2026-07-30,1001,15000,Medtronic plc. Ordinary Shares,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+MSFT,sell,2026-07-30,1001,15000,Microsoft Corporation - Common,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+NEE,sell,2026-07-30,1001,15000,"NextEra Energy, Inc. Common Stock",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+,sell,2026-07-30,1001,15000,"Pepsico, Inc. (PEP) [ST]",Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+,sell,2026-07-30,1001,15000,Procter & Gamble Company (PG) [ST],Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+O,sell,2026-07-30,1001,15000,Realty Income Corporation Common,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+UNH,sell,2026-07-30,1001,15000,UnitedHealth Group Incorporated,Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+,sell,2026-07-30,1001,15000,Visa Inc. (V) [ST],Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+,sell,2026-07-30,1001,15000,Walmart Inc. - Common Stock (WMT),Richard Dean Dr McCormick,GA06,2026-08-14,8000.5,15
+ABNB,sell,2025-12-16,1001,15000,"SP Airbnb, Inc. - Class A Common Stock",Michael Patrick Guest,MS03,2026-08-14,8000.5,241
+CVX,sell,2025-12-16,1001,15000,SP Chevron Corporation Common Stock,Michael Patrick Guest,MS03,2026-08-14,8000.5,241
+ELF,sell,2025-12-16,1001,15000,"SP e.l.f. Beauty, Inc. Common Stock",Michael Patrick Guest,MS03,2026-08-14,8000.5,241
+,buy,2026-06-30,1001,15000,CAPITAL ONE FINL CORP NOTE,William R. Keating,MA09,2026-08-13,8000.5,44
+,sell,2025-07-28,1001,15000,Litecoin (LTC) [CT],Derek Tran,CA45,2026-08-13,8000.5,381
+OGN,sell,2026-08-05,1001,15000,2000166537 JT Organon & Co. Common Stock,Kevin Hern,OK01,2026-08-12,8000.5,7
+VSNT,sell,2026-08-05,1001,15000,"2000166538 JT Versant Media Group, Inc. - Class",Kevin Hern,OK01,2026-08-12,8000.5,7
+ABT,sell,2026-07-17,1001,15000,SP Abbott Laboratories Common Stock,Mike Kelly,PA16,2026-08-12,8000.5,26
+,sell,2026-07-17,1001,15000,SP Walt Disney Company (DIS) [ST],Mike Kelly,PA16,2026-08-12,8000.5,26
+CMCSA,sell,2026-08-05,1001,15000,JT Comcast Corporation - Class A,Kevin Hern,OK01,2026-08-10,8000.5,5
+,sell,2026-08-05,1001,15000,JT Diageo plc Common Stock (DEO) [ST],Kevin Hern,OK01,2026-08-10,8000.5,5
+,sell,2026-08-05,1001,15000,"JT Estee Lauder Companies, Inc. (EL)",Kevin Hern,OK01,2026-08-10,8000.5,5
+,sell,2026-08-05,1001,15000,JT Kenvue Inc. Common Stock (KVUE),Kevin Hern,OK01,2026-08-10,8000.5,5
+MDLZ,sell,2026-08-05,1001,15000,"JT Mondelez International, Inc. - Class A",Kevin Hern,OK01,2026-08-10,8000.5,5
+,sell,2026-08-05,1001,15000,JT Organon & Co. Common Stock (OGN),Kevin Hern,OK01,2026-08-10,8000.5,5
+VSNT,sell,2026-08-05,1001,15000,"JT Versant Media Group, Inc. - Class A",Kevin Hern,OK01,2026-08-10,8000.5,5
+AMAT,buy,2026-07-15,1001,15000,"SP Applied Materials, Inc. - Common",John J Mr McGuire,VA05,2026-08-10,8000.5,26
+,sell,2026-07-14,1001,15000,"SP BlackRock, Inc. Common Stock (BLK)",John J Mr McGuire,VA05,2026-08-10,8000.5,27
+,buy,2026-07-24,1001,15000,JT Alphabet Inc. - Depositary Shares,Josh Gottheimer,NJ05,2026-08-10,8000.5,17
+,buy,2026-07-23,1001,15000,JT Alphabet Inc. - Depositary Shares,Josh Gottheimer,NJ05,2026-08-10,8000.5,18
+,buy,2026-07-24,1001,15000,JT Alphabet Inc. - Depositary Shares,Josh Gottheimer,NJ05,2026-08-10,8000.5,17
+,sell,2026-07-17,1001,15000,"JT Chart Industries, Inc. (GTLS) [ST]",Josh Gottheimer,NJ05,2026-08-10,8000.5,24
+CRWD,buy,2026-07-15,1001,15000,"JT CrowdStrike Holdings, Inc. - Class A",Josh Gottheimer,NJ05,2026-08-10,8000.5,26
+CCI,sell,2026-07-23,1001,15000,JT Crown Castle Inc. Common Stock,Josh Gottheimer,NJ05,2026-08-10,8000.5,18
+,sell,2026-07-14,1001,15000,JT Fabrinet Ordinary Shares (FN) [ST],Josh Gottheimer,NJ05,2026-08-10,8000.5,27
+IBM,sell,2026-07-16,1001,15000,JT International Business Machines,Josh Gottheimer,NJ05,2026-08-10,8000.5,25
+MNST,buy,2026-07-17,1001,15000,JT Monster Beverage Corporation -,Josh Gottheimer,NJ05,2026-08-10,8000.5,24
+NICE,buy,2026-07-20,1001,15000,JT NICE Ltd - American Depositary,Josh Gottheimer,NJ05,2026-08-10,8000.5,21
+,buy,2026-07-16,1001,15000,"JT Palo Alto Networks, Inc. (PANW)",Josh Gottheimer,NJ05,2026-08-10,8000.5,25
+SAIL,buy,2026-07-20,1001,15000,"JT SailPoint Technologies Holdings, Inc.",Josh Gottheimer,NJ05,2026-08-10,8000.5,21
+GOOGL,buy,2026-06-29,1001,15000,Alphabet Inc. - Class A Common,Michael Rulli,OH06,2026-08-07,8000.5,39
+GOOGL,buy,2026-06-25,1001,15000,Alphabet Inc. - Class A Common,Michael Rulli,OH06,2026-08-07,8000.5,43
+GOOGL,sell,2025-07-03,1001,15000,Alphabet Inc. - Class A Common,Michael Rulli,OH06,2026-08-07,8000.5,400
+AMZN,sell,2025-07-03,1001,15000,"Amazon.com, Inc. - Common Stock",Michael Rulli,OH06,2026-08-07,8000.5,400
+AMZN,sell,2026-06-25,1001,15000,"Amazon.com, Inc. - Common Stock",Michael Rulli,OH06,2026-08-07,8000.5,43
+,sell,2026-06-25,1001,15000,Apple Inc. - Common Stock (AAPL),Michael Rulli,OH06,2026-08-07,8000.5,43
+,sell,2025-10-27,1001,15000,Apple Inc. - Common Stock (AAPL),Michael Rulli,OH06,2026-08-07,8000.5,284
+,buy,2025-08-01,1001,15000,Apple Inc. - Common Stock (AAPL),Michael Rulli,OH06,2026-08-07,8000.5,371
+,buy,2025-12-03,1001,15000,Coca-Cola Company (KO) [ST],Michael Rulli,OH06,2026-08-07,8000.5,247
+CCI,sell,2026-08-06,1001,15000,Crown Castle Inc. Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,1
+LLY,sell,2025-12-02,1001,15000,Eli Lilly and Company Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,248
+LLY,sell,2026-07-01,1001,15000,Eli Lilly and Company Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,37
+LLY,buy,2026-01-02,1001,15000,Eli Lilly and Company Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,217
+GEV,sell,2025-10-06,1001,15000,GE Vernova Inc. Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,305
+KLAC,buy,2026-07-01,1001,15000,KLA Corporation - Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,37
+META,sell,2026-01-09,1001,15000,"Meta Platforms, Inc. - Class A",Michael Rulli,OH06,2026-08-07,8000.5,210
+META,buy,2026-05-06,1001,15000,"Meta Platforms, Inc. - Class A",Michael Rulli,OH06,2026-08-07,8000.5,93
+META,buy,2025-09-18,1001,15000,"Meta Platforms, Inc. - Class A",Michael Rulli,OH06,2026-08-07,8000.5,323
+MU,buy,2026-06-25,1001,15000,"Micron Technology, Inc. - Common",Michael Rulli,OH06,2026-08-07,8000.5,43
+MSFT,sell,2026-06-25,1001,15000,Microsoft Corporation - Common,Michael Rulli,OH06,2026-08-07,8000.5,43
+MSFT,sell,2026-02-20,1001,15000,Microsoft Corporation - Common,Michael Rulli,OH06,2026-08-07,8000.5,168
+MSFT,buy,2026-02-05,1001,15000,Microsoft Corporation - Common,Michael Rulli,OH06,2026-08-07,8000.5,183
+NVDA,buy,2026-06-25,1001,15000,NVIDIA Corporation - Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,43
+NVDA,buy,2025-08-01,1001,15000,NVIDIA Corporation - Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,371
+NVDA,sell,2025-07-31,1001,15000,NVIDIA Corporation - Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,372
+ORCL,buy,2025-01-14,1001,15000,Oracle Corporation Common Stock,Michael Rulli,OH06,2026-08-07,8000.5,570
+PLTR,sell,2026-05-06,1001,15000,Palantir Technologies Inc. - Class A,Michael Rulli,OH06,2026-08-07,8000.5,93
+PLTR,buy,2026-01-09,1001,15000,Palantir Technologies Inc. - Class A,Michael Rulli,OH06,2026-08-07,8000.5,210
+,sell,2024-11-26,1001,15000,"Pfizer, Inc. Common Stock (PFE) [ST]",Michael Rulli,OH06,2026-08-07,8000.5,619
+PRU,sell,2025-05-07,1001,15000,"Prudential Financial, Inc. Common",Michael Rulli,OH06,2026-08-07,8000.5,457
+NOW,sell,2024-12-16,1001,15000,"ServiceNow, Inc. Common Stock",Michael Rulli,OH06,2026-08-07,8000.5,599
+TMO,sell,2024-12-12,1001,15000,Thermo Fisher Scientific Inc Common,Michael Rulli,OH06,2026-08-07,8000.5,603
+BRK.B,buy,2026-07-28,1001,15000,Berkshire Hathaway Inc. New,Maria Elvira Salazar,FL27,2026-08-07,8000.5,10
+CARR,sell,2026-07-28,1001,15000,Carrier Global Corporation Common,Maria Elvira Salazar,FL27,2026-08-07,8000.5,10
+GOOGL,buy,2026-07-17,1001,15000,Alphabet Inc. - Class A Common,David J. Taylor,OH02,2026-08-06,8000.5,20
+AVGO,buy,2026-07-24,1001,15000,Broadcom Inc. - Common Stock,David J. Taylor,OH02,2026-08-06,8000.5,13
+FITB,sell,2026-07-24,1001,15000,Fifth Third Bancorp - Common Stock,David J. Taylor,OH02,2026-08-06,8000.5,13
+FITB,sell,2026-07-24,1001,15000,Fifth Third Bancorp - Common Stock,David J. Taylor,OH02,2026-08-06,8000.5,13
+,buy,2026-07-24,1001,15000,Kroger Company (KR) [ST],David J. Taylor,OH02,2026-08-06,8000.5,13
+,buy,2026-07-24,1001,15000,Kroger Company (KR) [ST],David J. Taylor,OH02,2026-08-06,8000.5,13
+MPC,sell,2026-07-24,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-08-06,8000.5,13
+MPC,sell,2026-07-24,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-08-06,8000.5,13
+MSFT,buy,2026-07-24,1001,15000,Microsoft Corporation - Common,David J. Taylor,OH02,2026-08-06,8000.5,13
+MSFT,buy,2026-07-24,1001,15000,Microsoft Corporation - Common,David J. Taylor,OH02,2026-08-06,8000.5,13
+,buy,2026-07-01,1001,15000,Coca-Cola Company (KO) [ST],Lloyd Doggett,TX37,2026-08-05,8000.5,35
+MMM,buy,2025-03-15,1001,15000,2000135564 JT 3M Company Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,508
+AOS,sell,2025-09-23,1001,15000,JT A.O. Smith Corporation Common,Julie Johnson,TX32,2026-08-05,8000.5,316
+AOS,buy,2025-09-23,1001,15000,JT A.O. Smith Corporation Common,Julie Johnson,TX32,2026-08-05,8000.5,316
+ADBE,buy,2025-10-30,1001,15000,JT Adobe Inc. - Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,279
+ADBE,sell,2025-10-30,1001,15000,JT Adobe Inc. - Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,279
+A,sell,2025-09-23,1001,15000,"JT Agilent Technologies, Inc.",Julie Johnson,TX32,2026-08-05,8000.5,316
+A,buy,2025-09-23,1001,15000,"JT Agilent Technologies, Inc.",Julie Johnson,TX32,2026-08-05,8000.5,316
+ALK,buy,2025-10-21,1001,15000,"JT Alaska Air Group, Inc. Common",Julie Johnson,TX32,2026-08-05,8000.5,288
+ALK,sell,2025-10-21,1001,15000,"JT Alaska Air Group, Inc. Common",Julie Johnson,TX32,2026-08-05,8000.5,288
+AEE,sell,2025-09-23,1001,15000,JT Ameren Corporation Common,Julie Johnson,TX32,2026-08-05,8000.5,316
+AEE,buy,2025-09-23,1001,15000,JT Ameren Corporation Common,Julie Johnson,TX32,2026-08-05,8000.5,316
+,buy,2025-12-02,1001,15000,JT Boeing Company (BA) [ST],Julie Johnson,TX32,2026-08-05,8000.5,246
+,sell,2025-12-02,1001,15000,JT Boeing Company (BA) [ST],Julie Johnson,TX32,2026-08-05,8000.5,246
+CARR,sell,2025-10-03,1001,15000,JT Carrier Global Corporation,Julie Johnson,TX32,2026-08-05,8000.5,306
+CARR,buy,2025-10-03,1001,15000,JT Carrier Global Corporation,Julie Johnson,TX32,2026-08-05,8000.5,306
+,buy,2025-12-08,1001,15000,JT CMS Energy Corporation Common,Julie Johnson,TX32,2026-08-05,8000.5,240
+CMS,sell,2025-12-08,1001,15000,JT CMS Energy Corporation Common,Julie Johnson,TX32,2026-08-05,8000.5,240
+CL,sell,2025-09-23,1001,15000,JT Colgate-Palmolive Company,Julie Johnson,TX32,2026-08-05,8000.5,316
+CL,buy,2025-09-23,1001,15000,JT Colgate-Palmolive Company,Julie Johnson,TX32,2026-08-05,8000.5,316
+,buy,2025-09-23,1001,15000,JT DaVita Inc. Common Stock (DVA),Julie Johnson,TX32,2026-08-05,8000.5,316
+,sell,2025-09-23,1001,15000,JT DaVita Inc. Common Stock (DVA),Julie Johnson,TX32,2026-08-05,8000.5,316
+,sell,2025-09-23,1001,15000,JT DBA Sempra Common Stock (SRE),Julie Johnson,TX32,2026-08-05,8000.5,316
+,buy,2025-09-23,1001,15000,JT DBA Sempra Common Stock (SRE),Julie Johnson,TX32,2026-08-05,8000.5,316
+DE,buy,2025-10-21,1001,15000,JT Deere & Company Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,288
+,sell,2025-10-21,1001,15000,JT Deere & Company Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,288
+EQIX,sell,2025-09-23,1001,15000,"JT Equinix, Inc. - Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,316
+EQIX,buy,2025-09-23,1001,15000,"JT Equinix, Inc. - Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,316
+,buy,2025-10-21,1001,15000,"JT F5, Inc. - Common Stock (FFIV)",Julie Johnson,TX32,2026-08-05,8000.5,288
+,sell,2025-10-21,1001,15000,"JT F5, Inc. - Common Stock (FFIV)",Julie Johnson,TX32,2026-08-05,8000.5,288
+FISV,sell,2025-10-03,1001,15000,"JT Fiserv, Inc. - Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,306
+FISV,buy,2025-10-03,1001,15000,"JT Fiserv, Inc. - Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,306
+GEN,buy,2025-10-21,1001,15000,JT Gen Digital Inc. - Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,288
+GEN,sell,2025-10-21,1001,15000,JT Gen Digital Inc. - Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,288
+HON,sell,2025-09-23,1001,15000,JT Honeywell International Inc.,Julie Johnson,TX32,2026-08-05,8000.5,316
+HON,buy,2025-09-23,1001,15000,JT Honeywell International Inc.,Julie Johnson,TX32,2026-08-05,8000.5,316
+IP,buy,2025-10-30,1001,15000,JT International Paper Company,Julie Johnson,TX32,2026-08-05,8000.5,279
+IP,sell,2025-10-30,1001,15000,JT International Paper Company,Julie Johnson,TX32,2026-08-05,8000.5,279
+,sell,2025-09-23,1001,15000,JT KeyCorp Common Stock (KEY),Julie Johnson,TX32,2026-08-05,8000.5,316
+,buy,2025-09-23,1001,15000,JT KeyCorp Common Stock (KEY),Julie Johnson,TX32,2026-08-05,8000.5,316
+,buy,2025-10-03,1001,15000,JT Kroger Company (KR) [ST],Julie Johnson,TX32,2026-08-05,8000.5,306
+,sell,2025-10-03,1001,15000,JT Kroger Company (KR) [ST],Julie Johnson,TX32,2026-08-05,8000.5,306
+,sell,2025-09-23,1001,15000,JT LyondellBasell Industries NV,Julie Johnson,TX32,2026-08-05,8000.5,316
+LYB,buy,2025-09-23,1001,15000,JT LyondellBasell Industries NV,Julie Johnson,TX32,2026-08-05,8000.5,316
+MKC,buy,2025-09-23,1001,15000,"JT McCormick & Company,",Julie Johnson,TX32,2026-08-05,8000.5,316
+MKC,sell,2025-09-23,1001,15000,"JT McCormick & Company,",Julie Johnson,TX32,2026-08-05,8000.5,316
+TAP,sell,2025-09-23,1001,15000,JT Molson Coors Beverage Company,Julie Johnson,TX32,2026-08-05,8000.5,316
+TAP,buy,2025-09-23,1001,15000,JT Molson Coors Beverage Company,Julie Johnson,TX32,2026-08-05,8000.5,316
+MDLZ,buy,2025-10-30,1001,15000,"JT Mondelez International, Inc. -",Julie Johnson,TX32,2026-08-05,8000.5,279
+MDLZ,sell,2025-10-30,1001,15000,"JT Mondelez International, Inc. -",Julie Johnson,TX32,2026-08-05,8000.5,279
+MNST,sell,2025-09-23,1001,15000,JT Monster Beverage Corporation -,Julie Johnson,TX32,2026-08-05,8000.5,316
+MNST,buy,2025-09-23,1001,15000,JT Monster Beverage Corporation -,Julie Johnson,TX32,2026-08-05,8000.5,316
+PAYX,buy,2025-09-23,1001,15000,"JT Paychex, Inc. - Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,316
+PAYX,sell,2025-09-23,1001,15000,"JT Paychex, Inc. - Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,316
+PAYC,sell,2025-09-23,1001,15000,"JT Paycom Software, Inc. Common",Julie Johnson,TX32,2026-08-05,8000.5,316
+PAYC,buy,2025-09-23,1001,15000,"JT Paycom Software, Inc. Common",Julie Johnson,TX32,2026-08-05,8000.5,316
+PEG,buy,2025-12-08,1001,15000,JT Public Service Enterprise Group,Julie Johnson,TX32,2026-08-05,8000.5,240
+PEG,sell,2025-12-08,1001,15000,JT Public Service Enterprise Group,Julie Johnson,TX32,2026-08-05,8000.5,240
+DGX,sell,2025-10-30,1001,15000,JT Quest Diagnostics Incorporated,Julie Johnson,TX32,2026-08-05,8000.5,279
+DGX,buy,2025-10-30,1001,15000,JT Quest Diagnostics Incorporated,Julie Johnson,TX32,2026-08-05,8000.5,279
+,buy,2025-09-23,1001,15000,"JT Rollins, Inc. Common Stock (ROL)",Julie Johnson,TX32,2026-08-05,8000.5,316
+,sell,2025-09-23,1001,15000,"JT Rollins, Inc. Common Stock (ROL)",Julie Johnson,TX32,2026-08-05,8000.5,316
+NOW,sell,2025-12-08,1001,15000,"JT ServiceNow, Inc. Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,240
+NOW,buy,2025-12-08,1001,15000,"JT ServiceNow, Inc. Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,240
+CI,buy,2025-09-23,1001,15000,JT The Cigna Group Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,316
+CI,sell,2025-09-23,1001,15000,JT The Cigna Group Common Stock,Julie Johnson,TX32,2026-08-05,8000.5,316
+,sell,2025-09-23,1001,15000,"JT UDR, Inc. Common Stock (UDR)",Julie Johnson,TX32,2026-08-05,8000.5,316
+,buy,2025-09-23,1001,15000,"JT UDR, Inc. Common Stock (UDR)",Julie Johnson,TX32,2026-08-05,8000.5,316
+VRSN,buy,2025-10-03,1001,15000,"JT VeriSign, Inc. - Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,306
+VRSN,sell,2025-10-03,1001,15000,"JT VeriSign, Inc. - Common Stock",Julie Johnson,TX32,2026-08-05,8000.5,306
+VRSK,sell,2025-10-30,1001,15000,"JT Verisk Analytics, Inc. - Common",Julie Johnson,TX32,2026-08-05,8000.5,279
+VRSK,buy,2025-10-30,1001,15000,"JT Verisk Analytics, Inc. - Common",Julie Johnson,TX32,2026-08-05,8000.5,279
+WEC,buy,2025-09-23,1001,15000,"JT WEC Energy Group, Inc. Common",Julie Johnson,TX32,2026-08-05,8000.5,316
+WEC,sell,2025-09-23,1001,15000,"JT WEC Energy Group, Inc. Common",Julie Johnson,TX32,2026-08-05,8000.5,316
+WY,sell,2025-10-21,1001,15000,JT Weyerhaeuser Company Common,Julie Johnson,TX32,2026-08-05,8000.5,288
+WY,buy,2025-10-21,1001,15000,JT Weyerhaeuser Company Common,Julie Johnson,TX32,2026-08-05,8000.5,288
+BWXT,buy,2026-07-27,1001,15000,"DC BWX Technologies, Inc. Common",April McClain Delaney,MD06,2026-08-03,8000.5,7
+BWXT,buy,2026-07-30,1001,15000,"DC BWX Technologies, Inc. Common",April McClain Delaney,MD06,2026-08-03,8000.5,4
+CHRW,buy,2026-07-28,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-08-03,8000.5,6
+CHRW,buy,2026-07-24,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-08-03,8000.5,10
+,buy,2026-07-22,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-08-03,8000.5,12
+CHRW,buy,2026-07-20,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-08-03,8000.5,14
+ENTG,buy,2026-07-08,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-08-03,8000.5,26
+ENTG,buy,2026-07-30,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-08-03,8000.5,4
+FWONK,buy,2026-07-22,1001,15000,DC Liberty Media Corporation - Series C,April McClain Delaney,MD06,2026-08-03,8000.5,12
+FWONK,buy,2026-07-29,1001,15000,DC Liberty Media Corporation - Series C,April McClain Delaney,MD06,2026-08-03,8000.5,5
+LTH,buy,2026-07-28,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,6
+LTH,buy,2026-07-29,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,5
+LTH,buy,2026-07-27,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,7
+LTH,buy,2026-07-30,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,4
+LTH,buy,2026-07-20,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,14
+LTH,buy,2026-07-21,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,13
+LTH,buy,2026-07-17,1001,15000,"DC Life Time Group Holdings, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,17
+MLM,buy,2026-07-20,1001,15000,"DC Martin Marietta Materials, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,14
+MLM,buy,2026-07-17,1001,15000,"DC Martin Marietta Materials, Inc.",April McClain Delaney,MD06,2026-08-03,8000.5,17
+TDG,buy,2026-07-28,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-08-03,8000.5,6
+TSM,buy,2026-07-10,1001,15000,Taiwan Semiconductor,Cleo Fields,LA06,2026-07-30,8000.5,20
+,buy,2026-06-30,1001,15000,SP Oaktree Strategic Credit Fund Class S,Sheri Biggs,SC03,2026-07-27,8000.5,27
+,buy,2026-07-22,1001,15000,Riverside Acceleration Capital,Max Miller,OH07,2026-07-26,8000.5,4
+AMAT,buy,2026-06-18,1001,15000,"DC Applied Materials, Inc. - Common",Jared Moskowitz,FL23,2026-07-26,8000.5,38
+AMAT,buy,2026-06-18,1001,15000,"DC Applied Materials, Inc. - Common",Jared Moskowitz,FL23,2026-07-26,8000.5,38
+AMAT,buy,2026-06-18,1001,15000,"Applied Materials, Inc. - Common",Jared Moskowitz,FL23,2026-07-26,8000.5,38
+HCA,buy,2026-06-17,1001,15000,"DC HCA Healthcare, Inc. Common Stock",Jared Moskowitz,FL23,2026-07-26,8000.5,39
+HCA,buy,2026-06-17,1001,15000,"HCA Healthcare, Inc. Common Stock",Jared Moskowitz,FL23,2026-07-26,8000.5,39
+,buy,2026-06-17,1001,15000,"Home Depot, Inc. (HD) [ST]",Jared Moskowitz,FL23,2026-07-26,8000.5,39
+META,buy,2026-06-17,1001,15000,"DC Meta Platforms, Inc. - Class A",Jared Moskowitz,FL23,2026-07-26,8000.5,39
+META,buy,2026-06-17,1001,15000,"Meta Platforms, Inc. - Class A",Jared Moskowitz,FL23,2026-07-26,8000.5,39
+MSFT,buy,2026-06-17,1001,15000,DC Microsoft Corporation - Common,Jared Moskowitz,FL23,2026-07-26,8000.5,39
+MSFT,buy,2026-06-17,1001,15000,Microsoft Corporation - Common,Jared Moskowitz,FL23,2026-07-26,8000.5,39
+MNST,buy,2026-06-17,1001,15000,DC Monster Beverage Corporation -,Jared Moskowitz,FL23,2026-07-26,8000.5,39
+MNST,buy,2026-06-17,1001,15000,Monster Beverage Corporation -,Jared Moskowitz,FL23,2026-07-26,8000.5,39
+SPGI,sell,2026-06-17,1001,15000,DC S&P Global Inc. Common Stock,Jared Moskowitz,FL23,2026-07-26,8000.5,39
+SPGI,sell,2026-06-17,1001,15000,DC S&P Global Inc. Common Stock,Jared Moskowitz,FL23,2026-07-26,8000.5,39
+SPGI,sell,2026-06-17,1001,15000,S&P Global Inc. Common Stock,Jared Moskowitz,FL23,2026-07-26,8000.5,39
+SPCX,buy,2026-06-12,1001,15000,Space Exploration Technologies Corp.,Jared Moskowitz,FL23,2026-07-26,8000.5,44
+ARCC,sell,2026-07-24,1001,15000,SP Ares Capital Corporation - Closed End,Pete Sessions,TX17,2026-07-24,8000.5,0
+FMAO,buy,2026-07-20,1001,15000,"SP Farmers & Merchants Bancorp, Inc.",Robert E. Latta,OH05,2026-07-24,8000.5,4
+BAC,sell,2026-07-20,1001,15000,JT Bank of America Corporation,James A. Himes,CT04,2026-07-20,8000.5,0
+,sell,2026-06-16,1001,15000,SP GE Aerospace Common Stock (GE),Laurel Lee,FL15,2026-07-19,8000.5,33
+NOK,sell,2026-07-06,1001,15000,SP Nokia Corporation Sponsored,Laurel Lee,FL15,2026-07-19,8000.5,13
+NOK,sell,2026-07-06,1001,15000,SP Nokia Corporation Sponsored,Laurel Lee,FL15,2026-07-19,8000.5,13
+ACN,buy,2026-07-10,1001,15000,SP Accenture plc Class A Ordinary Shares,Dan Newhouse,WA04,2026-07-17,8000.5,7
+,sell,2026-07-10,1001,15000,SP Adobe Inc. - Common Stock (ADBE),Dan Newhouse,WA04,2026-07-17,8000.5,7
+,buy,2026-07-10,1001,15000,SP Amcor plc Ordinary Shares (AMCR),Dan Newhouse,WA04,2026-07-17,8000.5,7
+APH,buy,2026-07-10,1001,15000,SP Amphenol Corporation Common,Dan Newhouse,WA04,2026-07-17,8000.5,7
+ANET,buy,2026-07-10,1001,15000,"SP Arista Networks, Inc. Common Stock",Dan Newhouse,WA04,2026-07-17,8000.5,7
+COST,buy,2026-07-10,1001,15000,SP Costco Wholesale Corporation -,Dan Newhouse,WA04,2026-07-17,8000.5,7
+,buy,2026-07-10,1001,15000,SP Duke Energy Corporation (DUK) [ST],Dan Newhouse,WA04,2026-07-17,8000.5,7
+FIS,buy,2026-07-10,1001,15000,SP Fidelity National Information,Dan Newhouse,WA04,2026-07-17,8000.5,7
+FE,buy,2026-07-10,1001,15000,SP FirstEnergy Corp. Common Stock,Dan Newhouse,WA04,2026-07-17,8000.5,7
+FMC,sell,2026-07-10,1001,15000,SP FMC Corporation Common Stock,Dan Newhouse,WA04,2026-07-17,8000.5,7
+,buy,2026-07-10,1001,15000,SP Honeywell International Inc. (HON),Dan Newhouse,WA04,2026-07-17,8000.5,7
+,sell,2026-07-10,1001,15000,SP Intuit Inc. - Common Stock (INTU),Dan Newhouse,WA04,2026-07-17,8000.5,7
+MU,buy,2026-07-10,1001,15000,"SP Micron Technology, Inc. - Common",Dan Newhouse,WA04,2026-07-17,8000.5,7
+,buy,2026-07-10,1001,15000,SP Morgan Stanley Common Stock (MS),Dan Newhouse,WA04,2026-07-17,8000.5,7
+HSY,sell,2026-07-10,1001,15000,SP The Hershey Company Common,Dan Newhouse,WA04,2026-07-17,8000.5,7
+TMO,sell,2026-07-10,1001,15000,SP Thermo Fisher Scientific Inc Common,Dan Newhouse,WA04,2026-07-17,8000.5,7
+UBER,buy,2026-07-10,1001,15000,"SP Uber Technologies, Inc. Common",Dan Newhouse,WA04,2026-07-17,8000.5,7
+UPS,sell,2026-07-10,1001,15000,"SP United Parcel Service, Inc. Common",Dan Newhouse,WA04,2026-07-17,8000.5,7
+UNH,sell,2026-07-10,1001,15000,SP UnitedHealth Group Incorporated,Dan Newhouse,WA04,2026-07-17,8000.5,7
+NVDA,buy,2026-06-26,1001,15000,NVIDIA Corporation - Common Stock,Cleo Fields,LA06,2026-07-16,8000.5,20
+NVDA,buy,2026-06-26,1001,15000,NVIDIA Corporation - Common Stock,Cleo Fields,LA06,2026-07-16,8000.5,20
+NVDA,buy,2026-06-26,1001,15000,NVIDIA Corporation - Common Stock,Cleo Fields,LA06,2026-07-16,8000.5,20
+GOOG,sell,2026-06-01,1001,15000,Alphabet Inc. - Class C Capital Stock,Daniel Crenshaw,TX02,2026-07-16,8000.5,45
+AMZN,sell,2026-06-01,1001,15000,"Amazon.com, Inc. - Common Stock",Daniel Crenshaw,TX02,2026-07-16,8000.5,45
+,sell,2026-06-01,1001,15000,Apple Inc. - Common Stock (AAPL),Daniel Crenshaw,TX02,2026-07-16,8000.5,45
+,sell,2026-06-01,1001,15000,FAS [OT],Daniel Crenshaw,TX02,2026-07-16,8000.5,45
+META,buy,2026-04-28,1001,15000,"Meta Platforms, Inc. - Class A",Daniel Crenshaw,TX02,2026-07-16,8000.5,79
+META,sell,2026-05-05,1001,15000,"Meta Platforms, Inc. - Class A",Daniel Crenshaw,TX02,2026-07-16,8000.5,72
+META,sell,2026-06-01,1001,15000,"Meta Platforms, Inc. - Class A",Daniel Crenshaw,TX02,2026-07-16,8000.5,45
+,buy,2026-06-01,1001,15000,United States 3x Oil Fund (USOU),Daniel Crenshaw,TX02,2026-07-16,8000.5,45
+HLT,buy,2026-06-15,1001,15000,SP Hilton Worldwide Holdings Inc.,Jonathan Jackson,IL01,2026-07-15,8000.5,30
+MCK,sell,2026-06-15,1001,15000,SP McKesson Corporation Common,Jonathan Jackson,IL01,2026-07-15,8000.5,30
+SPHR,buy,2026-06-15,1001,15000,SP Sphere Entertainment Co. Class A,Jonathan Jackson,IL01,2026-07-15,8000.5,30
+CHKP,sell,2026-06-01,1001,15000,Check Point Software Technologies,Thomas H. Kean,NJ07,2026-07-15,8000.5,44
+EQT,buy,2026-06-01,1001,15000,EQT Corporation Common Stock,Thomas H. Kean,NJ07,2026-07-15,8000.5,44
+ESAB,buy,2026-06-22,1001,15000,ESAB Corporation Common Stock,Thomas H. Kean,NJ07,2026-07-15,8000.5,23
+ESAB,buy,2026-06-24,1001,15000,ESAB Corporation Common Stock,Thomas H. Kean,NJ07,2026-07-15,8000.5,21
+GIL,sell,2026-06-17,1001,15000,"Gildan Activewear, Inc. Class A Sub.",Thomas H. Kean,NJ07,2026-07-15,8000.5,28
+GIL,buy,2026-06-02,1001,15000,"Gildan Activewear, Inc. Class A Sub.",Thomas H. Kean,NJ07,2026-07-15,8000.5,43
+WPM,buy,2026-06-04,1001,15000,Wheaton Precious Metals Corp,Thomas H. Kean,NJ07,2026-07-15,8000.5,41
+ZTS,buy,2026-06-09,1001,15000,Zoetis Inc. Class A Common Stock,Byron Donalds,FL19,2026-07-15,8000.5,36
+ZTS,buy,2026-06-09,1001,15000,SP Zoetis Inc. Class A Common Stock,Byron Donalds,FL19,2026-07-15,8000.5,36
+ABT,sell,2026-07-08,1001,15000,Abbott Laboratories Common Stock,Rick Larsen,WA02,2026-07-12,8000.5,4
+APH,buy,2026-07-08,1001,15000,Amphenol Corporation Common,Rick Larsen,WA02,2026-07-12,8000.5,4
+MCK,buy,2026-07-08,1001,15000,McKesson Corporation Common,Rick Larsen,WA02,2026-07-12,8000.5,4
+SPGI,sell,2026-07-08,1001,15000,S&P Global Inc. Common Stock,Rick Larsen,WA02,2026-07-12,8000.5,4
+,buy,2026-06-24,15001,50000,SP Allocate Alpha Fund II LP [OT],Scott H. Peters,CA50,2026-07-10,32500.5,16
+,buy,2026-06-24,15001,50000,SP Allocate Premier Access Fund [OT],Scott H. Peters,CA50,2026-07-10,32500.5,16
+,buy,2026-06-30,1001,15000,Ellington Financial Inc. 7.00% Series,Virginia Foxx,NC05,2026-07-10,8000.5,10
+CCI,sell,2026-06-30,1001,15000,Crown Castle Inc. Common Stock,Robert J. Wittman,VA01,2026-07-10,8000.5,10
+DASH,sell,2026-06-09,1001,15000,"DoorDash, Inc. - Common Stock",Tim Moore,NC14,2026-07-09,8000.5,30
+ABT,buy,2026-06-12,1001,15000,Abbott Laboratories Common Stock,Richard Dean Dr McCormick,GA06,2026-07-09,8000.5,27
+ABT,buy,2026-06-12,1001,15000,Abbott Laboratories Common Stock,Richard Dean Dr McCormick,GA06,2026-07-09,8000.5,27
+ICE,buy,2026-06-12,1001,15000,Intercontinental Exchange Inc.,Richard Dean Dr McCormick,GA06,2026-07-09,8000.5,27
+LHX,buy,2026-06-12,1001,15000,"L3Harris Technologies, Inc. Common",Richard Dean Dr McCormick,GA06,2026-07-09,8000.5,27
+LHX,buy,2026-06-12,1001,15000,"L3Harris Technologies, Inc. Common",Richard Dean Dr McCormick,GA06,2026-07-09,8000.5,27
+SPCX,buy,2026-06-15,1001,15000,SP Space Exploration Technologies Corp.,John McGuire,VA05,2026-07-08,8000.5,23
+MCK,buy,2025-01-07,1001,15000,2000143044 McKesson Corporation Common,Ritchie John Torres,NY15,2026-07-08,8000.5,547
+,sell,2026-06-01,1001,15000,SP California St Go Call 12/1/27 4% due,Mike Kelly,PA16,2026-07-08,8000.5,37
+BEP,buy,2026-06-04,1001,15000,Brookfield Renewable Partners L.P.,Maria Elvira Salazar,FL27,2026-07-07,8000.5,33
+BEP,buy,2026-06-03,1001,15000,Brookfield Renewable Partners L.P.,Maria Elvira Salazar,FL27,2026-07-07,8000.5,34
+BEP,buy,2026-06-02,1001,15000,Brookfield Renewable Partners L.P.,Maria Elvira Salazar,FL27,2026-07-07,8000.5,35
+BEP,buy,2026-06-03,1001,15000,Brookfield Renewable Partners L.P.,Maria Elvira Salazar,FL27,2026-07-07,8000.5,34
+BEP,buy,2026-06-02,1001,15000,Brookfield Renewable Partners L.P.,Maria Elvira Salazar,FL27,2026-07-07,8000.5,35
+UNH,sell,2026-06-04,1001,15000,UnitedHealth Group Incorporated,Maria Elvira Salazar,FL27,2026-07-07,8000.5,33
+ENTG,buy,2026-06-05,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-07-07,8000.5,32
+ENTG,buy,2026-06-08,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-07-07,8000.5,29
+,buy,2026-06-08,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-07-07,8000.5,29
+,buy,2026-06-09,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-07-07,8000.5,28
+,buy,2026-06-03,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-07-07,8000.5,34
+,buy,2026-06-16,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-07-07,8000.5,21
+,buy,2026-06-17,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-07-07,8000.5,20
+,buy,2026-06-04,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-07-07,8000.5,33
+ADC,sell,2026-06-01,1001,15000,JT Agree Realty Corporation Common,Josh Gottheimer,NJ05,2026-07-07,8000.5,36
+,sell,2026-06-01,1001,15000,JT Alibaba Group Holding Limited,Josh Gottheimer,NJ05,2026-07-07,8000.5,36
+BKNG,sell,2026-06-01,1001,15000,JT Booking Holdings Inc. - Common,Josh Gottheimer,NJ05,2026-07-07,8000.5,36
+,sell,2026-06-01,1001,15000,JT NOVONESIS B UNSP/ADR (NVZMY),Josh Gottheimer,NJ05,2026-07-07,8000.5,36
+,buy,2026-06-18,1001,15000,"Home Depot, Inc. (HD) [ST]",Lloyd Doggett,TX37,2026-07-06,8000.5,18
+IBM,buy,2026-06-10,1001,15000,International Business Machines,Lloyd Doggett,TX37,2026-07-06,8000.5,26
+JNJ,buy,2026-06-09,1001,15000,Johnson & Johnson Common Stock,Lloyd Doggett,TX37,2026-07-06,8000.5,27
+PPG,buy,2026-06-12,1001,15000,"PPG Industries, Inc. Common Stock",Lloyd Doggett,TX37,2026-07-06,8000.5,24
+ABT,buy,2026-06-16,1001,15000,Abbott Laboratories Common Stock,Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+ACN,buy,2026-06-16,1001,15000,Accenture plc Class A Ordinary,Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+,buy,2026-06-05,1001,15000,"Advanced Micro Devices, Inc. (AMD)",Gilbert Cisneros,CA31,2026-07-02,8000.5,27
+AJINF,sell,2026-06-09,1001,15000,"Ajinomoto Company, Inc. Ordinary",Gilbert Cisneros,CA31,2026-07-02,8000.5,23
+,buy,2026-06-05,1001,15000,Apple Inc. - Common Stock (AAPL),Gilbert Cisneros,CA31,2026-07-02,8000.5,27
+ADP,buy,2026-06-16,1001,15000,"Automatic Data Processing, Inc. -",Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+SAN,buy,2026-06-09,1001,15000,"Banco Santander, S.A. Sponsored",Gilbert Cisneros,CA31,2026-07-02,8000.5,23
+,buy,2026-06-05,1001,15000,Biogen Inc. - Common Stock (BIIB),Gilbert Cisneros,CA31,2026-07-02,8000.5,27
+BNPQF,buy,2026-06-09,1001,15000,BNP Paribas Ordinary Shares,Gilbert Cisneros,CA31,2026-07-02,8000.5,23
+BOOT,buy,2026-06-30,1001,15000,"Boot Barn Holdings, Inc. Common",Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+BSX,buy,2026-06-05,1001,15000,Boston Scientific Corporation,Gilbert Cisneros,CA31,2026-07-02,8000.5,27
+,buy,2026-06-16,1001,15000,"Broadridge Financial Solutions, Inc.",Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+CDRE,buy,2026-06-30,1001,15000,"Cadre Holdings, Inc. Common Stock",Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+,sell,2026-06-30,1001,15000,"CBIZ, Inc. Common Stock (CBZ) [ST]",Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+CECO,buy,2026-06-30,1001,15000,CECO Environmental Corp. -,Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+COIN,sell,2026-06-16,1001,15000,"Coinbase Global, Inc. - Class A",Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+CMCSA,buy,2026-06-16,1001,15000,Comcast Corporation - Class A,Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+CYTK,buy,2026-06-30,1001,15000,"Cytokinetics, Incorporated - Common",Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+EA,buy,2026-06-16,1001,15000,Electronic Arts Inc. - Common Stock,Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+FIS,buy,2026-06-16,1001,15000,Fidelity National Information,Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+FSV,buy,2026-06-11,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-07-02,8000.5,21
+FOX,sell,2026-06-16,1001,15000,Fox Corporation - Class B Common,Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+GIS,buy,2026-06-16,1001,15000,"General Mills, Inc. Common Stock",Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+GDDY,sell,2026-06-16,1001,15000,GoDaddy Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+HQY,buy,2026-06-30,1001,15000,"HealthEquity, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+JKHY,buy,2026-06-16,1001,15000,"Jack Henry & Associates, Inc. -",Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+,buy,2026-06-16,1001,15000,Kenvue Inc. Common Stock (KVUE),Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+LPLA,buy,2026-06-05,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-07-02,8000.5,27
+LPLA,buy,2026-06-11,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-07-02,8000.5,21
+MCHP,buy,2026-06-30,1001,15000,Microchip Technology Incorporated -,Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+,buy,2026-06-16,1001,15000,Progressive Corporation (PGR) [ST],Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+,sell,2026-06-30,1001,15000,SOFTBANK GROUP CORP (SFTBF),Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+SPCX,buy,2026-06-18,1001,15000,Space Exploration Technologies Corp.,Gilbert Cisneros,CA31,2026-07-02,8000.5,14
+SPOT,sell,2026-06-18,1001,15000,Spotify Technology S.A. Ordinary,Gilbert Cisneros,CA31,2026-07-02,8000.5,14
+TEL,buy,2026-06-05,1001,15000,TE Connectivity plc Ordinary Shares,Gilbert Cisneros,CA31,2026-07-02,8000.5,27
+TCBI,buy,2026-06-30,1001,15000,"Texas Capital Bancshares, Inc. -",Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+TXRH,buy,2026-06-30,1001,15000,"Texas Roadhouse, Inc. - Common",Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+,buy,2026-06-05,1001,15000,"The Cooper Companies, Inc. (COO)",Gilbert Cisneros,CA31,2026-07-02,8000.5,27
+DSGX,buy,2026-06-30,1001,15000,The Descartes Systems Group Inc. -,Gilbert Cisneros,CA31,2026-07-02,8000.5,2
+TTD,sell,2026-06-16,1001,15000,"The Trade Desk, Inc. - Class A",Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+,buy,2026-06-09,1001,15000,Tokyo Electron Ltd Ordinary Shares,Gilbert Cisneros,CA31,2026-07-02,8000.5,23
+,buy,2026-06-24,1001,15000,Veralto Corp Common Stock (VLTO),Gilbert Cisneros,CA31,2026-07-02,8000.5,8
+VRSK,buy,2026-06-16,1001,15000,"Verisk Analytics, Inc. - Common",Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+ZTS,buy,2026-06-16,1001,15000,Zoetis Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-07-02,8000.5,16
+CVX,buy,2026-06-15,1001,15000,Chevron Corporation Common Stock,David J. Taylor,OH02,2026-07-01,8000.5,16
+IBP,buy,2026-06-15,1001,15000,"Installed Building Products, Inc.",David J. Taylor,OH02,2026-07-01,8000.5,16
+GOOG,buy,2026-06-15,1001,15000,Alphabet Inc. - Class C Capital Stock,Cleo Fields,LA06,2026-06-26,8000.5,11
+MSFT,buy,2026-06-11,1001,15000,Microsoft Corporation - Common,Cleo Fields,LA06,2026-06-26,8000.5,15
+MSFT,buy,2026-06-11,1001,15000,Microsoft Corporation - Common,Cleo Fields,LA06,2026-06-26,8000.5,15
+QNT,buy,2026-06-04,1001,15000,Quantinuum Inc. - Class A Common,Cleo Fields,LA06,2026-06-26,8000.5,22
+GD,sell,2026-06-10,1001,15000,General Dynamics Corporation,Dwight Evans,PA03,2026-06-24,8000.5,14
+,sell,2026-05-06,1001,15000,"DC Cencora, Inc. Common Stock (COR)",Jared Moskowitz,FL23,2026-06-19,8000.5,44
+,sell,2026-05-06,1001,15000,"Cencora, Inc. Common Stock (COR)",Jared Moskowitz,FL23,2026-06-19,8000.5,44
+GILD,buy,2026-05-06,1001,15000,"DC Gilead Sciences, Inc. - Common Stock",Jared Moskowitz,FL23,2026-06-19,8000.5,44
+GILD,buy,2026-05-06,1001,15000,"Gilead Sciences, Inc. - Common Stock",Jared Moskowitz,FL23,2026-06-19,8000.5,44
+,buy,2026-05-14,1001,15000,Amcor plc Ordinary Shares (AMCR),Thomas H. Kean,NJ07,2026-06-18,8000.5,35
+BDX,sell,2026-05-21,1001,15000,"Becton, Dickinson and Company",Thomas H. Kean,NJ07,2026-06-18,8000.5,28
+EQT,buy,2026-06-01,1001,15000,EQT Corporation Common Stock,Thomas H. Kean,NJ07,2026-06-18,8000.5,17
+GOOGL,sell,2026-06-16,1001,15000,Alphabet Inc. - Class A Common,Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+AMZN,sell,2026-06-16,1001,15000,"Amazon.com, Inc. - Common Stock",Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+,sell,2026-06-16,1001,15000,Apple Inc. - Common Stock (AAPL),Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+XOM,sell,2026-06-16,1001,15000,Exxon Mobil Corporation Common,Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+,sell,2026-06-16,1001,15000,GE Aerospace Common Stock (GE),Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+GEV,sell,2026-06-16,1001,15000,GE Vernova Inc. Common Stock,Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+INTC,sell,2026-06-16,1001,15000,Intel Corporation - Common Stock,Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+IBM,sell,2026-06-16,1001,15000,International Business Machines,Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+META,sell,2026-06-16,1001,15000,"Meta Platforms, Inc. - Class A",Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+MSFT,sell,2026-06-16,1001,15000,Microsoft Corporation - Common,Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+NVDA,sell,2026-06-16,1001,15000,NVIDIA Corporation - Common Stock,Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+LUV,sell,2026-06-16,1001,15000,Southwest Airlines Company,Matthew Robert Van Epps,TN07,2026-06-17,8000.5,1
+AXP,buy,2026-05-08,1001,15000,SP American Express Company Common,Richard W. Allen,GA12,2026-06-16,8000.5,39
+TSM,buy,2026-05-08,1001,15000,SP Taiwan Semiconductor,Richard W. Allen,GA12,2026-06-16,8000.5,39
+GOOGL,buy,2026-06-05,1001,15000,Alphabet Inc. - Class A Common,David J. Taylor,OH02,2026-06-12,8000.5,7
+AMZN,sell,2026-06-05,1001,15000,"Amazon.com, Inc. - Common Stock",David J. Taylor,OH02,2026-06-12,8000.5,7
+AEP,buy,2026-06-05,1001,15000,"American Electric Power Company,",David J. Taylor,OH02,2026-06-12,8000.5,7
+,buy,2026-06-05,1001,15000,Amgen Inc. - Common Stock (AMGN),David J. Taylor,OH02,2026-06-12,8000.5,7
+,buy,2026-06-05,1001,15000,AT&T Inc. (T) [ST],David J. Taylor,OH02,2026-06-12,8000.5,7
+,buy,2026-06-05,1001,15000,Kroger Company (KR) [ST],David J. Taylor,OH02,2026-06-12,8000.5,7
+LRCX,sell,2026-06-05,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-06-12,8000.5,7
+ABT,sell,2026-05-12,1001,15000,JT Abbott Laboratories Common Stock,Julie Johnson,TX32,2026-06-12,8000.5,31
+ACN,sell,2026-05-12,1001,15000,JT Accenture plc Class A Ordinary,Julie Johnson,TX32,2026-06-12,8000.5,31
+CMCSA,sell,2026-05-07,1001,15000,SP Comcast Corporation - Class A,Mike Kelly,PA16,2026-06-11,8000.5,35
+META,buy,2026-06-04,1001,15000,"SP Meta Platforms, Inc. - Class A",John McGuire,VA05,2026-06-10,8000.5,6
+,buy,2026-05-08,1001,15000,American US govt money market,Thomas Suozzi,NY03,2026-06-09,8000.5,32
+,buy,2026-04-28,1001,15000,SP ALPHAKEYS BLACKSTONE LIFE,Sheri Biggs,SC03,2026-06-09,8000.5,42
+,buy,2026-05-01,1001,15000,SP APOLLO DEBT SOLUTIONS BDC,Sheri Biggs,SC03,2026-06-09,8000.5,39
+,buy,2026-05-29,1001,15000,SP KKR Real Estate Select Trust Class U,Sheri Biggs,SC03,2026-06-09,8000.5,11
+,buy,2026-05-27,1001,15000,SP OAKTREE STRATEGIC CREDIT,Sheri Biggs,SC03,2026-06-09,8000.5,13
+ABT,sell,2026-05-15,1001,15000,Abbott Laboratories Common Stock,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,buy,2026-05-14,1001,15000,"Advanced Micro Devices, Inc. (AMD)",Gilbert Cisneros,CA31,2026-06-08,8000.5,25
+,buy,2026-05-15,1001,15000,"Advanced Micro Devices, Inc. (AMD)",Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+APP,buy,2026-05-15,1001,15000,Applovin Corporation - Class A,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+ARQT,buy,2026-05-29,1001,15000,"Arcutis Biotherapeutics, Inc. -",Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+,buy,2026-05-11,1001,15000,BNP PARIBAS ORD (BNPQF) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+BSX,buy,2026-05-11,1001,15000,Boston Scientific Corporation,Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+BSX,buy,2026-05-19,1001,15000,Boston Scientific Corporation,Gilbert Cisneros,CA31,2026-06-08,8000.5,20
+BSX,buy,2026-05-29,1001,15000,Boston Scientific Corporation,Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+BBIO,buy,2026-05-11,1001,15000,"BridgeBio Pharma, Inc. - Common",Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+CVNA,sell,2026-05-15,1001,15000,Carvana Co. Class A Common Stock,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,sell,2026-05-15,1001,15000,Chubb Limited Common Stock (CB),Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,buy,2026-05-14,1001,15000,Ciena Corporation (CIEN) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,25
+,buy,2026-05-29,1001,15000,Ciena Corporation (CIEN) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+,sell,2026-05-15,1001,15000,Clorox Company (CLX) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+CAG,buy,2026-05-15,1001,15000,"ConAgra Brands, Inc. Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+CRWD,buy,2026-05-15,1001,15000,"CrowdStrike Holdings, Inc. - Class A",Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+CSW,buy,2026-05-18,1001,15000,"CSW Industrials, Inc. Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,21
+DPZ,buy,2026-05-15,1001,15000,Domino's Pizza Inc - Common Stock,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+DASH,buy,2026-05-07,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,32
+DASH,buy,2026-05-11,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+DASH,buy,2026-05-29,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+DCO,buy,2026-05-18,1001,15000,Ducommun Incorporated Common,Gilbert Cisneros,CA31,2026-06-08,8000.5,21
+EA,buy,2026-05-15,1001,15000,Electronic Arts Inc. - Common Stock,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,buy,2026-05-04,1001,15000,Fabrinet Ordinary Shares (FN) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,35
+FDS,sell,2026-05-15,1001,15000,FactSet Research Systems Inc.,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,buy,2026-05-29,1001,15000,FB Financial Corporation Common,Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+FSV,buy,2026-05-07,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-06-08,8000.5,32
+FSV,buy,2026-05-11,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+GEHCV,sell,2026-05-15,1001,15000,GE HealthCare Technologies Inc.,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+GIL,buy,2026-05-11,1001,15000,"Gildan Activewear, Inc. Class A Sub.",Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+,sell,2026-05-15,1001,15000,Global Payments Inc. Common Stock,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+HQY,buy,2026-05-29,1001,15000,"HealthEquity, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+INDB,buy,2026-05-29,1001,15000,Independent Bank Corp. - Common,Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+LGND,buy,2026-05-29,1001,15000,Ligand Pharmaceuticals Incorporated,Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+LPLA,buy,2026-05-19,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-06-08,8000.5,20
+LPLA,buy,2026-05-07,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-06-08,8000.5,32
+LPLA,buy,2026-05-14,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-06-08,8000.5,25
+LPLA,buy,2026-05-12,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-06-08,8000.5,27
+MELI,sell,2026-05-14,1001,15000,"MercadoLibre, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,25
+MDB,sell,2026-05-14,1001,15000,"MongoDB, Inc. - Class A Common",Gilbert Cisneros,CA31,2026-06-08,8000.5,25
+NOVT,buy,2026-05-18,1001,15000,Novanta Inc. - Common Shares,Gilbert Cisneros,CA31,2026-06-08,8000.5,21
+PWP,buy,2026-05-29,1001,15000,Perella Weinberg Partners - Class A,Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+,sell,2026-05-08,1001,15000,Primoris Services Corporation (PRIM),Gilbert Cisneros,CA31,2026-06-08,8000.5,31
+REGN,sell,2026-05-15,1001,15000,"Regeneron Pharmaceuticals, Inc. -",Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+RNMBF,sell,2026-05-18,1001,15000,Rheinmetall Ag Ordinary Shares,Gilbert Cisneros,CA31,2026-06-08,8000.5,21
+ST,buy,2026-05-07,1001,15000,Sensata Technologies Holding plc,Gilbert Cisneros,CA31,2026-06-08,8000.5,32
+ST,buy,2026-05-11,1001,15000,Sensata Technologies Holding plc,Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+ST,buy,2026-05-12,1001,15000,Sensata Technologies Holding plc,Gilbert Cisneros,CA31,2026-06-08,8000.5,27
+,buy,2026-06-02,1001,15000,SOFTBANK GROUP CORP (SFTBF),Gilbert Cisneros,CA31,2026-06-08,8000.5,6
+SARO,buy,2026-05-11,1001,15000,"StandardAero, Inc. Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+,buy,2026-05-11,1001,15000,STERIS plc (STE) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+,buy,2026-05-13,1001,15000,STERIS plc (STE) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,26
+TEL,buy,2026-05-29,1001,15000,TE Connectivity plc Ordinary Shares,Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+,buy,2026-05-29,1001,15000,"Tesla, Inc. - Common Stock (TSLA)",Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+TCBI,buy,2026-05-29,1001,15000,"Texas Capital Bancshares, Inc. -",Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+,buy,2026-05-11,1001,15000,Thales Ordinary Shares (THLEF) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+CPB,buy,2026-05-15,1001,15000,The Campbell's Company - Common,Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,buy,2026-05-29,1001,15000,"The Cooper Companies, Inc. (COO)",Gilbert Cisneros,CA31,2026-06-08,8000.5,10
+TTD,buy,2026-05-15,1001,15000,"The Trade Desk, Inc. - Class A",Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,buy,2026-05-18,1001,15000,TOKYO ELECTRON (TOELF) [ST],Gilbert Cisneros,CA31,2026-06-08,8000.5,21
+TPH,sell,2026-05-15,1001,15000,"Tri Pointe Homes, Inc. Common",Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,sell,2026-05-15,1001,15000,Trimble Inc. - Common Stock (TRMB),Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+TYL,sell,2026-05-15,1001,15000,"Tyler Technologies, Inc. Common",Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+,buy,2026-05-13,1001,15000,"Vaxcyte, Inc. - Common Stock (PCVX)",Gilbert Cisneros,CA31,2026-06-08,8000.5,26
+,buy,2026-05-12,1001,15000,"Vaxcyte, Inc. - Common Stock (PCVX)",Gilbert Cisneros,CA31,2026-06-08,8000.5,27
+,buy,2026-05-11,1001,15000,Veralto Corp Common Stock (VLTO),Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+VRSK,buy,2026-05-15,1001,15000,"Verisk Analytics, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-06-08,8000.5,24
+W,buy,2026-05-11,1001,15000,Wayfair Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-06-08,8000.5,28
+W,buy,2026-05-07,1001,15000,Wayfair Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-06-08,8000.5,32
+,buy,2026-05-11,1001,15000,Biogen Inc. - Common Stock (BIIB),Maria Elvira Salazar,FL27,2026-06-08,8000.5,28
+,buy,2026-05-12,1001,15000,Biogen Inc. - Common Stock (BIIB),Maria Elvira Salazar,FL27,2026-06-08,8000.5,27
+BEP,buy,2026-05-29,1001,15000,Brookfield Renewable Partners L.P.,Maria Elvira Salazar,FL27,2026-06-08,8000.5,10
+DDOG,buy,2026-05-19,1001,15000,"Datadog, Inc. - Class A Common",Maria Elvira Salazar,FL27,2026-06-08,8000.5,20
+QCOM,buy,2026-05-13,1001,15000,QUALCOMM Incorporated -,Maria Elvira Salazar,FL27,2026-06-08,8000.5,26
+,sell,2026-05-12,1001,15000,Sherwin-Williams Company (SHW),Maria Elvira Salazar,FL27,2026-06-08,8000.5,27
+,sell,2026-05-12,1001,15000,Sherwin-Williams Company (SHW),Maria Elvira Salazar,FL27,2026-06-08,8000.5,27
+WHR,sell,2026-05-11,1001,15000,Whirlpool Corporation Common,Maria Elvira Salazar,FL27,2026-06-08,8000.5,28
+WHR,sell,2026-05-11,1001,15000,Whirlpool Corporation Common,Maria Elvira Salazar,FL27,2026-06-08,8000.5,28
+BWXT,buy,2026-05-07,1001,15000,"DC BWX Technologies, Inc. Common",April McClain Delaney,MD06,2026-06-05,8000.5,29
+BWXT,buy,2026-05-14,1001,15000,"DC BWX Technologies, Inc. Common",April McClain Delaney,MD06,2026-06-05,8000.5,22
+CHRW,buy,2026-05-21,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-06-05,8000.5,15
+,buy,2026-05-27,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-06-05,8000.5,9
+CHRW,buy,2026-05-28,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-06-05,8000.5,8
+CDW,sell,2026-05-19,1001,15000,DC CDW Corporation - Common Stock,April McClain Delaney,MD06,2026-06-05,8000.5,17
+ENTG,buy,2026-05-08,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-06-05,8000.5,28
+ENTG,buy,2026-05-07,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-06-05,8000.5,29
+ENTG,buy,2026-05-21,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-06-05,8000.5,15
+FBIN,sell,2026-05-07,1001,15000,"DC Fortune Brands Innovations, Inc.",April McClain Delaney,MD06,2026-06-05,8000.5,29
+,buy,2026-05-21,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-06-05,8000.5,15
+,buy,2026-05-28,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-06-05,8000.5,8
+,buy,2026-05-13,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-06-05,8000.5,23
+,buy,2026-05-29,1001,15000,DC Hubbell Inc Common Stock (HUBB),April McClain Delaney,MD06,2026-06-05,8000.5,7
+MKL,buy,2026-05-01,1001,15000,DC Markel Group Inc. Common Stock,April McClain Delaney,MD06,2026-06-05,8000.5,35
+MLM,buy,2026-05-28,1001,15000,"DC Martin Marietta Materials, Inc.",April McClain Delaney,MD06,2026-06-05,8000.5,8
+PKG,buy,2026-05-06,1001,15000,DC Packaging Corporation of America,April McClain Delaney,MD06,2026-06-05,8000.5,30
+TDG,buy,2026-05-21,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-06-05,8000.5,15
+TDG,buy,2026-05-22,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-06-05,8000.5,14
+TDG,buy,2026-05-13,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-06-05,8000.5,23
+TDG,buy,2026-05-07,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-06-05,8000.5,29
+TDG,buy,2026-05-08,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-06-05,8000.5,28
+,buy,2026-05-15,1001,15000,Procter & Gamble Company (PG) [ST],Lloyd Doggett,TX37,2026-06-04,8000.5,20
+,buy,2026-05-14,1001,15000,Apple Inc. - Common Stock (AAPL),Cleo Fields,LA06,2026-06-03,8000.5,20
+AMZN,buy,2025-02-07,1001,15000,"JT Amazon.com, Inc. - Common Stock",Tim Walberg,MI05,2026-06-03,8000.5,481
+FSSL,buy,2025-02-07,1001,15000,JT FS Specialty Lending Fund Common,Tim Walberg,MI05,2026-06-03,8000.5,481
+LMT,buy,2025-02-07,1001,15000,JT Lockheed Martin Corporation,Tim Walberg,MI05,2026-06-03,8000.5,481
+UA,buy,2025-02-07,1001,15000,"JT Under Armour, Inc. Class C Common",Tim Walberg,MI05,2026-06-03,8000.5,481
+UA,sell,2026-02-10,1001,15000,"JT Under Armour, Inc. Class C Common",Tim Walberg,MI05,2026-06-03,8000.5,113
+,sell,2026-05-05,1001,15000,JT AbbVie Inc. Common Stock (ABBV),Josh Gottheimer,NJ05,2026-06-03,8000.5,29
+,buy,2026-05-05,1001,15000,"JT Advanced Micro Devices, Inc. (AMD)",Josh Gottheimer,NJ05,2026-06-03,8000.5,29
+ADI,buy,2026-05-19,1001,15000,"JT Analog Devices, Inc. - Common Stock",Josh Gottheimer,NJ05,2026-06-03,8000.5,15
+,buy,2026-05-01,1001,15000,JT Fabrinet Ordinary Shares (FN) [ST],Josh Gottheimer,NJ05,2026-06-03,8000.5,33
+LITE,buy,2026-05-22,1001,15000,JT Lumentum Holdings Inc. - Common,Josh Gottheimer,NJ05,2026-06-03,8000.5,12
+MU,buy,2026-05-21,1001,15000,"JT Micron Technology, Inc. - Common",Josh Gottheimer,NJ05,2026-06-03,8000.5,13
+,buy,2026-05-14,1001,15000,"JT Palo Alto Networks, Inc. (PANW)",Josh Gottheimer,NJ05,2026-06-03,8000.5,20
+SNDK,buy,2026-05-07,1001,15000,JT Sandisk Corporation - Common Stock,Josh Gottheimer,NJ05,2026-06-03,8000.5,27
+TPH,sell,2026-05-15,1001,15000,"JT Tri Pointe Homes, Inc. Common",Josh Gottheimer,NJ05,2026-06-03,8000.5,19
+TWLO,buy,2026-05-04,1001,15000,JT Twilio Inc. Class A Common Stock,Josh Gottheimer,NJ05,2026-06-03,8000.5,30
+ARLP,buy,2026-05-15,1001,15000,"Alliance Resource Partners, L.P. -",Virginia Foxx,NC05,2026-06-02,8000.5,18
+BRK.B,sell,2026-02-10,1001,15000,JT Berkshire Hathaway Inc. New,Christian D. Menefee,TX18,2026-06-01,8000.5,111
+PINS,sell,2026-02-17,1001,15000,"SP Pinterest, Inc. Class A Common Stock",Christian D. Menefee,TX18,2026-06-01,8000.5,104
+,buy,2026-05-14,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-05-31,8000.5,17
+,buy,2026-05-15,1001,15000,"Alpine Investors IX, LP (GLAS Funds,",Max Miller,OH07,2026-05-29,8000.5,14
+GOOGL,sell,2026-05-15,1001,15000,Alphabet Inc. - Class A Common,David J. Taylor,OH02,2026-05-28,8000.5,13
+,sell,2026-05-15,1001,15000,Apple Inc. - Common Stock (AAPL),David J. Taylor,OH02,2026-05-28,8000.5,13
+,sell,2026-05-15,1001,15000,Apple Inc. - Common Stock (AAPL),David J. Taylor,OH02,2026-05-28,8000.5,13
+,buy,2026-05-15,1001,15000,AT&T Inc. (T) [ST],David J. Taylor,OH02,2026-05-28,8000.5,13
+,buy,2026-05-15,1001,15000,AT&T Inc. (T) [ST],David J. Taylor,OH02,2026-05-28,8000.5,13
+,buy,2026-05-15,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-05-28,8000.5,13
+,buy,2026-05-15,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-05-28,8000.5,13
+MEDP,buy,2026-05-15,1001,15000,"Medpace Holdings, Inc. - Common",David J. Taylor,OH02,2026-05-28,8000.5,13
+MEDP,buy,2026-05-15,1001,15000,"Medpace Holdings, Inc. - Common",David J. Taylor,OH02,2026-05-28,8000.5,13
+PH,buy,2026-05-15,1001,15000,Parker-Hannifin Corporation,David J. Taylor,OH02,2026-05-28,8000.5,13
+PH,buy,2026-05-15,1001,15000,Parker-Hannifin Corporation,David J. Taylor,OH02,2026-05-28,8000.5,13
+ORLY,sell,2026-04-24,1001,15000,"O'Reilly Automotive, Inc. - Common",Jonathan Jackson,IL01,2026-05-27,8000.5,33
+THC,sell,2026-04-15,1001,15000,SP Tenet Healthcare Corporation,Jonathan Jackson,IL01,2026-05-27,8000.5,42
+FCNCA,sell,2026-04-14,1001,15000,"First Citizens BancShares, Inc. - Class",Thomas H. Kean,NJ07,2026-05-22,8000.5,38
+TTWO,sell,2026-04-21,1001,15000,"Take-Two Interactive Software, Inc. -",Thomas H. Kean,NJ07,2026-05-22,8000.5,31
+TXN,buy,2026-04-14,1001,15000,Texas Instruments Incorporated -,Thomas H. Kean,NJ07,2026-05-22,8000.5,38
+,buy,2026-04-27,1001,15000,"JT Advanced Micro Devices, Inc. (AMD)",Josh Gottheimer,NJ05,2026-05-19,8000.5,22
+,buy,2026-04-23,1001,15000,"JT Advanced Micro Devices, Inc. (AMD)",Josh Gottheimer,NJ05,2026-05-19,8000.5,26
+ALLY,sell,2026-04-09,1001,15000,JT Ally Financial Inc. Common Stock,Josh Gottheimer,NJ05,2026-05-19,8000.5,40
+,sell,2026-04-09,1001,15000,JT AT&T Inc. (T) [ST],Josh Gottheimer,NJ05,2026-05-19,8000.5,40
+,buy,2026-04-06,1001,15000,"JT CBIZ, Inc. Common Stock (CBZ) [ST]",Josh Gottheimer,NJ05,2026-05-19,8000.5,43
+DLTR,sell,2026-04-09,1001,15000,"JT Dollar Tree, Inc. - Common Stock",Josh Gottheimer,NJ05,2026-05-19,8000.5,40
+FWRG,buy,2026-04-06,1001,15000,"JT First Watch Restaurant Group, Inc. -",Josh Gottheimer,NJ05,2026-05-19,8000.5,43
+FCX,buy,2026-04-15,1001,15000,"JT Freeport-McMoRan, Inc. Common",Josh Gottheimer,NJ05,2026-05-19,8000.5,34
+,buy,2026-04-16,1001,15000,"JT Goldman Sachs Group, Inc. (GS) [ST]",Josh Gottheimer,NJ05,2026-05-19,8000.5,33
+,buy,2026-04-13,1001,15000,JT Infineon Technologies AG (IFNNY),Josh Gottheimer,NJ05,2026-05-19,8000.5,36
+,buy,2026-04-13,1001,15000,"JT Intapp, Inc. - Common Stock (INTA)",Josh Gottheimer,NJ05,2026-05-19,8000.5,36
+MKTX,sell,2026-04-09,1001,15000,"JT MarketAxess Holdings, Inc. -",Josh Gottheimer,NJ05,2026-05-19,8000.5,40
+NTES,buy,2026-04-06,1001,15000,"JT NetEase, Inc. - American Depositary",Josh Gottheimer,NJ05,2026-05-19,8000.5,43
+NOW,sell,2026-04-24,1001,15000,"JT ServiceNow, Inc. Common Stock",Josh Gottheimer,NJ05,2026-05-19,8000.5,25
+,sell,2026-04-09,1001,15000,JT Valley National Bancorp (VLY) [ST],Josh Gottheimer,NJ05,2026-05-19,8000.5,40
+IHG,buy,2026-05-07,1001,15000,Intercontinental Hotels Group,Tim Moore,NC14,2026-05-19,8000.5,12
+RYCEY,buy,2026-05-07,1001,15000,ROLLS ROYCE HLDGS S/ADR,Tim Moore,NC14,2026-05-19,8000.5,12
+CODI,sell,2026-05-05,1001,15000,D/B/A Compass Diversified Holdings,Brian Babin,TX36,2026-05-18,8000.5,13
+,sell,2026-05-05,1001,15000,Enbridge Inc Common Stock (ENB),Brian Babin,TX36,2026-05-18,8000.5,13
+FIP,sell,2026-05-05,1001,15000,FTAI Infrastructure Inc. - Common,Brian Babin,TX36,2026-05-18,8000.5,13
+IAG,sell,2026-05-05,1001,15000,Iamgold Corporation Ordinary Shares,Brian Babin,TX36,2026-05-18,8000.5,13
+RRC,sell,2026-05-05,1001,15000,Range Resources Corporation,Brian Babin,TX36,2026-05-18,8000.5,13
+,sell,2026-05-05,1001,15000,SOUTH32 LTD SPNS/ADR (SOUHY),Brian Babin,TX36,2026-05-18,8000.5,13
+WTSHF,sell,2026-05-05,1001,15000,WESTSHORE TERM INVST CP,Brian Babin,TX36,2026-05-18,8000.5,13
+,sell,2026-05-05,1001,15000,Woodside Energy Group Limited,Brian Babin,TX36,2026-05-18,8000.5,13
+,buy,2026-05-08,1001,15000,JPMORGAN CHASE &CO NOTE,William R. Keating,MA09,2026-05-18,8000.5,10
+,buy,2026-05-08,1001,15000,NORTHROP GRUMMAN CORP,William R. Keating,MA09,2026-05-18,8000.5,10
+,buy,2026-04-29,1001,15000,OTIS WORLDWIDE CORP NOTE,William R. Keating,MA09,2026-05-18,8000.5,19
+,buy,2026-05-08,1001,15000,SIMON PPTY GROUP LP NOTE,William R. Keating,MA09,2026-05-18,8000.5,10
+,buy,2026-04-17,1001,15000,T MOBILE USA INC NOTE CALL,William R. Keating,MA09,2026-05-18,8000.5,31
+,buy,2026-04-30,1001,15000,UNITED STATES TREAS BILLS,William R. Keating,MA09,2026-05-18,8000.5,18
+,buy,2026-05-08,1001,15000,VMWARE LLC NOTE CALL MAKE,William R. Keating,MA09,2026-05-18,8000.5,10
+SFGYY,buy,2025-12-26,1001,15000,2000154444 SONY FINL GROUP INC U/ADR,Steve Cohen,TN09,2026-05-15,8000.5,140
+AMT,sell,2026-05-11,1001,15000,American Tower Corporation,Dwight Evans,PA03,2026-05-15,8000.5,4
+LPLA,sell,2025-04-02,1001,15000,SP LPL Financial Holdings Inc. -,Valerie Hoyle,OR04,2026-05-15,8000.5,408
+CMG,sell,2026-04-02,1001,15000,"Chipotle Mexican Grill, Inc. Common",Byron Donalds,FL19,2026-05-13,8000.5,41
+CMG,sell,2026-04-02,1001,15000,"SP Chipotle Mexican Grill, Inc. Common",Byron Donalds,FL19,2026-05-13,8000.5,41
+LLY,buy,2026-04-02,1001,15000,SP Eli Lilly and Company Common Stock,Byron Donalds,FL19,2026-05-13,8000.5,41
+LLY,buy,2026-04-02,1001,15000,Eli Lilly and Company Common Stock,Byron Donalds,FL19,2026-05-13,8000.5,41
+,sell,2026-04-02,1001,15000,Intuit Inc. - Common Stock (INTU),Byron Donalds,FL19,2026-05-13,8000.5,41
+,sell,2026-04-02,1001,15000,SP Intuit Inc. - Common Stock (INTU),Byron Donalds,FL19,2026-05-13,8000.5,41
+MRVL,buy,2026-04-02,1001,15000,"SP Marvell Technology, Inc. - Common",Byron Donalds,FL19,2026-05-13,8000.5,41
+MRVL,buy,2026-04-02,1001,15000,"Marvell Technology, Inc. - Common",Byron Donalds,FL19,2026-05-13,8000.5,41
+,buy,2026-04-15,1001,15000,SP Apple Inc. - Common Stock (AAPL),John McGuire,VA05,2026-05-13,8000.5,28
+MSFT,buy,2026-04-15,1001,15000,SP Microsoft Corporation - Common,John McGuire,VA05,2026-05-13,8000.5,28
+NVDA,buy,2026-04-15,1001,15000,SP NVIDIA Corporation - Common Stock,John McGuire,VA05,2026-05-13,8000.5,28
+,sell,2026-04-17,1001,15000,American Tower Corporation (AMT),Richard Dean Dr McCormick,GA06,2026-05-12,8000.5,25
+INTC,sell,2026-04-09,1001,15000,SP Intel Corporation - Common Stock,Cliff Bentz,OR02,2026-05-09,8000.5,30
+CARR,buy,2026-05-01,1001,15000,Carrier Global Corporation Common,Maria Elvira Salazar,FL27,2026-05-08,8000.5,7
+,buy,2026-04-20,1001,15000,Sherwin-Williams Company (SHW),Maria Elvira Salazar,FL27,2026-05-08,8000.5,18
+URI,buy,2026-04-24,1001,15000,"United Rentals, Inc. Common Stock",Maria Elvira Salazar,FL27,2026-05-08,8000.5,14
+UNH,buy,2026-04-22,1001,15000,UnitedHealth Group Incorporated,Maria Elvira Salazar,FL27,2026-05-08,8000.5,16
+UNH,buy,2026-04-22,1001,15000,UnitedHealth Group Incorporated,Maria Elvira Salazar,FL27,2026-05-08,8000.5,16
+VOYG,buy,2026-04-14,1001,15000,"Voyager Technologies, Inc. Class A",Maria Elvira Salazar,FL27,2026-05-08,8000.5,24
+ACN,sell,2026-04-14,1001,15000,Accenture plc Class A Ordinary Shares,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+,buy,2026-04-14,1001,15000,Adobe Inc. - Common Stock (ADBE),Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+ARE,buy,2026-04-14,1001,15000,"Alexandria Real Estate Equities, Inc.",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+AMZN,buy,2026-04-14,1001,15000,"Amazon.com, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+AMZN,buy,2026-04-22,1001,15000,"Amazon.com, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,16
+APO,buy,2026-04-14,1001,15000,"Apollo Global Management, Inc.",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+BKNG,buy,2026-04-14,1001,15000,Booking Holdings Inc. - Common,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+BBIO,buy,2026-04-29,1001,15000,"BridgeBio Pharma, Inc. - Common",Gilbert Cisneros,CA31,2026-05-08,8000.5,9
+BR,buy,2026-04-14,1001,15000,"Broadridge Financial Solutions, Inc.",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+CVNA,buy,2026-04-14,1001,15000,Carvana Co. Class A Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+COIN,buy,2026-04-14,1001,15000,"Coinbase Global, Inc. - Class A",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+CAG,buy,2026-04-14,1001,15000,"ConAgra Brands, Inc. Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+CRWD,sell,2026-04-14,1001,15000,"CrowdStrike Holdings, Inc. - Class A",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+DDOG,sell,2026-04-14,1001,15000,"Datadog, Inc. - Class A Common",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+DPZ,sell,2026-04-14,1001,15000,Domino's Pizza Inc - Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+DASH,buy,2026-05-01,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+DASH,buy,2026-04-15,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,23
+DASH,buy,2026-04-14,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+DASH,buy,2026-04-06,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,32
+DASH,buy,2026-04-13,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,25
+LLY,buy,2026-04-14,1001,15000,Eli Lilly and Company Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+EPAM,sell,2026-04-14,1001,15000,"EPAM Systems, Inc. Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+,sell,2026-04-14,1001,15000,"Equifax, Inc. Common Stock (EFX)",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+FICO,sell,2026-04-14,1001,15000,Fair Isaac Corporation Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+FIS,sell,2026-04-14,1001,15000,Fidelity National Information,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+FSV,buy,2026-05-01,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+FSV,buy,2026-04-24,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-05-08,8000.5,14
+FTNT,sell,2026-04-14,1001,15000,"Fortinet, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+,sell,2026-04-14,1001,15000,"Gartner, Inc. Common Stock (IT) [ST]",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+GEN,buy,2026-04-14,1001,15000,Gen Digital Inc. - Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+GIL,buy,2026-04-24,1001,15000,"Gildan Activewear, Inc. Class A Sub.",Gilbert Cisneros,CA31,2026-05-08,8000.5,14
+GIL,buy,2026-04-27,1001,15000,"Gildan Activewear, Inc. Class A Sub.",Gilbert Cisneros,CA31,2026-05-08,8000.5,11
+GIL,buy,2026-04-29,1001,15000,"Gildan Activewear, Inc. Class A Sub.",Gilbert Cisneros,CA31,2026-05-08,8000.5,9
+GIL,buy,2026-04-22,1001,15000,"Gildan Activewear, Inc. Class A Sub.",Gilbert Cisneros,CA31,2026-05-08,8000.5,16
+GPN,buy,2026-04-14,1001,15000,Global Payments Inc. Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+GDDY,buy,2026-04-14,1001,15000,GoDaddy Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+HESAF,sell,2026-04-23,1001,15000,Hermes Intl S A Ordinary Shares,Gilbert Cisneros,CA31,2026-05-08,8000.5,15
+IP,sell,2026-04-14,1001,15000,International Paper Company,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+JKHY,sell,2026-04-14,1001,15000,"Jack Henry & Associates, Inc. -",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+LPLA,buy,2026-05-01,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+LPLA,buy,2026-04-06,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-05-08,8000.5,32
+LITE,buy,2026-04-14,1001,15000,Lumentum Holdings Inc. - Common,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+NWS,buy,2026-04-14,1001,15000,News Corporation - Class B Common,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+OMC,sell,2026-04-14,1001,15000,Omnicom Group Inc. Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+,buy,2026-04-14,1001,15000,"Palo Alto Networks, Inc. (PANW) [ST]",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+PAYX,buy,2026-04-14,1001,15000,"Paychex, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+PAYC,sell,2026-04-14,1001,15000,"Paycom Software, Inc. Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+,buy,2026-05-01,1001,15000,"Revvity, Inc. Common Stock (RVTY)",Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+HOOD,buy,2026-04-14,1001,15000,"Robinhood Markets, Inc. - Class A",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+,buy,2026-04-14,1001,15000,"Roper Technologies, Inc. (ROP) [ST]",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+ST,buy,2026-05-01,1001,15000,Sensata Technologies Holding plc,Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+,buy,2026-04-24,1001,15000,SONY GROUP CORP (SNEJF) [ST],Gilbert Cisneros,CA31,2026-05-08,8000.5,14
+SSNC,sell,2026-05-01,1001,15000,"SS&C Technologies Holdings, Inc. -",Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+,buy,2026-05-01,1001,15000,STERIS plc (STE) [ST],Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+,buy,2026-04-29,1001,15000,STERIS plc (STE) [ST],Gilbert Cisneros,CA31,2026-05-08,8000.5,9
+,buy,2026-04-14,1001,15000,"Tesla, Inc. - Common Stock (TSLA)",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+KHC,sell,2026-04-14,1001,15000,The Kraft Heinz Company - Common,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+TTD,sell,2026-04-14,1001,15000,"The Trade Desk, Inc. - Class A",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+,buy,2026-04-14,1001,15000,Trimble Inc. - Common Stock (TRMB),Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+UBER,buy,2026-04-14,1001,15000,"Uber Technologies, Inc. Common",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+UNH,buy,2026-04-14,1001,15000,UnitedHealth Group Incorporated,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+,buy,2026-04-06,1001,15000,Veralto Corp Common Stock (VLTO),Gilbert Cisneros,CA31,2026-05-08,8000.5,32
+,buy,2026-04-13,1001,15000,Veralto Corp Common Stock (VLTO),Gilbert Cisneros,CA31,2026-05-08,8000.5,25
+,buy,2026-05-01,1001,15000,Veralto Corp Common Stock (VLTO),Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+VRSK,sell,2026-04-14,1001,15000,"Verisk Analytics, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+VZ,buy,2026-04-14,1001,15000,Verizon Communications Inc.,Gilbert Cisneros,CA31,2026-05-08,8000.5,24
+W,buy,2026-05-01,1001,15000,Wayfair Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-05-08,8000.5,7
+,buy,2026-04-30,1001,15000,JT Southeast Energy Auth Coop Dist Ala,Suzan K. DelBene,WA01,2026-05-08,8000.5,8
+AVGO,sell,2026-04-27,1001,15000,Broadcom Inc. - Common Stock,David J. Taylor,OH02,2026-05-07,8000.5,10
+AVGO,sell,2026-04-27,1001,15000,Broadcom Inc. - Common Stock,David J. Taylor,OH02,2026-05-07,8000.5,10
+,sell,2026-04-27,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-05-07,8000.5,10
+,buy,2026-04-27,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-05-07,8000.5,10
+LRCX,sell,2026-04-27,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-05-07,8000.5,10
+LRCX,sell,2026-04-27,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-05-07,8000.5,10
+,buy,2026-04-27,1001,15000,Procter & Gamble Company (PG) [ST],David J. Taylor,OH02,2026-05-07,8000.5,10
+,buy,2026-04-27,1001,15000,Procter & Gamble Company (PG) [ST],David J. Taylor,OH02,2026-05-07,8000.5,10
+,buy,2026-04-27,1001,15000,Progressive Corporation (PGR) [ST],David J. Taylor,OH02,2026-05-07,8000.5,10
+,buy,2026-04-27,1001,15000,Visa Inc. (V) [ST],David J. Taylor,OH02,2026-05-07,8000.5,10
+,buy,2026-04-01,1001,15000,Coca-Cola Company (KO) [ST],Lloyd Doggett,TX37,2026-05-06,8000.5,35
+TECH,sell,2026-04-08,1001,15000,DC Bio-Techne Corp - Common Stock,April McClain Delaney,MD06,2026-05-06,8000.5,28
+ENTG,buy,2026-04-15,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-05-06,8000.5,21
+MKL,buy,2026-04-30,1001,15000,DC Markel Group Inc. Common Stock,April McClain Delaney,MD06,2026-05-06,8000.5,6
+NDAQ,buy,2026-04-24,1001,15000,"DC Nasdaq, Inc. - Common Stock",April McClain Delaney,MD06,2026-05-06,8000.5,12
+PKG,buy,2026-04-29,1001,15000,DC Packaging Corporation of America,April McClain Delaney,MD06,2026-05-06,8000.5,7
+PKG,buy,2026-04-24,1001,15000,DC Packaging Corporation of America,April McClain Delaney,MD06,2026-05-06,8000.5,12
+,buy,2026-04-30,1001,15000,DC STERIS plc (STE) [ST],April McClain Delaney,MD06,2026-05-06,8000.5,6
+TDG,buy,2026-04-29,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-05-06,8000.5,7
+TDG,buy,2026-04-20,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-05-06,8000.5,16
+TDG,buy,2026-04-15,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-05-06,8000.5,21
+TDG,buy,2026-04-17,1001,15000,DC Transdigm Group Incorporated,April McClain Delaney,MD06,2026-05-06,8000.5,19
+,buy,2026-04-14,1001,15000,JT Cavall [OI],Kelly Louise Morrison,MN03,2026-05-05,8000.5,21
+,sell,2026-04-23,1001,15000,ENB FINANCIAL CORP PA (ENBP),Lloyd K. Smucker,PA11,2026-04-30,8000.5,7
+PRU,sell,2026-04-23,1001,15000,"Prudential Financial, Inc. Common",Lloyd K. Smucker,PA11,2026-04-30,8000.5,7
+TFC,sell,2026-04-17,1001,15000,Truist Financial Corporation Common,Lloyd K. Smucker,PA11,2026-04-30,8000.5,13
+VZ,sell,2026-04-23,1001,15000,Verizon Communications Inc.,Lloyd K. Smucker,PA11,2026-04-30,8000.5,7
+ACN,sell,2026-03-23,1001,15000,DC Accenture plc Class A Ordinary,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+ACN,sell,2026-03-23,1001,15000,DC Accenture plc Class A Ordinary,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+ACN,sell,2026-03-23,1001,15000,Accenture plc Class A Ordinary,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+AXP,buy,2026-03-31,1001,15000,American Express Company Common,Jared Moskowitz,FL23,2026-04-30,8000.5,30
+ASML,buy,2026-03-31,1001,15000,ASML Holding N.V. - New York,Jared Moskowitz,FL23,2026-04-30,8000.5,30
+ASML,buy,2026-03-23,1001,15000,DC ASML Holding N.V. - New York,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+ASML,buy,2026-03-23,1001,15000,DC ASML Holding N.V. - New York,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+ASML,buy,2026-03-23,1001,15000,ASML Holding N.V. - New York,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+ADP,sell,2026-03-23,1001,15000,"DC Automatic Data Processing, Inc. -",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+ADP,sell,2026-03-23,1001,15000,"DC Automatic Data Processing, Inc. -",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+ADP,sell,2026-03-23,1001,15000,"Automatic Data Processing, Inc. -",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+AVGO,buy,2026-03-31,1001,15000,Broadcom Inc. - Common Stock,Jared Moskowitz,FL23,2026-04-30,8000.5,30
+BRO,sell,2026-03-23,1001,15000,"DC Brown & Brown, Inc. Common Stock",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+BRO,sell,2026-03-23,1001,15000,"DC Brown & Brown, Inc. Common Stock",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+BRO,sell,2026-03-23,1001,15000,"Brown & Brown, Inc. Common Stock",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-31,1001,15000,"Cencora, Inc. Common Stock (COR)",Jared Moskowitz,FL23,2026-04-30,8000.5,30
+,buy,2026-03-23,1001,15000,"DC Cencora, Inc. Common Stock (COR)",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-23,1001,15000,"Cencora, Inc. Common Stock (COR)",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-31,1001,15000,Chubb Limited Common Stock (CB),Jared Moskowitz,FL23,2026-04-30,8000.5,30
+,buy,2026-03-31,1001,15000,GE Aerospace Common Stock (GE),Jared Moskowitz,FL23,2026-04-30,8000.5,30
+,buy,2026-03-23,1001,15000,DC GE Aerospace Common Stock (GE),Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-23,1001,15000,GE Aerospace Common Stock (GE),Jared Moskowitz,FL23,2026-04-30,8000.5,38
+GD,buy,2026-03-31,1001,15000,General Dynamics Corporation,Jared Moskowitz,FL23,2026-04-30,8000.5,30
+GD,buy,2026-03-23,1001,15000,DC General Dynamics Corporation,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+GD,buy,2026-03-23,1001,15000,General Dynamics Corporation,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-31,1001,15000,"Home Depot, Inc. (HD) [ST]",Jared Moskowitz,FL23,2026-04-30,8000.5,30
+MCD,buy,2026-03-31,1001,15000,McDonald's Corporation Common,Jared Moskowitz,FL23,2026-04-30,8000.5,30
+MNST,buy,2026-03-23,1001,15000,DC Monster Beverage Corporation -,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+MNST,buy,2026-03-23,1001,15000,Monster Beverage Corporation -,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+MSI,buy,2026-03-23,1001,15000,"DC Motorola Solutions, Inc. Common",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+MSI,buy,2026-03-23,1001,15000,"Motorola Solutions, Inc. Common",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-31,1001,15000,"Motorola Solutions, Inc. Common",Jared Moskowitz,FL23,2026-04-30,8000.5,30
+ORCL,sell,2026-03-23,1001,15000,DC Oracle Corporation Common Stock,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+ORCL,sell,2026-03-23,1001,15000,DC Oracle Corporation Common Stock,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-31,1001,15000,"Palo Alto Networks, Inc. (PANW)",Jared Moskowitz,FL23,2026-04-30,8000.5,30
+,buy,2026-03-23,1001,15000,"DC Palo Alto Networks, Inc. (PANW)",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-23,1001,15000,"Palo Alto Networks, Inc. (PANW)",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+PH,buy,2026-03-23,1001,15000,DC Parker-Hannifin Corporation,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+PH,buy,2026-03-23,1001,15000,Parker-Hannifin Corporation,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-31,1001,15000,Parker-Hannifin Corporation,Jared Moskowitz,FL23,2026-04-30,8000.5,30
+,sell,2026-03-23,1001,15000,DC The Cigna Group Common Stock (CI),Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,sell,2026-03-23,1001,15000,The Cigna Group Common Stock (CI),Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-23,1001,15000,"TJX Companies, Inc. (TJX) [ST]",Jared Moskowitz,FL23,2026-04-30,8000.5,38
+TSCO,sell,2026-03-23,1001,15000,DC Tractor Supply Company - Common,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+TSCO,sell,2026-03-23,1001,15000,DC Tractor Supply Company - Common,Jared Moskowitz,FL23,2026-04-30,8000.5,38
+,buy,2026-03-26,1001,15000,SP Allocate Alpha Fund II LP [OT],Scott H. Peters,CA50,2026-04-29,8000.5,34
+,buy,2026-03-25,1001,15000,SP Allocate Premier Access Fund [OT],Scott H. Peters,CA50,2026-04-29,8000.5,35
+,buy,2026-04-02,1001,15000,"Mercato Partners Traverse IV QP, LP",Max Miller,OH07,2026-04-28,8000.5,26
+,buy,2026-04-21,1001,15000,Cohen & Steers Tax-Advantaged,Debbie Dingell,MI06,2026-04-28,8000.5,7
+,sell,2026-03-16,1001,15000,METROPOLITAN GOVT NA,Steve Cohen,TN09,2026-04-28,8000.5,43
+FMAO,buy,2026-04-20,1001,15000,"SP Farmers & Merchants Bancorp, Inc.",Robert E. Latta,OH05,2026-04-24,8000.5,4
+GEHC,sell,2026-03-25,1001,15000,GE HealthCare Technologies Inc. -,Terri A. Sewell,AL07,2026-04-21,8000.5,27
+,buy,2026-03-19,1001,15000,Boeing Company (BA) [ST],Maria Elvira Salazar,FL27,2026-04-21,8000.5,33
+CSCO,buy,2026-03-19,1001,15000,"Cisco Systems, Inc. - Common Stock",Maria Elvira Salazar,FL27,2026-04-21,8000.5,33
+,buy,2026-03-19,1001,15000,"Citigroup, Inc. Common Stock (C)",Maria Elvira Salazar,FL27,2026-04-21,8000.5,33
+FDX,buy,2026-03-25,1001,15000,FedEx Corporation Common Stock,Maria Elvira Salazar,FL27,2026-04-21,8000.5,27
+,buy,2026-03-24,1001,15000,GE Aerospace Common Stock (GE),Maria Elvira Salazar,FL27,2026-04-21,8000.5,28
+,buy,2026-03-19,1001,15000,"NVR, Inc. Common Stock (NVR) [ST]",Maria Elvira Salazar,FL27,2026-04-21,8000.5,33
+PTON,buy,2026-03-19,1001,15000,"Peloton Interactive, Inc. - Common",Maria Elvira Salazar,FL27,2026-04-21,8000.5,33
+PTON,buy,2026-03-19,1001,15000,"Peloton Interactive, Inc. - Common",Maria Elvira Salazar,FL27,2026-04-21,8000.5,33
+URI,buy,2026-03-25,1001,15000,"United Rentals, Inc. Common Stock",Maria Elvira Salazar,FL27,2026-04-21,8000.5,27
+VG,buy,2026-03-19,1001,15000,"Venture Global, Inc. Class A common",Maria Elvira Salazar,FL27,2026-04-21,8000.5,33
+,buy,2026-03-19,1001,15000,Whirlpool Corporation Common,Maria Elvira Salazar,FL27,2026-04-21,8000.5,33
+TSM,buy,2026-04-09,1001,15000,Taiwan Semiconductor,Cleo Fields,LA06,2026-04-20,8000.5,11
+,buy,2026-03-03,1001,15000,SP Apollo Debt Solutions BDC Class S,Sheri Biggs,SC03,2026-04-16,8000.5,44
+,buy,2026-03-27,1001,15000,SP Apollo Debt Solutions BDC Class S,Sheri Biggs,SC03,2026-04-16,8000.5,20
+,buy,2026-03-30,1001,15000,SP Oaktree Strategic Credit Fund Class S,Sheri Biggs,SC03,2026-04-16,8000.5,17
+AXP,sell,2026-04-07,1001,15000,American Express Company Common,Rick Larsen,WA02,2026-04-15,8000.5,8
+AWK,sell,2026-04-07,1001,15000,"American Water Works Company,",Rick Larsen,WA02,2026-04-15,8000.5,8
+BR,sell,2026-04-07,1001,15000,"Broadridge Financial Solutions, Inc.",Rick Larsen,WA02,2026-04-15,8000.5,8
+CARR,buy,2026-04-07,1001,15000,Carrier Global Corporation Common,Rick Larsen,WA02,2026-04-15,8000.5,8
+CASY,buy,2026-04-07,1001,15000,"Caseys General Stores, Inc. - Common",Rick Larsen,WA02,2026-04-15,8000.5,8
+NEE,buy,2026-04-07,1001,15000,"NextEra Energy, Inc. Common Stock",Rick Larsen,WA02,2026-04-15,8000.5,8
+PAYX,sell,2026-04-07,1001,15000,"Paychex, Inc. - Common Stock",Rick Larsen,WA02,2026-04-15,8000.5,8
+SNDA,sell,2026-04-07,1001,15000,"JT Sonida Senior Living, Inc. Common",Rick Larsen,WA02,2026-04-15,8000.5,8
+WAB,buy,2026-04-07,1001,15000,Westinghouse Air Brake Technologies,Rick Larsen,WA02,2026-04-15,8000.5,8
+,buy,2026-03-18,1001,15000,"SP IonQ, Inc. Common Stock (IONQ)",Greg Steube,FL17,2026-04-14,8000.5,27
+,buy,2026-03-31,1001,15000,Amcor plc Ordinary Shares (AMCR),Thomas H. Kean,NJ07,2026-04-13,8000.5,13
+,buy,2026-03-26,1001,15000,Linde plc - Ordinary Shares (LIN),Thomas H. Kean,NJ07,2026-04-13,8000.5,18
+,buy,2026-03-20,1001,15000,"Netflix, Inc. - Common Stock (NFLX)",Byron Donalds,FL19,2026-04-08,8000.5,19
+,buy,2026-03-20,1001,15000,"SP Netflix, Inc. - Common Stock (NFLX)",Byron Donalds,FL19,2026-04-08,8000.5,19
+PYPL,buy,2026-03-13,1001,15000,"PayPal Holdings, Inc. - Common",Byron Donalds,FL19,2026-04-08,8000.5,26
+PYPL,buy,2026-03-13,1001,15000,"SP PayPal Holdings, Inc. - Common",Byron Donalds,FL19,2026-04-08,8000.5,26
+TTD,sell,2026-03-20,1001,15000,"The Trade Desk, Inc. - Class A",Byron Donalds,FL19,2026-04-08,8000.5,19
+TTD,sell,2026-03-20,1001,15000,"SP The Trade Desk, Inc. - Class A",Byron Donalds,FL19,2026-04-08,8000.5,19
+AMZN,sell,2026-03-09,1001,15000,"Amazon.com, Inc. - Common Stock",Jonathan Jackson,IL01,2026-04-08,8000.5,30
+,buy,2026-03-20,1001,15000,BP p.l.c. Common Stock (BP) [ST],Jonathan Jackson,IL01,2026-04-08,8000.5,19
+APD,buy,2026-03-05,1001,15000,"JT Air Products and Chemicals, Inc.",Josh Gottheimer,NJ05,2026-04-08,8000.5,34
+,sell,2026-03-12,1001,15000,JT Alcon Inc. Ordinary Shares (ALC),Josh Gottheimer,NJ05,2026-04-08,8000.5,27
+,sell,2026-03-05,1001,15000,"JT CBIZ, Inc. Common Stock (CBZ) [ST]",Josh Gottheimer,NJ05,2026-04-08,8000.5,34
+COLB,sell,2026-03-05,1001,15000,"JT Columbia Banking System, Inc. -",Josh Gottheimer,NJ05,2026-04-08,8000.5,34
+,buy,2026-03-24,1001,15000,JT Fabrinet Ordinary Shares (FN) [ST],Josh Gottheimer,NJ05,2026-04-08,8000.5,15
+FWRG,sell,2026-03-05,1001,15000,"JT First Watch Restaurant Group, Inc. -",Josh Gottheimer,NJ05,2026-04-08,8000.5,34
+,sell,2026-03-12,1001,15000,JT Infineon Technologies AG (IFNNY),Josh Gottheimer,NJ05,2026-04-08,8000.5,27
+,sell,2026-03-12,1001,15000,"JT Intapp, Inc. - Common Stock (INTA)",Josh Gottheimer,NJ05,2026-04-08,8000.5,27
+LZB,sell,2026-03-12,1001,15000,JT La-Z-Boy Incorporated Common,Josh Gottheimer,NJ05,2026-04-08,8000.5,27
+,sell,2026-03-05,1001,15000,"JT Phreesia, Inc. Common Stock (PHR)",Josh Gottheimer,NJ05,2026-04-08,8000.5,34
+SE,buy,2026-03-10,1001,15000,JT Sea Limited American Depositary,Josh Gottheimer,NJ05,2026-04-08,8000.5,29
+NOW,buy,2026-03-06,1001,15000,"JT ServiceNow, Inc. Common Stock",Josh Gottheimer,NJ05,2026-04-08,8000.5,33
+ABT,buy,2026-03-19,1001,15000,Abbott Laboratories Common Stock,Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+ADP,buy,2026-03-19,1001,15000,"Automatic Data Processing, Inc. -",Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+,buy,2026-03-19,1001,15000,"BlackRock, Inc. Common Stock (BLK)",Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+,buy,2026-03-19,1001,15000,"Home Depot, Inc. (HD) [ST]",Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+,buy,2026-03-19,1001,15000,"Home Depot, Inc. (HD) [ST]",Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+MSFT,buy,2026-03-19,1001,15000,Microsoft Corporation - Common,Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+MSFT,buy,2026-03-19,1001,15000,Microsoft Corporation - Common,Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+,buy,2026-03-19,1001,15000,UnitedHealth Group Incorporated,Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+UNH,buy,2026-03-19,1001,15000,UnitedHealth Group Incorporated,Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+MGK,buy,2026-03-19,1001,15000,Vanguard Mega Cap Growth ETF,Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+MGK,buy,2026-03-19,1001,15000,Vanguard Mega Cap Growth ETF,Richard Dean Dr McCormick,GA06,2026-04-07,8000.5,19
+ACN,buy,2026-03-13,1001,15000,Accenture plc Class A Ordinary Shares,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+AEIS,buy,2026-03-03,1001,15000,"Advanced Energy Industries, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+AVAV,buy,2026-03-03,1001,15000,"AeroVironment, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+AGIO,buy,2026-03-03,1001,15000,"Agios Pharmaceuticals, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+BABAF,buy,2026-03-27,1001,15000,ALIBABA GROUP HOLDING LTD,Gilbert Cisneros,CA31,2026-04-07,8000.5,11
+AMZN,buy,2026-03-16,1001,15000,"Amazon.com, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,22
+APO,sell,2026-03-13,1001,15000,"Apollo Global Management, Inc.",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+APP,buy,2026-03-13,1001,15000,Applovin Corporation - Class A,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+ARQT,buy,2026-03-03,1001,15000,"Arcutis Biotherapeutics, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+ATRC,buy,2026-03-03,1001,15000,"AtriCure, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+AVNT,buy,2026-03-03,1001,15000,Avient Corporation Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+,buy,2026-03-03,1001,15000,"Azenta, Inc. - Common Stock (AZTA)",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+SQ,buy,2026-03-13,1001,15000,"Block, Inc. Class A Common Stock,",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+BKNG,buy,2026-03-13,1001,15000,Booking Holdings Inc. - Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+BOOT,buy,2026-03-03,1001,15000,"Boot Barn Holdings, Inc. Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+BBIO,buy,2026-03-03,1001,15000,"BridgeBio Pharma, Inc. - Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+BBIO,buy,2026-03-19,1001,15000,"BridgeBio Pharma, Inc. - Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,19
+BBIO,buy,2026-03-18,1001,15000,"BridgeBio Pharma, Inc. - Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,20
+CDRE,buy,2026-03-16,1001,15000,"Cadre Holdings, Inc. Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,22
+CATY,buy,2026-03-03,1001,15000,Cathay General Bancorp - Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+CENTA,buy,2026-03-03,1001,15000,Central Garden & Pet Company -,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+SKY,buy,2026-03-03,1001,15000,"Champion Homes, Inc. Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+CHTR,buy,2026-03-13,1001,15000,"Charter Communications, Inc. - Class",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+CTSH,buy,2026-03-13,1001,15000,Cognizant Technology Solutions,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+,buy,2026-03-25,1001,15000,Coherent Corp. (COHR) [ST],Gilbert Cisneros,CA31,2026-04-07,8000.5,13
+CAG,sell,2026-03-13,1001,15000,"ConAgra Brands, Inc. Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+GLW,buy,2026-03-25,1001,15000,Corning Incorporated Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,13
+CSGP,buy,2026-03-13,1001,15000,"CoStar Group, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+CRNX,buy,2026-03-03,1001,15000,"Crinetics Pharmaceuticals, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+CRWD,buy,2026-03-13,1001,15000,"CrowdStrike Holdings, Inc. - Class A",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+CSW,buy,2026-03-03,1001,15000,"CSW Industrials, Inc. Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+DDOG,buy,2026-03-13,1001,15000,"Datadog, Inc. - Class A Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+DASH,buy,2026-03-18,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,20
+DASH,buy,2026-03-27,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,11
+EPAC,buy,2026-03-03,1001,15000,Enerpac Tool Group Corp. Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+EPAM,buy,2026-03-13,1001,15000,"EPAM Systems, Inc. Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+,buy,2026-03-13,1001,15000,"Equifax, Inc. Common Stock (EFX)",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+EG,sell,2026-03-13,1001,15000,"Everest Group, Ltd. Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+FDS,buy,2026-03-13,1001,15000,FactSet Research Systems Inc.,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+FICO,buy,2026-03-13,1001,15000,Fair Isaac Corporation Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+FSS,buy,2026-03-09,1001,15000,Federal Signal Corporation Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,29
+FIS,buy,2026-03-13,1001,15000,Fidelity National Information,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+FSV,buy,2026-03-18,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,20
+FSV,buy,2026-03-27,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,11
+,buy,2026-03-13,1001,15000,"Fiserv, Inc. - Common Stock (FISV)",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+FTNT,buy,2026-03-13,1001,15000,"Fortinet, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+FOX,buy,2026-03-13,1001,15000,Fox Corporation - Class B Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+,buy,2026-03-13,1001,15000,"Gartner, Inc. Common Stock (IT) [ST]",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+GTES,buy,2026-03-03,1001,15000,Gates Industrial Corporation plc,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+GMED,buy,2026-03-03,1001,15000,"Globus Medical, Inc. Class A Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+GDDY,sell,2026-03-13,1001,15000,GoDaddy Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+HALO,buy,2026-03-09,1001,15000,"Halozyme Therapeutics, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,29
+HLI,buy,2026-03-03,1001,15000,"Houlihan Lokey, Inc. Class A",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+,buy,2026-03-03,1001,15000,"IDACORP, Inc. Common Stock (IDA)",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+,buy,2026-03-03,1001,15000,ITT Inc. Common Stock (ITT) [ST],Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+,sell,2026-03-13,1001,15000,Kenvue Inc. Common Stock (KVUE),Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+,sell,2026-03-13,1001,15000,KeyCorp Common Stock (KEY) [ST],Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+LGN,buy,2026-03-03,1001,15000,Legence Corp. - Class A Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+LGND,buy,2026-03-03,1001,15000,Ligand Pharmaceuticals Incorporated,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+LPLA,buy,2026-03-27,1001,15000,LPL Financial Holdings Inc. -,Gilbert Cisneros,CA31,2026-04-07,8000.5,11
+LULU,sell,2026-03-13,1001,15000,lululemon athletica inc. - Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+MTSI,buy,2026-03-03,1001,15000,MACOM Technology Solutions,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+MELI,buy,2026-03-16,1001,15000,"MercadoLibre, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,22
+MU,buy,2026-03-25,1001,15000,"Micron Technology, Inc. - Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,13
+TAP,sell,2026-03-13,1001,15000,Molson Coors Beverage Company,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+NWE,buy,2026-03-03,1001,15000,"NorthWestern Energy Group, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+NVDA,buy,2026-03-13,1001,15000,NVIDIA Corporation - Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+OMC,buy,2026-03-13,1001,15000,Omnicom Group Inc. Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+PLTR,buy,2026-03-16,1001,15000,Palantir Technologies Inc. Class A,Gilbert Cisneros,CA31,2026-04-07,8000.5,22
+,buy,2026-03-13,1001,15000,"Palo Alto Networks, Inc. (PANW) [ST]",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+PSKY,buy,2026-03-13,1001,15000,Paramount Skydance Corporation -,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+PATK,buy,2026-03-03,1001,15000,"Patrick Industries, Inc. - Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+PAYC,buy,2026-03-13,1001,15000,"Paycom Software, Inc. Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+PYPL,buy,2026-03-13,1001,15000,"PayPal Holdings, Inc. - Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+,buy,2026-03-03,1001,15000,Primoris Services Corporation (PRIM),Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+RBC,buy,2026-03-03,1001,15000,RBC Bearings Incorporated Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+HOOD,sell,2026-03-13,1001,15000,"Robinhood Markets, Inc. - Class A",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+RHP,buy,2026-03-03,1001,15000,"Ryman Hospitality Properties, Inc.",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+SNDK,buy,2026-03-13,1001,15000,Sandisk Corporation - Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+SMTC,buy,2026-03-03,1001,15000,Semtech Corporation - Common,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+SARO,buy,2026-03-27,1001,15000,"StandardAero, Inc. Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,11
+SUPN,buy,2026-03-03,1001,15000,"Supernus Pharmaceuticals, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+TNDM,buy,2026-03-03,1001,15000,"Tandem Diabetes Care, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+TEL,buy,2026-03-18,1001,15000,TE Connectivity plc Ordinary Shares,Gilbert Cisneros,CA31,2026-04-07,8000.5,20
+TXRH,buy,2026-03-03,1001,15000,"Texas Roadhouse, Inc. - Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+,sell,2026-03-13,1001,15000,The Cigna Group Common Stock (CI),Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+TTD,buy,2026-03-13,1001,15000,"The Trade Desk, Inc. - Class A",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+COCO,buy,2026-03-03,1001,15000,"The Vita Coco Company, Inc. -",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+TDG,buy,2026-03-16,1001,15000,Transdigm Group Incorporated,Gilbert Cisneros,CA31,2026-04-07,8000.5,22
+TYL,buy,2026-03-13,1001,15000,"Tyler Technologies, Inc. Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+UBER,sell,2026-03-13,1001,15000,"Uber Technologies, Inc. Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+UFPI,buy,2026-03-03,1001,15000,"UFP Industries, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+RARE,buy,2026-03-03,1001,15000,Ultragenyx Pharmaceutical Inc. -,Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+UNH,buy,2026-03-13,1001,15000,UnitedHealth Group Incorporated,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+VCYT,buy,2026-03-03,1001,15000,"Veracyte, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-04-07,8000.5,35
+VICI,sell,2026-03-13,1001,15000,VICI Properties Inc. Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+WAT,buy,2026-03-18,1001,15000,Waters Corporation Common Stock,Gilbert Cisneros,CA31,2026-04-07,8000.5,20
+WDAY,buy,2026-03-13,1001,15000,"Workday, Inc. - Class A Common",Gilbert Cisneros,CA31,2026-04-07,8000.5,25
+GOOG,buy,2026-03-16,1001,15000,Alphabet Inc. - Class C Capital Stock,Cleo Fields,LA06,2026-04-07,8000.5,22
+BJ,sell,2026-03-05,1001,15000,"DC BJ's Wholesale Club Holdings, Inc.",April McClain Delaney,MD06,2026-04-06,8000.5,32
+EME,buy,2026-03-09,1001,15000,"DC EMCOR Group, Inc. Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,28
+EME,buy,2026-03-03,1001,15000,"DC EMCOR Group, Inc. Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,34
+EME,buy,2026-03-10,1001,15000,"DC EMCOR Group, Inc. Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,27
+ENTG,buy,2026-03-31,1001,15000,"DC Entegris, Inc. - Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,6
+JLL,sell,2026-03-13,1001,15000,DC Jones Lang LaSalle Incorporated,April McClain Delaney,MD06,2026-04-06,8000.5,24
+MLM,buy,2026-03-09,1001,15000,"DC Martin Marietta Materials, Inc.",April McClain Delaney,MD06,2026-04-06,8000.5,28
+NDAQ,buy,2026-03-09,1001,15000,"DC Nasdaq, Inc. - Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,28
+NDAQ,buy,2026-03-03,1001,15000,"DC Nasdaq, Inc. - Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,34
+NDAQ,buy,2026-03-04,1001,15000,"DC Nasdaq, Inc. - Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,33
+NDAQ,buy,2026-03-10,1001,15000,"DC Nasdaq, Inc. - Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,27
+NDAQ,buy,2026-03-31,1001,15000,"DC Nasdaq, Inc. - Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,6
+NDAQ,buy,2026-03-18,1001,15000,"DC Nasdaq, Inc. - Common Stock",April McClain Delaney,MD06,2026-04-06,8000.5,19
+PKG,buy,2026-03-20,1001,15000,DC Packaging Corporation of America,April McClain Delaney,MD06,2026-04-06,8000.5,17
+PKG,buy,2026-03-17,1001,15000,DC Packaging Corporation of America,April McClain Delaney,MD06,2026-04-06,8000.5,20
+,buy,2026-03-31,1001,15000,"DC Rollins, Inc. Common Stock (ROL)",April McClain Delaney,MD06,2026-04-06,8000.5,6
+SGI,buy,2026-03-31,1001,15000,DC Somnigroup International Inc.,April McClain Delaney,MD06,2026-04-06,8000.5,6
+SGI,buy,2026-03-13,1001,15000,DC Somnigroup International Inc.,April McClain Delaney,MD06,2026-04-06,8000.5,24
+SGI,buy,2026-03-16,1001,15000,DC Somnigroup International Inc.,April McClain Delaney,MD06,2026-04-06,8000.5,21
+SGI,buy,2026-03-09,1001,15000,DC Somnigroup International Inc.,April McClain Delaney,MD06,2026-04-06,8000.5,28
+,buy,2026-03-16,1001,15000,DC STERIS plc (STE) [ST],April McClain Delaney,MD06,2026-04-06,8000.5,21
+TSCO,buy,2026-03-16,1001,15000,DC Tractor Supply Company - Common,April McClain Delaney,MD06,2026-04-06,8000.5,21
+TSCO,buy,2026-03-04,1001,15000,DC Tractor Supply Company - Common,April McClain Delaney,MD06,2026-04-06,8000.5,33
+TSCO,buy,2026-03-31,1001,15000,DC Tractor Supply Company - Common,April McClain Delaney,MD06,2026-04-06,8000.5,6
+,buy,2024-05-16,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-04-06,8000.5,690
+,buy,2024-08-15,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-04-06,8000.5,599
+,buy,2024-11-14,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-04-06,8000.5,508
+,buy,2025-02-13,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-04-06,8000.5,417
+,buy,2025-05-15,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-04-06,8000.5,326
+,buy,2025-08-14,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-04-06,8000.5,235
+,buy,2025-11-13,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-04-06,8000.5,144
+,buy,2026-03-26,1001,15000,"Home Depot, Inc. (HD) [ST]",Lloyd Doggett,TX37,2026-04-06,8000.5,11
+IBM,buy,2026-03-10,1001,15000,International Business Machines,Lloyd Doggett,TX37,2026-04-06,8000.5,27
+JNJ,buy,2026-03-10,1001,15000,Johnson & Johnson Common Stock,Lloyd Doggett,TX37,2026-04-06,8000.5,27
+PPG,buy,2026-03-12,1001,15000,"PPG Industries, Inc. Common Stock",Lloyd Doggett,TX37,2026-04-06,8000.5,25
+BDX,sell,2026-03-17,15001,50000,"JT Becton, Dickinson and Company",Kevin Hern,OK01,2026-04-03,32500.5,17
+CTSH,sell,2026-03-17,15001,50000,JT Cognizant Technology Solutions,Kevin Hern,OK01,2026-04-03,32500.5,17
+CMCSA,sell,2026-03-17,15001,50000,JT Comcast Corporation - Class A,Kevin Hern,OK01,2026-04-03,32500.5,17
+EXAS,sell,2026-03-24,1001,15000,DC Exact Sciences Corporation -,Kevin Hern,OK01,2026-04-03,8000.5,10
+,sell,2026-03-17,15001,50000,JT Invesco Ltd Common Stock (IVZ),Kevin Hern,OK01,2026-04-03,32500.5,17
+,sell,2026-03-17,15001,50000,JT Kenvue Inc. Common Stock (KVUE),Kevin Hern,OK01,2026-04-03,32500.5,17
+MDT,sell,2026-03-20,15001,50000,JT Medtronic plc. Ordinary Shares,Kevin Hern,OK01,2026-04-03,32500.5,14
+TROW,sell,2026-03-20,15001,50000,"JT T. Rowe Price Group, Inc. - Common",Kevin Hern,OK01,2026-04-03,32500.5,14
+IBP,buy,2026-03-24,1001,15000,"Installed Building Products, Inc.",David J. Taylor,OH02,2026-04-02,8000.5,9
+,sell,2026-03-24,1001,15000,Kroger Company (KR) [ST],David J. Taylor,OH02,2026-04-02,8000.5,9
+,buy,2025-12-22,1001,15000,Cavall [OI],Kelly Louise Morrison,MN03,2026-04-02,8000.5,101
+,buy,2025-12-22,15001,50000,FluxAI [OI],Kelly Louise Morrison,MN03,2026-04-02,32500.5,101
+,buy,2026-03-15,15001,50000,StarCloud [OI],Kelly Louise Morrison,MN03,2026-04-02,32500.5,18
+,sell,2026-02-27,1001,15000,"DC Roper Technologies, Inc. (ROP) [ST]",Jared Moskowitz,FL23,2026-03-30,8000.5,31
+,sell,2026-02-27,1001,15000,"DC Roper Technologies, Inc. (ROP) [ST]",Jared Moskowitz,FL23,2026-03-30,8000.5,31
+,sell,2026-02-27,1001,15000,"Roper Technologies, Inc. (ROP) [ST]",Jared Moskowitz,FL23,2026-03-30,8000.5,31
+,buy,2026-03-13,1001,15000,"Alpine Investors IX, LP (GLAS Funds,",Max Miller,OH07,2026-03-30,8000.5,17
+,buy,2026-03-13,1001,15000,Riverside Acceleration Capital,Max Miller,OH07,2026-03-30,8000.5,17
+GEHC,sell,2026-03-23,1001,15000,GE HealthCare Technologies Inc. -,Warren Davidson,OH08,2026-03-25,8000.5,2
+,buy,2026-03-12,1001,15000,The Simply Good Foods Company -,Tim Moore,NC14,2026-03-24,8000.5,12
+SMPL,buy,2026-03-13,1001,15000,The Simply Good Foods Company -,Tim Moore,NC14,2026-03-24,8000.5,11
+,buy,2026-02-04,1001,15000,SP APOLLO DEBT SOLUTIONS BDC,Sheri Biggs,SC03,2026-03-21,8000.5,45
+KRSOX,buy,2026-02-04,1001,15000,SP KKR Real Estate Select Trust Class U,Sheri Biggs,SC03,2026-03-21,8000.5,45
+,buy,2026-02-27,1001,15000,SP OAKTREE STRATEGIC CREDIT,Sheri Biggs,SC03,2026-03-21,8000.5,22
+,buy,2026-02-06,1001,15000,SP OAKTREE STRATEGIC CREDIT,Sheri Biggs,SC03,2026-03-21,8000.5,43
+,sell,2026-02-15,1001,15000,SP US TSY DUE 02/15/26 [GS],Sheri Biggs,SC03,2026-03-21,8000.5,34
+CVX,sell,2026-03-12,1001,15000,Chevron Corporation Common Stock,David J. Taylor,OH02,2026-03-20,8000.5,8
+CVX,sell,2026-03-11,1001,15000,Chevron Corporation Common Stock,David J. Taylor,OH02,2026-03-20,8000.5,9
+FITB,buy,2026-03-11,1001,15000,Fifth Third Bancorp - Common Stock,David J. Taylor,OH02,2026-03-20,8000.5,9
+,buy,2026-03-12,1001,15000,"Home Depot, Inc. (HD) [ST]",David J. Taylor,OH02,2026-03-20,8000.5,8
+IBP,buy,2026-03-12,1001,15000,"Installed Building Products, Inc.",David J. Taylor,OH02,2026-03-20,8000.5,8
+LRCX,buy,2026-03-12,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-03-20,8000.5,8
+MPC,sell,2026-03-11,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-03-20,8000.5,9
+MPC,sell,2026-03-11,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-03-20,8000.5,9
+PH,buy,2026-03-12,1001,15000,Parker-Hannifin Corporation,David J. Taylor,OH02,2026-03-20,8000.5,8
+RPM,buy,2026-03-12,1001,15000,RPM International Inc. Common,David J. Taylor,OH02,2026-03-20,8000.5,8
+RPM,buy,2026-03-11,1001,15000,RPM International Inc. Common,David J. Taylor,OH02,2026-03-20,8000.5,9
+WBD,sell,2026-02-10,1001,15000,"Warner Bros. Discovery, Inc. - Series",August Lee Pfluger,TX11,2026-03-19,8000.5,37
+FCNCA,buy,2026-02-05,1001,15000,"First Citizens BancShares, Inc. - Class",Thomas H. Kean,NJ07,2026-03-18,8000.5,41
+,buy,2026-02-18,1001,15000,Linde plc - Ordinary Shares (LIN),Thomas H. Kean,NJ07,2026-03-18,8000.5,28
+,buy,2026-02-13,1001,15000,"SP Stepstone Tactical Growth Fund III,",Scott H. Peters,CA50,2026-03-18,8000.5,33
+MSFT,buy,2026-03-12,1001,15000,Microsoft Corporation - Common,Cleo Fields,LA06,2026-03-17,8000.5,5
+MSFT,buy,2026-03-12,1001,15000,Microsoft Corporation - Common,Cleo Fields,LA06,2026-03-17,8000.5,5
+AMD,sell,2026-02-18,1001,15000,"Advanced Micro Devices, Inc. -",Thomas Suozzi,NY03,2026-03-17,8000.5,27
+NET,sell,2026-02-04,1001,15000,"JT Cloudflare, Inc. Class A Common",Josh Gottheimer,NJ05,2026-03-16,8000.5,40
+,buy,2026-02-05,1001,15000,JT Cummins Inc. Common Stock (CMI),Josh Gottheimer,NJ05,2026-03-16,8000.5,39
+XOM,buy,2026-02-04,1001,15000,JT Exxon Mobil Corporation Common,Josh Gottheimer,NJ05,2026-03-16,8000.5,40
+XOM,buy,2026-02-02,1001,15000,JT Exxon Mobil Corporation Common,Josh Gottheimer,NJ05,2026-03-16,8000.5,42
+FICO,sell,2026-02-04,1001,15000,JT Fair Isaac Corporation Common,Josh Gottheimer,NJ05,2026-03-16,8000.5,40
+FSS,buy,2026-02-26,1001,15000,JT Federal Signal Corporation Common,Josh Gottheimer,NJ05,2026-03-16,8000.5,18
+GEV,buy,2026-02-05,1001,15000,JT GE Vernova Inc. Common Stock,Josh Gottheimer,NJ05,2026-03-16,8000.5,39
+,buy,2026-02-27,1001,15000,JT Infineon Technologies AG (IFNNY),Josh Gottheimer,NJ05,2026-03-16,8000.5,17
+MRK,buy,2026-02-04,1001,15000,"JT Merck & Company, Inc. Common",Josh Gottheimer,NJ05,2026-03-16,8000.5,40
+MNST,buy,2026-02-02,1001,15000,JT Monster Beverage Corporation -,Josh Gottheimer,NJ05,2026-03-16,8000.5,42
+,sell,2026-02-27,1001,15000,"JT Palo Alto Networks, Inc. (PANW)",Josh Gottheimer,NJ05,2026-03-16,8000.5,17
+UNH,buy,2026-02-05,1001,15000,JT UnitedHealth Group Incorporated,Josh Gottheimer,NJ05,2026-03-16,8000.5,39
+,buy,2026-02-20,1001,15000,ALPHABET INC NOTE CALL MAKE,William R. Keating,MA09,2026-03-16,8000.5,24
+,buy,2026-02-20,1001,15000,CHUBB INA HLDGS INC NOTE,William R. Keating,MA09,2026-03-16,8000.5,24
+,buy,2026-02-20,1001,15000,UNITED STATES TREAS BILLS,William R. Keating,MA09,2026-03-16,8000.5,24
+,sell,2023-10-31,1001,15000,Newell Brands Inc. (NWL) [ST],Pramila Jayapal,WA07,2026-03-15,8000.5,866
+,buy,2026-02-12,1001,15000,SP Apple Inc. - Common Stock (AAPL),Ed Case,HI01,2026-03-14,8000.5,30
+AMZN,buy,2026-02-05,1001,15000,"Amazon.com, Inc. - Common Stock",Jonathan Jackson,IL01,2026-03-12,8000.5,35
+AMZN,sell,2026-02-11,1001,15000,"SP Amazon.com, Inc. - Common Stock",Jonathan Jackson,IL01,2026-03-12,8000.5,29
+BRCM,sell,2026-02-04,1001,15000,Broadcom Corporation - Class A,Jonathan Jackson,IL01,2026-03-12,8000.5,36
+,buy,2026-02-04,1001,15000,"Citigroup, Inc. Common Stock (C)",Jonathan Jackson,IL01,2026-03-12,8000.5,36
+,buy,2026-02-11,1001,15000,"SP Citigroup, Inc. Common Stock (C)",Jonathan Jackson,IL01,2026-03-12,8000.5,29
+IBM,sell,2026-02-17,1001,15000,International Business Machines,Jonathan Jackson,IL01,2026-03-12,8000.5,23
+SHOP,sell,2026-02-03,1001,15000,Shopify Inc. - Class A Subordinate,Jonathan Jackson,IL01,2026-03-12,8000.5,37
+BK,buy,2026-02-17,1001,15000,The Bank of New York Mellon,Jonathan Jackson,IL01,2026-03-12,8000.5,23
+WELL,buy,2026-02-11,1001,15000,SP Welltower Inc. Common Stock,Jonathan Jackson,IL01,2026-03-12,8000.5,29
+,sell,2026-02-17,1001,15000,SP GE Aerospace Common Stock (GE),Austin Scott,GA08,2026-03-12,8000.5,23
+GEV,sell,2026-02-17,1001,15000,SP GE Vernova Inc. Common Stock,Austin Scott,GA08,2026-03-12,8000.5,23
+,sell,2026-02-04,1001,15000,3M Company Common Stock (MMM),Julia Letlow,LA05,2026-03-12,8000.5,36
+,buy,2026-02-02,1001,15000,"Advanced Micro Devices, Inc. (AMD)",Julia Letlow,LA05,2026-03-12,8000.5,38
+,buy,2026-02-02,1001,15000,Apple Inc. - Common Stock (AAPL),Julia Letlow,LA05,2026-03-12,8000.5,38
+,sell,2026-02-12,1001,15000,AT&T Inc. (T) [ST],Julia Letlow,LA05,2026-03-12,8000.5,28
+,buy,2026-02-02,1001,15000,Boeing Company (BA) [ST],Julia Letlow,LA05,2026-03-12,8000.5,38
+,sell,2026-02-20,1001,15000,"BXP, Inc. Common Stock (BXP) [ST]",Julia Letlow,LA05,2026-03-12,8000.5,20
+CSCO,buy,2026-02-02,1001,15000,"Cisco Systems, Inc. - Common Stock",Julia Letlow,LA05,2026-03-12,8000.5,38
+,buy,2026-02-04,1001,15000,Cummins Inc. Common Stock (CMI),Julia Letlow,LA05,2026-03-12,8000.5,36
+EXE,sell,2026-02-17,1001,15000,Expand Energy Corporation -,Julia Letlow,LA05,2026-03-12,8000.5,23
+EXR,buy,2026-02-12,1001,15000,Extra Space Storage Inc Common,Julia Letlow,LA05,2026-03-12,8000.5,28
+DINO,sell,2026-02-20,1001,15000,HF Sinclair Corporation Common,Julia Letlow,LA05,2026-03-12,8000.5,20
+,sell,2026-02-10,1001,15000,Humana Inc. Common Stock (HUM),Julia Letlow,LA05,2026-03-12,8000.5,30
+,sell,2026-02-12,1001,15000,ICON plc - Ordinary Shares (ICLR),Julia Letlow,LA05,2026-03-12,8000.5,28
+,sell,2026-02-12,1001,15000,Intercontinental Exchange Inc.,Julia Letlow,LA05,2026-03-12,8000.5,28
+IBM,buy,2026-02-02,1001,15000,International Business Machines,Julia Letlow,LA05,2026-03-12,8000.5,38
+,sell,2026-02-02,1001,15000,Intuit Inc. - Common Stock (INTU),Julia Letlow,LA05,2026-03-12,8000.5,38
+DRS,buy,2026-02-02,1001,15000,"Leonardo DRS, Inc. - Common Stock",Julia Letlow,LA05,2026-03-12,8000.5,38
+MKC,sell,2026-02-02,1001,15000,"McCormick & Company, Incorporated",Julia Letlow,LA05,2026-03-12,8000.5,38
+META,buy,2026-02-12,1001,15000,"Meta Platforms, Inc. - Class A",Julia Letlow,LA05,2026-03-12,8000.5,28
+,buy,2026-02-05,1001,15000,"Pepsico, Inc. (PEP) [ST]",Julia Letlow,LA05,2026-03-12,8000.5,35
+PM,sell,2026-02-05,1001,15000,Philip Morris International Inc,Julia Letlow,LA05,2026-03-12,8000.5,35
+,buy,2026-02-02,1001,15000,Procter & Gamble Company (PG) [ST],Julia Letlow,LA05,2026-03-12,8000.5,38
+PEG,sell,2026-02-17,1001,15000,Public Service Enterprise Group,Julia Letlow,LA05,2026-03-12,8000.5,23
+REGN,buy,2026-02-12,1001,15000,"Regeneron Pharmaceuticals, Inc. -",Julia Letlow,LA05,2026-03-12,8000.5,28
+,sell,2026-02-02,1001,15000,"Salesforce, Inc. Common Stock (CRM)",Julia Letlow,LA05,2026-03-12,8000.5,38
+TSM,buy,2026-02-02,1001,15000,Taiwan Semiconductor,Julia Letlow,LA05,2026-03-12,8000.5,38
+TTWO,sell,2026-02-12,1001,15000,"Take-Two Interactive Software, Inc. -",Julia Letlow,LA05,2026-03-12,8000.5,28
+TRV,buy,2026-02-20,1001,15000,"The Travelers Companies, Inc.",Julia Letlow,LA05,2026-03-12,8000.5,20
+URI,sell,2026-02-02,1001,15000,"United Rentals, Inc. Common Stock",Julia Letlow,LA05,2026-03-12,8000.5,38
+,buy,2026-02-17,1001,15000,Vistra Corp. Common Stock (VST),Julia Letlow,LA05,2026-03-12,8000.5,23
+,sell,2026-02-19,1001,15000,SP Intuit Inc. - Common Stock (INTU),Richard W. Allen,GA12,2026-03-11,8000.5,20
+KMI,buy,2026-02-19,1001,15000,"SP Kinder Morgan, Inc. Common Stock",Richard W. Allen,GA12,2026-03-11,8000.5,20
+TSM,buy,2026-02-19,1001,15000,SP Taiwan Semiconductor,Richard W. Allen,GA12,2026-03-11,8000.5,20
+AJG,sell,2026-03-08,1001,15000,Arthur J. Gallagher & Co. Common,Kelly Louise Morrison,MN03,2026-03-10,8000.5,2
+AJG,sell,2026-03-08,1001,15000,Arthur J. Gallagher & Co. Common,Kelly Louise Morrison,MN03,2026-03-10,8000.5,2
+MICC,sell,2026-03-08,1001,15000,The Magnum Ice Cream Company,Kelly Louise Morrison,MN03,2026-03-10,8000.5,2
+MICC,sell,2026-03-08,1001,15000,The Magnum Ice Cream Company,Kelly Louise Morrison,MN03,2026-03-10,8000.5,2
+BRO,buy,2026-02-06,1001,15000,"DC Brown & Brown, Inc. Common Stock",April McClain Delaney,MD06,2026-03-10,8000.5,32
+CHRW,buy,2026-02-06,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-03-10,8000.5,32
+CHRW,buy,2026-02-05,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-03-10,8000.5,33
+CHRW,buy,2026-02-09,1001,15000,"DC C.H. Robinson Worldwide, Inc. -",April McClain Delaney,MD06,2026-03-10,8000.5,29
+EME,buy,2026-02-27,1001,15000,"DC EMCOR Group, Inc. Common Stock",April McClain Delaney,MD06,2026-03-10,8000.5,11
+EME,buy,2026-02-04,1001,15000,"DC EMCOR Group, Inc. Common Stock",April McClain Delaney,MD06,2026-03-10,8000.5,34
+LH,buy,2026-02-11,1001,15000,DC Labcorp Holdings Inc. Common Stock,April McClain Delaney,MD06,2026-03-10,8000.5,27
+LH,buy,2026-02-04,1001,15000,DC Labcorp Holdings Inc. Common Stock,April McClain Delaney,MD06,2026-03-10,8000.5,34
+NDAQ,buy,2026-02-27,1001,15000,"DC Nasdaq, Inc. - Common Stock",April McClain Delaney,MD06,2026-03-10,8000.5,11
+,buy,2026-02-20,1001,15000,"DC Rollins, Inc. Common Stock (ROL)",April McClain Delaney,MD06,2026-03-10,8000.5,18
+,buy,2026-02-18,1001,15000,"DC Rollins, Inc. Common Stock (ROL)",April McClain Delaney,MD06,2026-03-10,8000.5,20
+,buy,2026-02-06,1001,15000,DC STERIS plc (STE) [ST],April McClain Delaney,MD06,2026-03-10,8000.5,32
+TSCO,buy,2026-02-10,1001,15000,DC Tractor Supply Company - Common,April McClain Delaney,MD06,2026-03-10,8000.5,28
+ACN,sell,2026-02-10,1001,15000,Accenture plc Class A Ordinary Shares,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,buy,2026-02-10,1001,15000,"Advanced Micro Devices, Inc. (AMD)",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+AMZN,buy,2026-02-10,1001,15000,"Amazon.com, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+AJG,sell,2026-02-10,1001,15000,Arthur J. Gallagher & Co. Common,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+SQ,sell,2026-02-10,1001,15000,"Block, Inc. Class A Common Stock,",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+BSX,buy,2026-02-10,1001,15000,Boston Scientific Corporation,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+COF,sell,2026-02-10,1001,15000,Capital One Financial Corporation,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+SKY,buy,2026-02-23,1001,15000,"Champion Homes, Inc. Common",Gilbert Cisneros,CA31,2026-03-09,8000.5,14
+COIN,sell,2026-02-12,1001,15000,"Coinbase Global, Inc. - 3Class A",Gilbert Cisneros,CA31,2026-03-09,8000.5,25
+CAG,buy,2026-02-10,1001,15000,"ConAgra Brands, Inc. Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,buy,2026-02-10,1001,15000,ConocoPhillips Common Stock (COP),Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+CTRA,buy,2026-02-10,1001,15000,Coterra Energy Inc. Common Stock,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+DPZ,buy,2026-02-10,1001,15000,Domino's Pizza Inc - Common Stock,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+DASH,buy,2026-02-10,1001,15000,"DoorDash, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+EQT,buy,2026-02-10,1001,15000,EQT Corporation Common Stock,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+ERIE,sell,2026-02-10,1001,15000,Erie Indemnity Company - Class A,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+EXE,buy,2026-02-10,1001,15000,Expand Energy Corporation -,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+FICO,sell,2026-02-10,1001,15000,Fair Isaac Corporation Common Stock,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+FSS,buy,2026-03-02,1001,15000,Federal Signal Corporation Common,Gilbert Cisneros,CA31,2026-03-09,8000.5,7
+FIS,sell,2026-02-10,1001,15000,Fidelity National Information,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+FSLR,sell,2026-02-10,1001,15000,"First Solar, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+FSV,buy,2026-02-10,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+FSV,buy,2026-02-13,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-03-09,8000.5,24
+FSV,buy,2026-02-17,1001,15000,FirstService Corporation - Common,Gilbert Cisneros,CA31,2026-03-09,8000.5,20
+GD,sell,2026-02-10,1001,15000,General Dynamics Corporation,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+GIS,sell,2026-02-10,1001,15000,"General Mills, Inc. Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+GDDY,buy,2026-02-10,1001,15000,GoDaddy Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+DOC,sell,2026-02-10,1001,15000,"Healthpeak Properties, Inc. Common",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+ILMN,buy,2026-02-10,1001,15000,"Illumina, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+INVH,sell,2026-02-10,1001,15000,Invitation Homes Inc. Common Stock,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,buy,2026-02-10,1001,15000,Kenvue Inc. Common Stock (KVUE),Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+KMI,buy,2026-02-10,1001,15000,"Kinder Morgan, Inc. Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+MU,buy,2026-02-24,1001,15000,"Micron Technology, Inc. - Common",Gilbert Cisneros,CA31,2026-03-09,8000.5,13
+MHVYF,buy,2026-02-13,1001,15000,Mitsubishi Heavy Industries Ltd,Gilbert Cisneros,CA31,2026-03-09,8000.5,24
+OXY,buy,2026-02-10,1001,15000,Occidental Petroleum Corporation,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,buy,2026-02-10,1001,15000,"ONEOK, Inc. Common Stock (OKE)",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+PAR,sell,2026-02-18,1001,15000,PAR Technology Corporation,Gilbert Cisneros,CA31,2026-03-09,8000.5,19
+,buy,2026-02-10,1001,15000,"Pfizer, Inc. Common Stock (PFE) [ST]",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+PRU,sell,2026-02-10,1001,15000,"Prudential Financial, Inc. Common",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+SWKS,sell,2026-02-10,1001,15000,"Skyworks Solutions, Inc. - Common",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,buy,2026-02-10,1001,15000,STERIS plc (STE) [ST],Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+TSM,buy,2026-02-26,1001,15000,Taiwan Semiconductor,Gilbert Cisneros,CA31,2026-03-09,8000.5,11
+TRGP,buy,2026-02-10,1001,15000,"Targa Resources, Inc. Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,buy,2026-02-12,1001,15000,TE Connectivity plc Ordinary Shares,Gilbert Cisneros,CA31,2026-03-09,8000.5,25
+TTD,sell,2026-02-10,1001,15000,"The Trade Desk, Inc. - Class A",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+RARE,buy,2026-02-18,1001,15000,Ultragenyx Pharmaceutical Inc. -,Gilbert Cisneros,CA31,2026-03-09,8000.5,19
+UAL,sell,2026-02-10,1001,15000,"United Airlines Holdings, Inc. -",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,buy,2026-02-18,1001,15000,"Veracyte, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,19
+VRSN,buy,2026-02-10,1001,15000,"VeriSign, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+VRSK,buy,2026-02-10,1001,15000,"Verisk Analytics, Inc. - Common Stock",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,buy,2026-02-10,1001,15000,"Williams Companies, Inc. (WMB)",Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+,sell,2026-02-20,1001,15000,XIAOMI CORP (XIACF) [ST],Gilbert Cisneros,CA31,2026-03-09,8000.5,17
+ZTS,buy,2026-02-10,1001,15000,Zoetis Inc. Class A Common Stock,Gilbert Cisneros,CA31,2026-03-09,8000.5,27
+VZ,sell,2026-03-09,1001,15000,Verizon Communications Inc.,Pete Sessions,TX17,2026-03-09,8000.5,0
+GOOGL,buy,2026-02-26,1001,15000,Alphabet Inc. - Class A Common,David J. Taylor,OH02,2026-03-06,8000.5,8
+AMZN,buy,2026-02-26,1001,15000,"Amazon.com, Inc. - Common Stock",David J. Taylor,OH02,2026-03-06,8000.5,8
+AEP,sell,2026-02-26,1001,15000,"American Electric Power Company,",David J. Taylor,OH02,2026-03-06,8000.5,8
+,sell,2026-02-26,1001,15000,Amgen Inc. - Common Stock (AMGN),David J. Taylor,OH02,2026-03-06,8000.5,8
+,sell,2026-02-26,1001,15000,Apple Inc. - Common Stock (AAPL),David J. Taylor,OH02,2026-03-06,8000.5,8
+,sell,2026-02-26,1001,15000,AT&T Inc. (T) [ST],David J. Taylor,OH02,2026-03-06,8000.5,8
+AVGO,buy,2026-02-26,1001,15000,Broadcom Inc. - Common Stock,David J. Taylor,OH02,2026-03-06,8000.5,8
+CVX,sell,2026-02-26,1001,15000,Chevron Corporation Common Stock,David J. Taylor,OH02,2026-03-06,8000.5,8
+ETN,sell,2026-02-26,1001,15000,"Eaton Corporation, PLC Ordinary",David J. Taylor,OH02,2026-03-06,8000.5,8
+LLY,buy,2026-02-26,1001,15000,Eli Lilly and Company Common Stock,David J. Taylor,OH02,2026-03-06,8000.5,8
+FITB,sell,2026-02-26,1001,15000,Fifth Third Bancorp - Common Stock,David J. Taylor,OH02,2026-03-06,8000.5,8
+IBP,sell,2026-02-26,1001,15000,"Installed Building Products, Inc.",David J. Taylor,OH02,2026-03-06,8000.5,8
+IBM,sell,2026-02-26,1001,15000,International Business Machines,David J. Taylor,OH02,2026-03-06,8000.5,8
+,sell,2026-02-26,1001,15000,Kroger Company (KR) [ST],David J. Taylor,OH02,2026-03-06,8000.5,8
+LRCX,sell,2026-02-26,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-03-06,8000.5,8
+LRCX,sell,2026-02-26,1001,15000,Lam Research Corporation - Common,David J. Taylor,OH02,2026-03-06,8000.5,8
+MPC,sell,2026-02-26,1001,15000,Marathon Petroleum Corporation,David J. Taylor,OH02,2026-03-06,8000.5,8
+MEDP,buy,2026-02-26,1001,15000,"Medpace Holdings, Inc. - Common",David J. Taylor,OH02,2026-03-06,8000.5,8
+MSFT,buy,2026-02-26,1001,15000,Microsoft Corporation - Common,David J. Taylor,OH02,2026-03-06,8000.5,8
+PH,sell,2026-02-26,1001,15000,Parker-Hannifin Corporation,David J. Taylor,OH02,2026-03-06,8000.5,8
+PH,sell,2026-02-26,1001,15000,Parker-Hannifin Corporation,David J. Taylor,OH02,2026-03-06,8000.5,8
+,sell,2026-02-26,1001,15000,Procter & Gamble Company (PG) [ST],David J. Taylor,OH02,2026-03-06,8000.5,8
+,sell,2026-02-26,1001,15000,"Prologis, Inc. Common Stock (PLD)",David J. Taylor,OH02,2026-03-06,8000.5,8
+RPM,sell,2026-02-26,1001,15000,RPM International Inc. Common,David J. Taylor,OH02,2026-03-06,8000.5,8
+CRM,sell,2026-02-26,1001,15000,"Salesforce, Inc. Common Stock",David J. Taylor,OH02,2026-03-06,8000.5,8
+,buy,2026-02-26,1001,15000,Visa Inc. (V) [ST],David J. Taylor,OH02,2026-03-06,8000.5,8
+BRO,sell,2026-02-10,1001,15000,"Brown & Brown, Inc. Common Stock",Byron Donalds,FL19,2026-03-06,8000.5,24
+BRO,sell,2026-02-10,1001,15000,"SP Brown & Brown, Inc. Common Stock",Byron Donalds,FL19,2026-03-06,8000.5,24
+PYPL,sell,2026-02-10,1001,15000,"SP PayPal Holdings, Inc. - Common",Byron Donalds,FL19,2026-03-06,8000.5,24
+PYPL,sell,2026-02-10,1001,15000,"PayPal Holdings, Inc. - Common",Byron Donalds,FL19,2026-03-06,8000.5,24
+NOW,buy,2026-02-10,1001,15000,"ServiceNow, Inc. Common Stock",Byron Donalds,FL19,2026-03-06,8000.5,24
+NOW,buy,2026-02-10,1001,15000,"SP ServiceNow, Inc. Common Stock",Byron Donalds,FL19,2026-03-06,8000.5,24
+TTD,buy,2026-02-10,1001,15000,"SP The Trade Desk, Inc. - Class A",Byron Donalds,FL19,2026-03-06,8000.5,24
+TTD,buy,2026-02-10,1001,15000,"The Trade Desk, Inc. - Class A",Byron Donalds,FL19,2026-03-06,8000.5,24
+,buy,2026-02-17,1001,15000,Procter & Gamble Company (PG) [ST],Lloyd Doggett,TX37,2026-03-05,8000.5,16
+BBAI,buy,2026-02-04,1001,15000,"SP BigBear.ai, Inc. Common Stock",Lisa McClain,MI09,2026-03-04,8000.5,28
+ARLP,buy,2026-02-13,1001,15000,"Alliance Resource Partners, L.P. -",Virginia Foxx,NC05,2026-03-02,8000.5,17
+,buy,2026-02-11,1001,15000,HM Companies LLC [OI],Kelly Louise Morrison,MN03,2026-03-02,8000.5,19
+GILD,buy,2026-01-27,1001,15000,"JT Gilead Sciences, Inc. - Common Stock",Josh Gottheimer,NJ05,2026-02-26,8000.5,30
+ICE,buy,2026-01-26,1001,15000,JT Intercontinental Exchange Inc.,Josh Gottheimer,NJ05,2026-02-26,8000.5,31
+SNDR,sell,2026-01-26,1001,15000,"JT Schneider National, Inc. Common",Josh Gottheimer,NJ05,2026-02-26,8000.5,31
+NOW,sell,2026-01-30,1001,15000,"JT ServiceNow, Inc. Common Stock",Josh Gottheimer,NJ05,2026-02-26,8000.5,27
