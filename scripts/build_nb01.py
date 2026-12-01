@@ -40,10 +40,20 @@ A2_URL = "https://raw.githubusercontent.com/BarunGurung00/Text-Analytics-A2/main
 rows = [json.loads(line) for line in RAW.open(encoding="utf8")] if RAW.exists() else []
 raw = pd.DataFrame(rows)
 
-# Standalone fallback: no raw jsonl, but the merged corpus is already on disk.
+# Standalone fallback: no raw jsonl, but a processed corpus is already on disk.
 if raw.empty and OUT.exists():
     raw = pd.read_csv(OUT, parse_dates=["published"])
     print(f"[fallback] raw scrape absent, using {OUT}")
+
+# Last resort: only the scored corpus exists. Rebuild the raw frame from it.
+if raw.empty:
+    scored_path = Path("data/processed/news_scored.csv")
+    if not scored_path.exists():
+        raise FileNotFoundError("no news data found and nothing to download")
+    raw = pd.read_csv(scored_path, parse_dates=["date"]).rename(
+        columns={"date": "published", "headline": "clean_headline"})
+    raw["source"] = raw.get("source", "scored")
+    print(f"[fallback] rebuilding corpus frame from {scored_path}")
 print("scraped rows:", f"{len(raw):,}")
 if len(raw):
     raw["published"] = pd.to_datetime(raw["published"], errors="coerce", utc=True)

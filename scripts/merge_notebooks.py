@@ -53,7 +53,7 @@ ROOT = Path.cwd()
 BASE = "https://raw.githubusercontent.com/BarunGurung00/Text-Analytics-Final/main/data/processed/"
 (ROOT / "data" / "processed").mkdir(parents=True, exist_ok=True)
 
-for name in ["news_scored.csv", "prices.csv", "panel.csv", "disclosures.csv"]:
+for name in ["news_scored.csv", "news_raw.csv", "prices.csv", "panel.csv", "disclosures.csv"]:
     path = ROOT / "data" / "processed" / name
     if not path.exists():
         print("downloading", name)
