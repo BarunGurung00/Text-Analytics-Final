@@ -38,7 +38,7 @@ without running anything.
 
 | File | Rows | Description |
 |---|---|---|
-| `news_scored.csv` | 50,814 | headline, source, url, ticker, FinBERT probabilities, sentiment |
+| `news_scored.csv` | 51,497 | headline, source, url, ticker, FinBERT probabilities, sentiment |
 | `news_raw.csv` | 46,140 | deduplicated corpus before scoring |
 | `prices.csv` | 2,994 | 6 tickers, daily adjusted close |
 | `panel.csv` | 624 | ticker-week: sentiment, headline count, weekly return |

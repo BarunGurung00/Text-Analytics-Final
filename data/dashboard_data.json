@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-01T14:41:52+00:00",
+ "generated_at": "2026-12-02T11:11:36+00:00",
  "window": {
   "prices": [
    "2024-12-02",
-   "2026-11-30"
+   "2026-12-01"
   ],
   "news": [
    "2024-12-01",
-   "2026-11-25"
+   "2026-12-02"
   ]
  },
  "headline": {
-  "corr_same_week": 0.27,
-  "corr_next_week": -0.001,
-  "headlines": 50814,
-  "ticker_weeks": 624
+  "corr_same_week": 0.274,
+  "corr_next_week": -0.008,
+  "headlines": 51497,
+  "ticker_weeks": 630
  },
  "tickers": [
   {
    "symbol": "NVDA",
    "name": "NVIDIA",
-   "last_close": 152.55,
-   "ma50": 200.88,
+   "last_close": 156.67,
+   "ma50": 199.47,
    "above_ma50": false,
-   "sentiment_week": -0.139,
+   "sentiment_week": -0.144,
    "tone_positive": false,
    "state": "aligned-negative",
-   "news_weeks": 99,
-   "corr_same_week": 0.433,
+   "news_weeks": 100,
+   "corr_same_week": 0.407,
    "series": [
     {
      "date": "2025-02-13",
@@ -105,7 +105,7 @@
      "date": "2025-02-26",
      "open": 129.65,
      "high": 133.38,
-     "low": 128.15,
+     "low": 128.16,
      "close": 130.94,
      "volume": 322553800,
      "ma50": 133.71
@@ -1166,7 +1166,7 @@
     {
      "date": "2025-08-15",
      "open": 181.44,
-     "high": 181.46,
+     "high": 181.45,
      "low": 177.6,
      "close": 180.01,
      "volume": 156602200,
@@ -2112,7 +2112,7 @@
      "date": "2026-01-15",
      "open": 186.06,
      "high": 189.26,
-     "low": 185.89,
+     "low": 185.9,
      "close": 186.61,
      "volume": 206188600,
      "ma50": 184.37
@@ -4085,8 +4085,17 @@
      "high": 153.47,
      "low": 146.88,
      "close": 152.55,
-     "volume": 281439000,
+     "volume": 282858200,
      "ma50": 200.88
+    },
+    {
+     "date": "2026-12-01",
+     "open": 157.04,
+     "high": 159.98,
+     "low": 155.57,
+     "close": 156.67,
+     "volume": 231589900,
+     "ma50": 199.47
     }
    ],
    "weekly": [
@@ -4710,22 +4719,28 @@
     },
     {
      "week": "2026-11-27",
-     "sentiment": -0.139,
-     "headlines": 297,
+     "sentiment": -0.149,
+     "headlines": 339,
      "ret": 0.1814
+    },
+    {
+     "week": "2026-12-04",
+     "sentiment": -0.144,
+     "headlines": 226,
+     "ret": 0.0402
     }
    ]
   },
   {
    "symbol": "AMD",
    "name": "Advanced Micro Devices",
-   "last_close": 427.78,
-   "ma50": 543.3,
+   "last_close": 463.7,
+   "ma50": 540.26,
    "above_ma50": false,
-   "sentiment_week": -0.23,
-   "tone_positive": false,
-   "state": "aligned-negative",
-   "news_weeks": 101,
+   "sentiment_week": 0.042,
+   "tone_positive": true,
+   "state": "tone-only",
+   "news_weeks": 102,
    "corr_same_week": 0.261,
    "series": [
     {
@@ -8784,8 +8799,17 @@
      "high": 437.32,
      "low": 426.47,
      "close": 427.78,
-     "volume": 28543500,
+     "volume": 28664100,
      "ma50": 543.3
+    },
+    {
+     "date": "2026-12-01",
+     "open": 438.97,
+     "high": 467.66,
+     "low": 434.68,
+     "close": 463.7,
+     "volume": 29646200,
+     "ma50": 540.26
     }
    ],
    "weekly": [
@@ -9409,23 +9433,29 @@
     },
     {
      "week": "2026-11-27",
-     "sentiment": -0.23,
-     "headlines": 13,
+     "sentiment": -0.067,
+     "headlines": 43,
      "ret": 0.0004
+    },
+    {
+     "week": "2026-12-04",
+     "sentiment": 0.042,
+     "headlines": 63,
+     "ret": 0.0882
     }
    ]
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
-   "last_close": 324.3,
-   "ma50": 339.19,
-   "above_ma50": false,
-   "sentiment_week": -0.233,
-   "tone_positive": false,
-   "state": "aligned-negative",
-   "news_weeks": 97,
-   "corr_same_week": 0.245,
+   "last_close": 341.86,
+   "ma50": 338.77,
+   "above_ma50": true,
+   "sentiment_week": 0.091,
+   "tone_positive": true,
+   "state": "aligned-positive",
+   "news_weeks": 98,
+   "corr_same_week": 0.252,
    "series": [
     {
      "date": "2025-02-13",
@@ -11747,7 +11777,7 @@
      "low": 312.73,
      "close": 323.71,
      "volume": 23614400,
-     "ma50": 336.34
+     "ma50": 336.33
     },
     {
      "date": "2026-02-25",
@@ -13483,8 +13513,17 @@
      "high": 329.82,
      "low": 318.8,
      "close": 324.3,
-     "volume": 35570300,
+     "volume": 35686800,
      "ma50": 339.19
+    },
+    {
+     "date": "2026-12-01",
+     "open": 332.51,
+     "high": 346.06,
+     "low": 330.0,
+     "close": 341.86,
+     "volume": 26325400,
+     "ma50": 338.77
     }
    ],
    "weekly": [
@@ -14108,23 +14147,29 @@
     },
     {
      "week": "2026-11-27",
-     "sentiment": -0.233,
-     "headlines": 4,
+     "sentiment": -0.085,
+     "headlines": 30,
      "ret": 0.0257
+    },
+    {
+     "week": "2026-12-04",
+     "sentiment": 0.091,
+     "headlines": 35,
+     "ret": 0.0903
     }
    ]
   },
   {
    "symbol": "MU",
    "name": "Micron",
-   "last_close": 690.46,
-   "ma50": 882.3,
+   "last_close": 731.58,
+   "ma50": 876.06,
    "above_ma50": false,
-   "sentiment_week": -0.111,
-   "tone_positive": false,
-   "state": "aligned-negative",
-   "news_weeks": 98,
-   "corr_same_week": 0.284,
+   "sentiment_week": 0.111,
+   "tone_positive": true,
+   "state": "tone-only",
+   "news_weeks": 99,
+   "corr_same_week": 0.281,
    "series": [
     {
      "date": "2025-02-13",
@@ -14408,7 +14453,7 @@
     {
      "date": "2025-03-31",
      "open": 85.77,
-     "high": 86.85,
+     "high": 86.86,
      "low": 83.87,
      "close": 86.66,
      "volume": 21089500,
@@ -18182,8 +18227,17 @@
      "high": 703.5,
      "low": 669.84,
      "close": 690.46,
-     "volume": 41414300,
+     "volume": 41741800,
      "ma50": 882.3
+    },
+    {
+     "date": "2026-12-01",
+     "open": 707.58,
+     "high": 738.3,
+     "low": 686.64,
+     "close": 731.58,
+     "volume": 36581500,
+     "ma50": 876.06
     }
    ],
    "weekly": [
@@ -18807,23 +18861,29 @@
     },
     {
      "week": "2026-11-27",
-     "sentiment": -0.111,
-     "headlines": 9,
+     "sentiment": -0.241,
+     "headlines": 25,
      "ret": 0.0845
+    },
+    {
+     "week": "2026-12-04",
+     "sentiment": 0.111,
+     "headlines": 25,
+     "ret": 0.1229
     }
    ]
   },
   {
    "symbol": "TSM",
    "name": "TSMC",
-   "last_close": 365.37,
-   "ma50": 415.34,
+   "last_close": 378.32,
+   "ma50": 414.0,
    "above_ma50": false,
-   "sentiment_week": 0.12,
+   "sentiment_week": 0.298,
    "tone_positive": true,
    "state": "tone-only",
-   "news_weeks": 98,
-   "corr_same_week": 0.199,
+   "news_weeks": 99,
+   "corr_same_week": 0.188,
    "series": [
     {
      "date": "2025-02-13",
@@ -22881,8 +22941,17 @@
      "high": 369.69,
      "low": 362.8,
      "close": 365.37,
-     "volume": 17306500,
+     "volume": 17359500,
      "ma50": 415.34
+    },
+    {
+     "date": "2026-12-01",
+     "open": 371.36,
+     "high": 379.24,
+     "low": 367.9,
+     "close": 378.32,
+     "volume": 13813200,
+     "ma50": 414.0
     }
    ],
    "weekly": [
@@ -23506,23 +23575,29 @@
     },
     {
      "week": "2026-11-27",
-     "sentiment": 0.12,
-     "headlines": 6,
+     "sentiment": -0.115,
+     "headlines": 29,
      "ret": 0.1031
+    },
+    {
+     "week": "2026-12-04",
+     "sentiment": 0.298,
+     "headlines": 14,
+     "ret": 0.0683
     }
    ]
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "last_close": 59.2,
-   "ma50": 85.68,
+   "last_close": 62.54,
+   "ma50": 84.49,
    "above_ma50": false,
-   "sentiment_week": -0.585,
+   "sentiment_week": -0.054,
    "tone_positive": false,
    "state": "aligned-negative",
-   "news_weeks": 97,
-   "corr_same_week": 0.441,
+   "news_weeks": 98,
+   "corr_same_week": 0.473,
    "series": [
     {
      "date": "2025-02-13",
@@ -27580,8 +27655,17 @@
      "high": 59.57,
      "low": 57.52,
      "close": 59.2,
-     "volume": 125906700,
+     "volume": 126190800,
      "ma50": 85.68
+    },
+    {
+     "date": "2026-12-01",
+     "open": 60.02,
+     "high": 63.09,
+     "low": 59.64,
+     "close": 62.54,
+     "volume": 102793400,
+     "ma50": 84.49
     }
    ],
    "weekly": [
@@ -28205,2812 +28289,2818 @@
     },
     {
      "week": "2026-11-27",
-     "sentiment": -0.585,
-     "headlines": 4,
+     "sentiment": -0.039,
+     "headlines": 69,
      "ret": 0.1127
+    },
+    {
+     "week": "2026-12-04",
+     "sentiment": -0.054,
+     "headlines": 118,
+     "ret": 0.0858
     }
    ]
   }
  ],
  "news": [
   {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Breaking down Nvidia\u2019s \u2018boardroom blunder\u2019",
-   "source": "Yahoo",
-   "sentiment": -0.844
+   "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "source": "CNBC",
+   "sentiment": -0.589
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Buy, Sell Or Hold Nvidia Stock After A 31.5% Day?",
-   "source": "Yahoo",
+   "headline": "Bears are Gone Time for the Stock Market CRASH ! - Investment Watch Blog",
+   "source": "investmentwatchblog.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Yale\u2019s Sonnenfeld: Nvidia is a \u2018detriment\u2019 to U.S. industrial might \u2014 not a champion",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "S&P 500, Nasdaq End Lower As AI Jitters Resurface With Nvidia\u2019s Governance Issues And Talks Of Fresh Import Tariffs \u2014 NVDA, DELL, TSLA, TGTX In Focus",
-   "source": "Yahoo",
+   "headline": "US Senate panel may subpoena Lutnick over Nvidia CEO alleged China - linked affair",
+   "source": "economictimes.indiatimes.com",
    "sentiment": -0.939
   },
   {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
-   "source": "Yahoo",
-   "sentiment": -0.85
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "5 questions Nvidia still faces after bringing back Jensen Huang",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "\u2018What Did Trump Give Up?\u2019 Chuck Schumer Demands Answers Over Xi Jinping Talks, Nvidia CEO Jensen Huang\u2019s Comeback and Trump\u2019s Stock Gains",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia Is Down 31% From Its Peak. History Says This Happens Next",
-   "source": "Yahoo",
-   "sentiment": -0.973
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Market Chatter: California AG Bonta to Press Nvidia Probe, Criticizes Federal Handling",
-   "source": "Yahoo",
-   "sentiment": -0.898
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Why Nvidia's rebound may not mean the S&P 500 has bottomed",
-   "source": "Yahoo",
-   "sentiment": -0.913
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Dow Jones Futures Fall After AI Stocks Tumble; Trump Says 'Not Too Late' For Nvidia Stake",
-   "source": "Yahoo",
-   "sentiment": -0.951
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia\u2019s Rebound, Falling Oil And A Strong Dollar: Three Signals Complicating The Fed\u2019s December Decision",
-   "source": "Yahoo",
-   "sentiment": -0.725
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Never say never: how Jensen Huang got his job back at Nvidia\u200b\u200c",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia Upheaval, 21% Yielding Portfolio Changes, And My New Watchlist",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia's Earnings Gap Filled In Hours. A Study Of 37,675 Reports Shows Which Gaps Don't.",
-   "source": "Benzinga",
-   "sentiment": -0.919
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Dow Jones Futures Fall; Trump Says 'Not Too Late' For U.S. To Take Nvidia Stake",
-   "source": "Yahoo",
-   "sentiment": -0.901
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Will Nvidia Exec Kimberly Powell Leave? Crypto Bettors Weigh Exit Odds Amid Alleged Jensen Huang Affair",
-   "source": "Benzinga",
-   "sentiment": -0.842
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Le Monde details suspected Nvidia chip diversion network through Southeast Asia",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Says Nvidia Is the \u2018Most Apolitical Company,\u2019 Denies Trump Pressured Board for His Reinstatement: \u2018Completely Untrue\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Jim Cramer resets Nvidia stock target as Jensen Huang returns as CEO",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "COHR Stock Swings After Nvidia-Led AI Rally: $15M Insider Buy Draws Attention",
-   "source": "Yahoo",
-   "sentiment": -0.566
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Donald Trump Floats Jensen Huang Pardon, US Stake In Nvidia \u2013 But NVDA Loses Momentum",
-   "source": "Yahoo",
-   "sentiment": -0.622
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "\u201cThe Bank of NVIDIA\u201d Is Back. Applied Digital Is the Real Winner",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AVGO",
-   "headline": "Broadcom Bought $1 Billion Worth of Anthropic\u2019s IPO, and It Has Tens of Billions More Riding on Its Success.",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "The Semiconductor ETF Kept Falling After Nvidia Raised Its Forecast. Time to Buy?",
-   "source": "Yahoo",
-   "sentiment": -0.554
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "\u2018Not All Of It Was Forthcoming\u2019: Singapore PM Lawrence Wong Knocks US Cooperation In Nvidia Megaspeed Chip Probe",
-   "source": "Yahoo",
-   "sentiment": -0.591
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia stock stumbles again after Jensen Huang's spectacular comeback rally",
-   "source": "Yahoo",
-   "sentiment": -0.964
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Mark Kelly Sounds Alarm Over Suspected Chinese Spy\u2019s Reported Access to NVDA CEO, Calls It a \u2018Serious National Security Problem\u2019",
-   "source": "Benzinga",
-   "sentiment": -0.922
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "'Who's Asking, and How Much Is He Worth?:' Scaramucci Says Jensen Huang's Nvidia Return Reflects a 'Post-Moral Society'",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "NVDA Eyes Worst Month Since 2022 \u2014 Dip Buyers Are \u2018Still Fighting To Break Even\u2019 After Huang\u2019s Return, Analyst Says",
-   "source": "Yahoo",
-   "sentiment": -0.94
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "AI Concerns Resurface? ORCL, GOOGL, SPCX, CRWV Credit Default Swap Spreads Hit Records As NVDA, ANT Tumble",
-   "source": "Yahoo",
-   "sentiment": 0.855
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia\u2019s spying scandal is backfiring on China",
-   "source": "Yahoo",
-   "sentiment": -0.748
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Trump Floats Potential US Government Stake in Nvidia? 'Probably Not Too Late,' the President Says: 'Maybe I Should Do It'",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Not Surprised Trump Brought Jensen Back, I Bought As The Street Was Selling",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Stock Market Today: The AI Rally Lasts One Day as Nvidia Retreats and Anthropic Slips Below Its IPO Price",
-   "source": "ChartMill",
-   "sentiment": -0.968
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Reveals Daily 90-Minute Therapy Sessions, Apologizes to Nvidia Employees for 'Terrible Mistakes': Report",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Ryan Detrick Says Nvidia Is Cheapest in Years After 48% Slide, Calls Tech \u2018Annihilated\u2019",
-   "source": "Benzinga",
-   "sentiment": -0.874
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "MU",
-   "headline": "Micron Reports in December. Here's the 1 Number I'll Be Watching.",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Jim Cramer Backs DuPont, Says Buy Nvidia",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AMD",
-   "headline": "Billionaire David Tepper Dumped Appaloosa's Stake in AMD and Broadcom and Piled Into an Artificial Intelligence (AI) Stock Trading at 44x Forward Adjusted EPS",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "USTR Greer Says Need To Make Sure Nvidia Stays On Top",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "MU",
-   "headline": "What Is Going on With Micron Tech Stock on Wednesday?",
-   "source": "Benzinga",
-   "sentiment": -0.533
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AVGO",
-   "headline": "Why Is Broadcom Stock Falling on Wednesday?",
-   "source": "Benzinga",
-   "sentiment": -0.931
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "TSMC Has a 'Substantially Wider Moat' Than Nvidia, Says Investor Joseph Carlson",
-   "source": "Benzinga",
-   "sentiment": 0.767
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "No one would've run Nvidia like Jensen Huang in his absence, says Cypress Semiconductor's TJ Rodgers",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Options Action: Nvidia options tell market story",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "5-Star Analyst Revamps Nvidia Stock Price Target for 2027",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Wall Street veteran names 3 stocks he'd buy while waiting on Nvidia",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Dell COO Sees \u2018No Slowdown\u2019 in AI Demand, Expects Supply Gap to Widen Further in 2027 as Nvidia Vera Rubin Drives Majority of New Orders",
-   "source": "Benzinga",
-   "sentiment": 0.874
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "SPYD and SCHD Hold No Nvidia. Here\u2019s What You Give Up and What You Get",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang's return to Nvidia was a circuit breaker for the market, says Deutsche's Bankim Chadha",
-   "source": "CNBC",
-   "sentiment": -0.864
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Dow Jones Futures Fall, Techs Tumble; Trump Says 'Not Too Late' For U.S. To Take Nvidia Stake",
-   "source": "Yahoo",
-   "sentiment": -0.94
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia leads tech sell-off as Huang comeback rally fizzles and AI concerns return",
-   "source": "CNBC",
-   "sentiment": -0.883
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "The $2.9T Roller Coaster: Nvidia's Moat, Anthropic's Balance Sheet, And More",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "ticker": "INTC",
-   "headline": "What Explains The Drop In Intel Stock?",
-   "source": "Yahoo",
-   "sentiment": -0.838
+   "headline": "UK emergency services respond to suspicious package at US - Nato air base",
+   "source": "geo.tv",
+   "sentiment": -0.897
   },
   {
-   "date": "2026-11-25",
-   "ticker": "TSM",
-   "headline": "Market Chatter: Trump to Preside Over Taiwan Semiconductor Plant Expansion Ceremony in Arizona",
-   "source": "Yahoo",
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia CEO Jensen Huang willfully blind in testimony",
+   "source": "cnbc.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-25",
-   "ticker": "MU",
-   "headline": "The Consensus on Micron Stock Is Changing. Here\u2019s What Investors Should Know",
-   "source": "Yahoo",
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Lutnick abruptly reverses course and agrees to testify on scandal after GOP threats",
+   "source": "rawstory.com",
+   "sentiment": -0.631
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Top Trump official has a lot to answer for after Jensen Huang testimony : lawmaker",
+   "source": "rawstory.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Nvidia, chipmakers slide premarket; Dell falls despite upbeat outlook",
-   "source": "Yahoo",
-   "sentiment": -0.932
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia Author Stephen Witt Says Huang\u2019s Return Is \u201cNot Great for AMD.\u201d Here\u2019s What AMD Loses",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia: A Value Investor's Spin On The World's Largest AI Business",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Tech stock sell-off deepens as AI fears outweigh Huang\u2019s Nvidia return",
-   "source": "Yahoo",
-   "sentiment": -0.913
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Stock Market Today: Dow Dives On Surprise Inflation Data; Nvidia, Anthropic Plunge (Live Coverage)",
-   "source": "Yahoo",
-   "sentiment": -0.931
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia, AMD, and Micron stocks sink as investors flee AI trade",
-   "source": "Yahoo",
-   "sentiment": -0.964
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Michael Burry Has a Urgent Message For Nvidia Stock Investors",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "MU",
-   "headline": "$10,000 In Micron At June's Record Is Now $5,190",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Michael Burry Calls Nvidia \u201cMore Craven Than Even I Thought.\u201d Now He Eyes a Short Near $200",
-   "source": "Yahoo",
-   "sentiment": -0.738
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia's $270 Wall Street upgrade has a surprising catch",
-   "source": "Yahoo",
-   "sentiment": 0.767
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Not a Bubble: 2 Numbers That Show Nvidia\u2019s Demand Is Real",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia: The Demand It Finances Is The Risk (Rating Downgrade)",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AMD",
-   "headline": "AMD: The Sell-Off Is Getting Interesting",
-   "source": "SeekingAlpha",
-   "sentiment": -0.679
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia Shares Extend Losses as Rally Following Jensen Huang\u2019s Return Loses Momentum",
-   "source": "Yahoo",
-   "sentiment": -0.947
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "John Kennedy Has 'No Interest' in Nvidia CEO Jensen Huang's Infidelity: Says 'We're Going to Find Out' About His Relationship With Alleged Chinese Spy",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "AI Chips Update - NVIDIA Reinstates Huang Amid Compliance and Leadership Focus",
-   "source": "Yahoo",
-   "sentiment": 0.811
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia\u2019s Top Lawyer Sold $4.5 Million of Nvidia Stock the Day Before Its 14% Plunge",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "MU",
-   "headline": "106% Upside for Micron? Citi Thinks So, and Here\u2019s How",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia settles 8-year-old investor suit for $290M",
-   "source": "Yahoo",
-   "sentiment": -0.596
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Why Did Nvidia Stock Jump So Much?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Michael Burry Loads Up on 3 Chinese Stocks; Sticks to Nvidia Bearish Bet",
-   "source": "Yahoo",
-   "sentiment": 0.563
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AMD",
-   "headline": "David Tepper Sold All of His AMD Stock. His Biggest Position Is Micron.",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia is cheap on paper, so why won't the market buy it?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "S&P puts NVIDIA on CreditWatch over governance concerns",
-   "source": "Yahoo",
-   "sentiment": -0.951
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-   "source": "Yahoo",
-   "sentiment": -0.769
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia Stock Keeps Falling. It\u2019s Obvious Jensen Was Not the Only Problem.",
-   "source": "Yahoo",
-   "sentiment": -0.959
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang reclaims throne at Nvidia: Here's the bottom line for investors",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia May Get A Credit Rating Cut Amid Governance Issues, While US Officials Reportedly Say No Chinese Interference in Huang\u2019s Affair",
-   "source": "Yahoo",
-   "sentiment": -0.95
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Silicon Takes A Back Seat - Upgrading To Buy",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AMD",
-   "headline": "2 Billionaire Funds Dumped AMD Last Quarter. Is It a Sell?",
-   "source": "Yahoo",
-   "sentiment": -0.68
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Altimeter\u2019s Brad Gerstner Says Nvidia Was Priced for \u201cNegative Growth for 2028 and 2029.\u201d Wall Street Expects 29%",
-   "source": "Yahoo",
-   "sentiment": -0.92
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AMD",
-   "headline": "AMD is Actually on Sale at a 52% Discount Now Based on This Number and I\u2019m Buying It",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "AVGO",
-   "headline": "Not Micron. Not Broadcom. This Is My Top Oversold Artificial Intelligence (AI) Stock to Buy in December",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Dan Ives Says Jensen\u2019s Return Is A 'Watershed Moment' For Nvidia \u2014 Just Not The All-Clear",
-   "source": "Yahoo",
-   "sentiment": 0.543
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Dow Jones Futures: Market Goes On Wild Ride. Nasdaq, Nvidia Slash Losses While Anthropic Reverses Higher.",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "Colette Kress Scored a Win Worth Millions From Huang\u2019s Return to Nvidia",
-   "source": "Yahoo",
-   "sentiment": 0.9
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "The Nvidia Scandal Set Off a Chip Crackdown in Congress. Which Stocks Are Most at Risk?",
-   "source": "Yahoo",
-   "sentiment": -0.665
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "TSM",
-   "headline": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-25",
-   "ticker": "NVDA",
-   "headline": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
-   "source": "Yahoo",
-   "sentiment": -0.922
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Robert Reich Blasts Trump\u2019s Nvidia Intervention as \u2018Rotten,\u2019 Says Jensen Huang Has Become \u2018Too Big to Fail\u2019 \u2014 but Elon Musk Celebrates",
-   "source": "Benzinga",
-   "sentiment": -0.804
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "How Jensen Huang's return to Nvidia made the world trillions richer",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Elon Musk Cheers as Jensen Huang Vows to Be a \u2018Better CEO\u2019: Hakeem Jeffries Terms Nvidia CEO\u2019s Comeback \u2018Indefensible\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Asian stocks rally after Wall Street rebound as Jensen Huang returns as Nvidia\u2019s CEO",
-   "source": "Yahoo",
-   "sentiment": 0.564
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia Just Built Agent Security Into Its Chips. What Does That Mean for CrowdStrike?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "AMD Stock Dips Overnight After Nvidia-Triggered Rally: AMD Registers 337M Shares For Resale Tied To OpenAI, Meta Warrants",
-   "source": "Yahoo",
-   "sentiment": -0.957
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia Is \u2018No Ordinary Company\u2019 and Jensen Huang Is \u2018No Ordinary CEO,\u2019 Says El-Erian \u2014 but Analysts Warn of Risks",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Ro Khanna Calls Out Trump for Exerting Influence to Reinstate Jensen Huang as Nvidia CEO: \u2018Never Want to Hear a Republican Ever Call a Democrat a Socialist Again\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang\u2019s Return as Nvidia CEO Changes US-China Chip Trade Outlook Overnight, Says BofA \u2014 But a Bigger Chip Fight Could Be Coming",
-   "source": "Benzinga",
-   "sentiment": -0.803
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Stocks climb as Huang's return to Nvidia lifts investor optimism",
-   "source": "Yahoo",
-   "sentiment": 0.705
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Jensen Huang Is Back, My Buy Thesis Is Stronger",
-   "source": "SeekingAlpha",
-   "sentiment": 0.646
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Trump Says Jensen Huang Has \u2018Other Chips in His Brain\u2019 Nobody Knows About, Calls Nvidia Blackwell AI Chips \u2018Impossible to Pirate\u2019: \u2018China Can\u2019t Copy\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "The man behind Nvidia: Jensen Huang\u2019s rise and dramatic return",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia scandal lands on Southeast Asia as US blacklists Singapore's Megaspeed",
-   "source": "Yahoo",
-   "sentiment": -0.893
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "3 AI Infrastructure Stocks Retail Investors Are Watching After Nvidia Shares Jump",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia's 30% Rally May Be Just A Dead Cat Bounce",
-   "source": "SeekingAlpha",
-   "sentiment": -0.642
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang is back at Nvidia. What does it mean for Europe's AI stocks?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Michael Burry Bought Nvidia Calls, Cut His Semiconductor Shorts Before The Rally \u2013 But He\u2019s Not Done Questioning Jensen Huang",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Congress Isn\u2019t Done With Jensen Huang: Nvidia CEO Still Faces Probe Into Chip Smuggling to China",
-   "source": "Benzinga",
-   "sentiment": -0.848
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Bitcoin And Stocks Are Moving In Different Directions: Arthur Hayes Says Nvidia's Rally Is The 'Worst Thing' For Crypto",
-   "source": "Yahoo",
-   "sentiment": -0.934
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "TSMC, Samsung, SK Hynix Rally As Jensen Huang Returns As Nvidia CEO \u2014 Top Analyst Flags Risks To AI Recovery",
-   "source": "Yahoo",
-   "sentiment": -0.388
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "3 AI Infrastructure Stocks Retail Investors Are Watching After Nvidia\u2019s Return",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "$20,000 in Bets, $350,000 in Profit: \u2018Suspicious\u2019 Polymarket Clusters Nailed Jensen Huang\u2019s Nvidia Return",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia Has Incredible News for Artificial Intelligence (AI) Investors. Here Is My Top Stock to Buy Before It Is Too Late",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia Added $954 Billion In A Day. Is Jensen Huang Too Big To Fire?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia Corp. (NVDA) Has Made Investors a Fortune \u2014 Is Now Time to Book Profits?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Who Sold Bitcoin's Nvidia Rally? The Answer Sits in Wall Street's Fund Data",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "The Path Ahead as Jensen Huang Returns as Nvidia's CEO",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia: For The First Time, I Don't Know What To Do (Rating Downgrade)",
-   "source": "SeekingAlpha",
-   "sentiment": -0.695
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "US Futures Mixed After Monday\u2019s Nvidia-Led Chip Rally \u2014 ZM, HPE, AMD, BABA In Focus",
-   "source": "Yahoo",
-   "sentiment": -0.828
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Lawmakers blast decision to reinstate Jensen Huang as Nvidia's CEO",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia And Its Real Value (Rating Upgrade)",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Micron Stock Drops After Monday\u2019s Surge as Nvidia Scrutiny Hits Chipmakers",
-   "source": "Benzinga",
-   "sentiment": -0.957
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Dan Ives Eyes 82% Upside for Nvidia After Jensen Huang\u2019s Return, Says \u2018AI Revolution Is Hitting Its Next Gear\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.882
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia stock falls after epic rally on Jensen Huang's return as CEO",
-   "source": "Yahoo",
-   "sentiment": -0.942
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "\u2018Big Short\u2019 Investor Steve Eisman Says Bitcoin Is \u2018Nothing\u2019 \u2014 Claims Crypto Just Tracks Nvidia: \u2018Never\u2019 Would He Buy It",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "StoneX Upgrades NVIDIA to Buy, Announces $270 Price Target",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "How AMD Is Set To Exploit The Nvidia Rout",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia's long-time CFO and now former interim CEO Colette Kress was left in the dark about Jensen Huang's return: Report",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Here's what Melius' Ben Reitzes thinks Jensen Huang should focus on in his return to Nvidia",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Is Back at Nvidia, but Bettors Are Already Wagering on His Exit and Divorce",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "INTC",
-   "headline": "Why Is Intel Stock Pulling Back After Monday\u2019s Semiconductor Rally",
-   "source": "Benzinga",
+   "headline": "Nvidia chief accused of willful blindnes after U . S . Congress grilling",
+   "source": "thehindu.com",
    "sentiment": -0.87
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "'Jettison Jensen': Crisis Expert Urges Nvidia Board to Plan Huang's Exit Hours After Reinstatement",
-   "source": "Benzinga",
-   "sentiment": 0.0
+   "headline": "Nvidia CEO Huang splits from Trump admin on company under investigation",
+   "source": "aol.com",
+   "sentiment": -0.565
   },
   {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "California Attorney General Bonta on Nvidia investigation: This is not about Jensen Huang personally",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Why Is Broadcom Stock Sliding Today Alongside Nvidia\u2019s Post-Rally Dip?",
-   "source": "Benzinga",
-   "sentiment": -0.957
-  },
-  {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "AMD",
-   "headline": "Why Is AMD Stock Plunging Today Despite Strong Wall Street Buy Ratings?",
-   "source": "Benzinga",
-   "sentiment": -0.936
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Impact of Jensen Huang's return to Nvidia: Here's what you need to know",
-   "source": "CNBC",
+   "headline": "White House says Commerce Secretary Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena",
+   "source": "goskagit.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Most Of Nvidia's Drop Came Before Huang Left",
-   "source": "Yahoo",
-   "sentiment": -0.961
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "AVGO",
-   "headline": "Prediction: This Is What Will Happen to Broadcom\u2019s Stock Price in December",
-   "source": "Yahoo",
+   "headline": "Trump Blunt Warning on Doing Business With China",
+   "source": "theepochtimes.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Nvidia Shares Fall 5% in Premarket Trading as Goldman Sachs Highlights Lingering Uncertainty Following Huang\u2019s Return",
-   "source": "Yahoo",
-   "sentiment": -0.963
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Cantor Fitzgerald's CJ Muse on Huang return: The long-term story for Nvidia is robust",
-   "source": "CNBC",
+   "headline": "Nvidia Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
+   "source": "bworldonline.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Nvidia Drops 5% After Jensen Huang\u2019s Return Rally Sparks Washington Backlash",
-   "source": "Benzinga",
-   "sentiment": -0.943
+   "headline": "GOP knives sharpen after Howard Lutnick makes troubling move amid spy scandal",
+   "source": "rawstory.com",
+   "sentiment": -0.894
   },
   {
-   "date": "2026-11-24",
-   "ticker": "TSM",
-   "headline": "TSMC: Amazing Chance To Double Down On The AI Market Panic",
-   "source": "SeekingAlpha",
-   "sentiment": 0.872
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia controversy : White House reverses course as Howard Lutnick agrees to testify in Senate",
+   "source": "timesofindia.indiatimes.com",
+   "sentiment": -0.859
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "US Attorney General Praises Nvidia As Questions Swirl Over Huang\u2019s Reinstatement",
-   "source": "Yahoo",
-   "sentiment": -0.407
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Former Elon Musk Adviser: 'Nvidia Now Intertwined With Washington'",
-   "source": "Yahoo",
+   "headline": "The 1 Simple Reason to Buy IREN Stock",
+   "source": "aol.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Nvidia\u2019s $4 Trillion Board Is \u2018The B Team,\u2019 Says Former CIA Officer",
-   "source": "Benzinga",
+   "headline": "Why Nio Stock Tumbled on Tuesday",
+   "source": "aol.com",
+   "sentiment": -0.915
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "[ Interview ] Huang return doesnt let Nvidia board off the hook , shareholder lawyers say",
+   "source": "hani.co.kr",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Nvidia Is Helping Finance the AI Boom. Oracle Says It\u2019s Not Betting on Just One Supplier",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "MU",
-   "headline": "Micron Is A Strong Buy: Recent Market Action Is A Total Disconnect From Fundamentals",
-   "source": "SeekingAlpha",
-   "sentiment": -0.469
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Shorts Made $13.7 Billion Betting Against Nvidia Stock After Huang\u2019s Exit: If They Held, Monday Wiped Out Nearly 90% of Their Gains",
-   "source": "Benzinga",
-   "sentiment": -0.93
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Wall Street Loved Nvidia Yesterday. Today, It\u2019s Buying This 3X Bear ETF",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "AMD",
-   "headline": "AMD Stock Shows the Market Has Stopped Making Sense After Huang\u2019s Dramatic Return",
-   "source": "Yahoo",
-   "sentiment": -0.878
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "MU",
-   "headline": "Micron Stock Soared on Monday. I'd Still Buy It, a Little at a Time.",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "IREN Fell 42% This Month Even After The Market Jump on NVIDIA News: This Wall Street Pro Maintains That 440% Returns Are Coming After Q3 Earnings Downgrades",
-   "source": "Yahoo",
+   "headline": "Trump $30 billion corporate shopping spree draws scathing rebuke from WSJ",
+   "source": "rawstory.com",
    "sentiment": -0.955
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Trump makes $15m from Jensen Huang\u2019s Nvidia return",
-   "source": "Yahoo",
+   "headline": "Cerebras Systems ( CBRS ) Stock Is Breaking Records . What Driving the Rally ?",
+   "source": "insidermonkey.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Anthropic Drops Below IPO Prices, Nvidia Sinks 7% After Record Rally: Stock Market Today",
-   "source": "Benzinga",
-   "sentiment": -0.924
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Stocks move lower as Nvidia euphoria wears off",
-   "source": "Yahoo",
-   "sentiment": -0.926
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Stock Market Today: Jensen Huang's Comeback Sends Nvidia Up 31% and Gives the Nasdaq Its Best Day Since April 2025",
-   "source": "ChartMill",
-   "sentiment": 0.945
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Ignore The Drama, The AI Factory Moat Is Widening",
-   "source": "SeekingAlpha",
+   "headline": "Jensen Huang admits chip diversions to China for first time , Gregory Meeks says ; Nvidia link unclear",
+   "source": "economictimes.indiatimes.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Jensen Huang Returns to Nvidia With 3 House Committees Waiting: \u2018How Could He Possibly Do the Job?\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
+   "headline": "Howard Lutnick agrees to testify on Nvidia scandal after Senate chairman threatens subpoena",
+   "source": "economictimes.indiatimes.com",
+   "sentiment": -0.495
   },
   {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia, Chip Stocks Fall As Data Center Spending Fears Return",
-   "source": "Yahoo",
-   "sentiment": -0.965
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia's Biggest Southeast Asian Buyer Just Got Blacklisted \u2014 Washington's First Entity List Move In Over A Year",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Return to Nvidia: Positive for Even the Broader AI Ecosystem",
-   "source": "Benzinga",
-   "sentiment": 0.86
-  },
-  {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "TSM",
-   "headline": "TSMC's $22.6 Billion Texas Chip Plant Hinges on Two Tax Breaks",
-   "source": "Benzinga",
+   "headline": "ISR as a service : How organizations access military - grade intelligence without owning the hardware",
+   "source": "wbkb11.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Peter Lynch Prot\u00e9g\u00e9 is Short Nvidia Stock: \u2018Bringing Jensen Huang Back is the Most Desperate Move\u2019",
-   "source": "Benzinga",
+   "headline": "Commerce Secretary Lutnick Agrees to Testify Over Nvidia China - Related Chips",
+   "source": "econotimes.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Why Nvidia Stock Gave Back Some Gains Today",
-   "source": "Yahoo",
-   "sentiment": 0.667
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "What social media is saying about Jensen Huang's Nvidia comeback",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia Jumped 31% Off Its Low When Jensen Huang Returned. After 6 of Its 9 Earlier Crashes, the First Rebound That Big Wasn\u2019t the Bottom",
-   "source": "Yahoo",
-   "sentiment": 0.889
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Stock Market Today: Dow Up But Nasdaq Skids As Nvidia Dives; Bears Bite Chips (Live Coverage)",
-   "source": "Yahoo",
-   "sentiment": -0.712
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Sandisk Sinks 14% as Memory Stocks Give Back Nvidia\u2019s Huang Rally",
-   "source": "Yahoo",
-   "sentiment": -0.946
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia, AMD and Micron Lead AI Selloff as Chip Stocks Slide",
-   "source": "Yahoo",
-   "sentiment": -0.957
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Most Active US Stocks Today: BENF Gains 128%, NVDA and INTC Fall",
-   "source": "ChartMill",
-   "sentiment": 0.906
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Stock Market Midday, Nov. 24: Nvidia Drops 9% as Wall Street's Historic AI Rally Loses Momentum",
-   "source": "Yahoo",
-   "sentiment": -0.969
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Cipher Digital Stock Plunges Over 11% as Nvidia Sell-Off Hits AI Infrastructure Plays",
-   "source": "Benzinga",
-   "sentiment": -0.965
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Reveals 90 Minutes Of Daily Therapy. Nvidia CEO Apologizes To Staff After Scandal.",
-   "source": "Yahoo",
-   "sentiment": -0.72
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Like \u2018family businesses\u2019: Inside the Nvidia board that ousted and rehired Jensen Huang",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Here\u2019s How Quickly NVIDIA Could Reach $200 Following Jensen Huang\u2019s Reinstatement as CEO",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia's stock surge is crypto's worst nightmare, Arthur Hayes warns",
-   "source": "Yahoo",
-   "sentiment": -0.741
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang\u2019s Nvidia return is a \u2018bullish black swan\u2019 and bitcoin is in gold\u2019s \u2018doghouse\u2019 era: Eric Balchunas",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia board joins Jensen Huang under scrutiny after reinstating embattled CEO",
-   "source": "Yahoo",
-   "sentiment": -0.863
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "With Jensen Huang Back as CEO, Is It More Likely That Nvidia Will Rebound to $243.37 or Plummet to $100?",
-   "source": "Yahoo",
-   "sentiment": -0.605
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "\u2018Just Tell the Truth\u2019: Trump Says Pardon \u2018Always an Option\u2019 for Jensen Huang, Urges Nvidia CEO Not to Plead the Fifth Before Congress",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Prediction: A $10,000 Investment in Nvidia Stock Will Be Worth This Much by Year-End 2027",
-   "source": "Yahoo",
-   "sentiment": 0.528
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Why Nvidia is 'bar none' the 'cheapest growth stock in the market'",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Update: Wall Street Mixed as AI Concerns Drive Nvidia, Anthropic Sell-Off",
-   "source": "Yahoo",
-   "sentiment": -0.968
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia Stock Swings Are Getting Costly -- Credit Risk Jumps to Near-Record Levels",
-   "source": "Yahoo",
-   "sentiment": -0.848
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Stock Market Today, Nov. 24: Nvidia Gives Back $240 Billion in Market Value Despite Wall Street Upgrade Signaling 29% Upside",
-   "source": "Yahoo",
-   "sentiment": 0.913
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Nvidia Board Lacked the \u2018Guts\u2019 to Tell Trump No: Steve Eisman Smells a \u2018Whiff of Corruption\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Dow Jones Futures Fall: Nvidia, Anthropic Lead AI Retreat But Many Sectors Strong; Fed Inflation Data Due",
-   "source": "Yahoo",
-   "sentiment": -0.558
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Reportedly Says Succession Plan Risks \u2018Unnecessary Hierarchy\u2019 At Nvidia \u2014 Crypto Bettors Wager on Another Exit",
-   "source": "Benzinga",
-   "sentiment": -0.854
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "California AG Sees 'Bright Red Flags' Regarding Nvidia",
-   "source": "Yahoo",
-   "sentiment": 0.623
-  },
-  {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "INTC",
-   "headline": "Why Intel Stock Fell Today",
-   "source": "Yahoo",
-   "sentiment": -0.633
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "A scandal like the one haunting Nvidia just reached AMD, its biggest rival",
-   "source": "Yahoo",
-   "sentiment": -0.857
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "AMD",
-   "headline": "Why AMD Stock Fell Today",
-   "source": "Yahoo",
-   "sentiment": -0.717
-  },
-  {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "How Much Is Nvidia Stock Worth Now That Jensen Huang Is Back?",
-   "source": "Yahoo",
+   "headline": "Tuesday Final Word",
+   "source": "hotair.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "In Response to the Turmoil at Nvidia, Bitcoin Drops Below $70,000. Is This a Buy-the-Dip Opportunity?",
-   "source": "Yahoo",
+   "headline": "Jensen Huang Faces Questions on Espionage , Chip Leaks Ahead of Hearings",
+   "source": "econotimes.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Nasdaq Drops As NVDA, ANT, SPCX Slide: Mohamed El-Erian Says Market Warning Signals Go Well Beyond Nvidia",
-   "source": "Yahoo",
-   "sentiment": -0.939
+   "headline": "GOP Sen . breaks with Trump in fiery corruption showdown",
+   "source": "alternet.org",
+   "sentiment": -0.669
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Nvidia staff chant, holler and hug at Huang's triumphant return",
-   "source": "Yahoo",
-   "sentiment": 0.652
+   "headline": "Lutnick refuses to appear before Senate committee over Nvidia China chip exports",
+   "source": "article.wn.com",
+   "sentiment": -0.764
   },
   {
-   "date": "2026-11-24",
-   "ticker": "NVDA",
-   "headline": "Dan Ives Says \u2018Base Case\u2019 for Nvidia Stock Is $250 After Jensen Huang Returns as CEO: \u2018China Loophole Issues\u2019 Keep Him Short of $300",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang May Be Back as Nvidia's CEO, but the Stock Is Likely to Remain Volatile",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "TSM",
-   "headline": "Taiwan Semiconductor Short Interest Climbs After Q3 Results",
-   "source": "Benzinga",
-   "sentiment": 0.8
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Citigroup Maintains Buy on NVIDIA, Raises Price Target to $240",
-   "source": "Benzinga",
-   "sentiment": 0.842
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia, Micron, Arm Holdings, Kymera Therapeutics And Other Big Stocks Moving Higher On Monday",
-   "source": "Benzinga",
-   "sentiment": 0.907
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "SpaceX Files Form S-1 Amendment, Disclosing June 2026 Cloud Service Agreement To Provide Google With 110,000 NVIDIA GPUs For $920M Monthly Fee Through June 2029",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Trump Personally Intervened To Support Jensen Huang\u2019s Return As NVIDIA CEO",
-   "source": "Benzinga",
-   "sentiment": 0.693
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Donald Trump Gets His Nvidia Wish as Company Brings Back Jensen Huang: \u2018Great Patriot and National Treasure\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Market Chatter: Nvidia's Alice Huang Scandal Draws Fresh Scrutiny Over China Intelligence Links",
-   "source": "Yahoo",
-   "sentiment": -0.928
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Stock Soars as Jensen Huang Returns as CEO",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "President Trump Says In Social Media Post That NVIDIA Board Made Correct And Proper Decision To Return Jensen Huang As CEO; No Reason To Believe Huang's Poses Any Risk To National Security",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "NVIDIA Reinstates Jensen Huang As President, CEO And As A Member Of The Board, Effective Immediately",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Suffers Worst Weekly Rout in Years, Wiping Out $1 Trillion Since Jensen Huang's Exit",
-   "source": "Yahoo",
-   "sentiment": -0.966
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "US Stock Futures Rebound After AI Sell-Off as Nvidia Investigation and Fed Outlook Remain in Focus: Dow Jones, S&P, Nasdaq, Wall Street",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Michael Burry Sees 1929\u2019s and 2000\u2019s \u201cLack of a Proximate Cause in Earnings.\u201d Nvidia\u2019s Estimates Keep Rising",
-   "source": "Yahoo",
-   "sentiment": 0.691
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Stock Skyrockets After Jensen Huang's Reinstatement",
-   "source": "Benzinga",
-   "sentiment": -0.884
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "CoreWeave Stock Jumps 29% as Jensen Huang Returns: 10 Nvidia-Linked Names Rally",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "AMD",
-   "headline": "Why Did AMD Stock Move?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia's board should 'completely resign' after Huang reinstatement, says Yale's Jeffrey Sonnenfeld",
-   "source": "CNBC",
-   "sentiment": -0.856
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "QUICK SPARK: Nvidia Stock Adds Nearly $900 Billion in a Day, the Largest on Record",
-   "source": "Benzinga",
-   "sentiment": 0.745
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia stock jumps as DC makes stunning u-turn on Jensen Huang",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Bernstein's Stacy Rasgon on Nvidia stock: It's better to have Jensen there than not",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia's too big to be without Jensen Huang, says Roundhill CEO Dave Mazza",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia board reinstates Jensen Huang as CEO: Here's what you need to know",
-   "source": "CNBC",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen and Lori Huang Control 870 Million Nvidia Shares Through Trusts and LLCs",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Bernstein Upgrades NVIDIA to Outperform, Maintains Price Target to $200",
-   "source": "Benzinga",
-   "sentiment": 0.933
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Donald Trump urges Nvidia to rehire former CEO Jensen Huang",
-   "source": "Yahoo",
-   "sentiment": -0.648
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia's Huang reinstatement adds confidence back to the trade, says Jefferies' Jason Greenberg",
-   "source": "CNBC",
-   "sentiment": 0.909
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Marvell Stock Soars After Jensen Huang Reurns as Nvidia CEO",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Stock Soars on Jensen Huang Return: Dan Ives Says \u2018$300 Stock with Jensen and a $225 Stock Without\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Baird Reiterates Neutral on NVIDIA, Maintains $200 Price Target",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "AMD",
-   "headline": "Why Is AMD Stock Surging on Monday?",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "How NVIDIA Stacks Up Against Broadcom And Advanced Micro Devices, And The Rest Of The Semiconductors & Semiconductor Equipment Sector.",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Wall Street Lunch: Jensen Huang's Nvidia Comeback Sparks $900B Market Cap Surge",
-   "source": "SeekingAlpha",
-   "sentiment": -0.74
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia: The Trade Of A Lifetime",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Jensen Huang Returned, Better Outlook, Lower Price, I Increased My Position",
-   "source": "SeekingAlpha",
-   "sentiment": 0.96
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "A Top-Five Day For Nvidia",
-   "source": "SeekingAlpha",
-   "sentiment": 0.775
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Stock Market Today: Tech Futures, Nvidia Surge After Market Sell-Off; CrowdStrike Plunges On Zscaler Deal (Live Coverage)",
-   "source": "Yahoo",
-   "sentiment": -0.525
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Warning for Nvidia Investors: UBS Says It Risks Becoming \u201cBeholden to These Purchase Commitments\u201d",
-   "source": "Yahoo",
-   "sentiment": -0.927
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Premarket Movers: Nvidia, Dell, HPE Gain; CrowdStrike, UnitedHealth Slide",
-   "source": "ChartMill",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Grant Cardone Says 'Fire the Board' as Nvidia Directors Pull a Stunning 6-Day U-Turn and Bring Back Ousted CEO Jensen Huang While Shares Rocket 32%",
-   "source": "Benzinga",
-   "sentiment": -0.746
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Needham Reiterates Buy on NVIDIA, Maintains $200 Price Target",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia, Broadcom, and AMD roar higher as chip stocks rebound from worst week since 2001",
-   "source": "Yahoo",
-   "sentiment": 0.718
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Crude Oil Down 4%; Nvidia Shares Spike Higher",
-   "source": "Benzinga",
-   "sentiment": -0.674
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia: The Market Just Bottomed - Get In The Game",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
+   "date": "2026-12-02",
    "ticker": "INTC",
-   "headline": "Intel Stock Could Have More Upside Than Its Current Valuation Suggests",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Turns Out, Jensen Huang Wasn't Going Anywhere",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Broadcom Stock Rises After Jensen Huang's Reinstatement to Nvidia's Board",
-   "source": "Benzinga",
-   "sentiment": -0.445
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Trump urges Nvidia to reinstate Jensen Huang, calling him \u2018best thing\u2019 for U.S.",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang To Nvidia Employees Says I\u2019m Going To Be A Better CEO The Second Time Around",
-   "source": "Benzinga",
-   "sentiment": 0.808
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Board\u2019s Move To Reinstate Ousted CEO Jensen Huang Was Done Without Consulting Co\u2019s Senior Leadership, Who Were Only Informed At The Last Minute",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Sandisk Stock Climbs After Jensen Huang's Comeback at Nvidia",
-   "source": "Benzinga",
-   "sentiment": 0.695
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Soars 32% on Jensen Huang's Return, Nasdaq 100 Jumps 7%: Stock Market Today",
-   "source": "Benzinga",
-   "sentiment": 0.747
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Don't Chase The Jensen Bounce (Rating Upgrade)",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia\u2019s Stunning U-Turn Sparks a 72% ETF Surge. Meet the Biggest Winners",
-   "source": "Benzinga",
-   "sentiment": 0.64
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Stock Market Today: Nvidia Probe Tips Wall Street Into a Correction, CrowdStrike Bets $44 Billion on Zscaler",
-   "source": "ChartMill",
-   "sentiment": -0.747
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "CoreWeave Stock Surges After Nvidia Reinstates Jensen Huang as CEO",
-   "source": "Benzinga",
-   "sentiment": -0.508
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia: This Is Not The Jensen Of Times Past, Time To Get Out",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jim Cramer, Anthony Pompliano Say Nvidia Board Has to Resign: \u2018Disloyalty Has to Have Repercussions\u2019",
-   "source": "Benzinga",
-   "sentiment": -0.921
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "S&P 500 Gap Movers: NVDA and DELL Lead Today's Session",
-   "source": "ChartMill",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "AMD",
-   "headline": "What does Jensen's return mean for AMD?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "If Colette Kress leaves Nvidia, there'll be no one left to challenge Jensen Huang",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Michael Burry Slams Nvidia Over Jensen Huang Comeback: 'Godspeed'",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "QUICK SPARK: \u2018All Is Right in the World Again\u2019 Cantor Says about Jensen's Return to Nvidia",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Stock Is Down Over 30% From Its High. Is It a Buy?",
-   "source": "Yahoo",
-   "sentiment": -0.959
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Stocks Roar as the S&P 500 Jumps About 4.5% on News Jensen Huang Is Returning as NVIDIA CEO",
-   "source": "Yahoo",
-   "sentiment": -0.585
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Intel Stock Soars as Nvidia Reinstates Jensen Huang, Reviving AI Optimism",
-   "source": "Benzinga",
-   "sentiment": 0.56
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Trump Admits Falling Stocks Pushed Him to Phone Into Nvidia\u2019s Board Meeting Himself",
-   "source": "Yahoo",
-   "sentiment": -0.91
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang\u2019s Return Just Gave Nvidia the Biggest One-Day Dollar Gain in Stock Market History, and History Says This Is What Comes Next",
-   "source": "Yahoo",
-   "sentiment": 0.676
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "QUICK SPARK: Jensen Huang Is Back \u2014 Nvidia Stock Is Having Its Best Day Since 2003",
-   "source": "Benzinga",
-   "sentiment": 0.783
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia reinstates Jensen Huang as CEO",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang back at Nvidia, stock soars; Anthropic slides",
-   "source": "Yahoo",
-   "sentiment": 0.549
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "MU",
-   "headline": "Why Micron Stock Is Up Today",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Trump Gave Nvidia\u2019s Board Assurances That Jensen Huang Was Not A National Security Threat, And Now The Stock Is Soaring",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia's $115B neocloud exposure and what its backstops really cover",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Just Got His Job Back and Nvidia Soared 30% at the Open. Here\u2019s What It Costs a Retiree to Sell $100,000 of the Stock in a Brokerage Account and in an IRA",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Taiwan Semiconductor Rallies 17% as Jensen Huang\u2019s Return to NVIDIA Lifts Chip Stocks; Intel Surges 15%, AMD Jumps 8%",
-   "source": "Yahoo",
-   "sentiment": 0.891
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Huang's Return Takes The Biggest Risk Off The Table",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Trump Personally Called Nvidia Board to Bring Jensen Huang Back: \u2018We Have to Protect Our Geniuses\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Returns to NVIDIA. Which Magnificent 7 Stocks Win and Lose?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "David Tepper, Cathie Wood and 27 Other Big Funds Bought Nvidia Last Quarter. It\u2019s Down 28% Since. Time to Buy?",
-   "source": "Yahoo",
-   "sentiment": -0.943
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Is Back As Nvidia CEO. Stock Jumps.",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Is Now Second To Apple In The World\u2019s Most Valued Companies On Jensen Huang Optimism",
-   "source": "Yahoo",
-   "sentiment": 0.691
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "How NVDA Stock Rises To $235?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "AMD",
-   "headline": "AMD: Even 80% Growth Is Not Enough To Make Me Buy",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Sen. Warren Says \u2018Huang and Nvidia Still Owe Congress Answers\u2019: Nvidia CEO Ready to Testify",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "MU",
-   "headline": "Micron: You Can't Argue With The Price",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back in Charge?",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Dow Jones Top Gainers: NVIDIA Leads Today's Session",
-   "source": "ChartMill",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia After Huang's Return: Rubin Carries The Buy Case",
-   "source": "SeekingAlpha",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia stock soars 30% after brutal selloff",
-   "source": "Yahoo",
-   "sentiment": 0.494
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang\u2019s Wealth Rises $36 Billion as Nvidia Surge Burns Short Sellers for $12 Billion",
-   "source": "Yahoo",
-   "sentiment": 0.771
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Fed Rate-Hike Odds Jump As Nvidia, 'Central Bank Of AI,' Saves The Day",
-   "source": "Yahoo",
-   "sentiment": 0.518
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Anthropic Stock Slips, Misses Out On AI Rally Following Jensen Huang's Nvidia Comeback",
-   "source": "Yahoo",
-   "sentiment": -0.943
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Peter Schiff's Wrath Turns From Bitcoin to Nvidia: \u2018Are We Back to the Mad Men Days?\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Why Is Palantir (PLTR) Stock Up Today? AI Rally Follows Nvidia CEO Return",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Meta Soars 6%, Cipher Up 17% as AI Stocks Rebound With Jensen Huang Back at Nvidia",
-   "source": "Yahoo",
-   "sentiment": 0.934
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "5 Billionaire Investors Sold Nvidia Stock in the Third Quarter",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Trump says he \u2018convinced\u2019 Nvidia board to reinstate Jensen Huang",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Huang's return at Nvidia puts spotlight on chipmaker's board",
-   "source": "Yahoo",
-   "sentiment": 0.725
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia closes up more than 30% after Jensen Huang returns as CEO",
-   "source": "Yahoo",
-   "sentiment": 0.923
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Stock Market Today: Dow, Nasdaq Surge As Jensen Huang Returns To Nvidia; Chip Plays Rocket (Live Coverage)",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang greeted by Nvidia employees after reinstatement",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia gains nearly $1T as Trump says nobody could 'revive the stock like it's being revived'",
-   "source": "Yahoo",
-   "sentiment": 0.876
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia reinstates Huang as CEO after Trump intervention",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Why Nvidia Needed Jensen Huang Back\u2014And What His Return Really Changes",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Bitcoin Loses Ground to Nvidia as Huang\u2019s Return Sparks 30% Rally",
-   "source": "Benzinga",
-   "sentiment": -0.522
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia, Dell, Oatly Group, Zoom Communications and Kymera Therapeutics: Why These 5 Stocks Are on Investors' Radars Today",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia\u2019s Asian Suppliers Rally as Jensen Huang Returns as CEO: SK Hynix Jumps 8%, SoftBank Shares Rise in Tokyo",
-   "source": "Benzinga",
-   "sentiment": 0.905
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Trump has a personal stake in Nvidia's future",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Musk Posts \u201cIt Is Done\u201d as Nvidia Rehires Huang. That\u2019s Good News for Nvidia\u2019s SpaceX Business",
-   "source": "Yahoo",
-   "sentiment": 0.852
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Coherent Is the Real Winner of Huang\u2019s Return. Nvidia Paid $2 Billion for Its Stock",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "3 truths that Jensen Huang's return to Nvidia made clear",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia Stock Adds $950 Billion in a Day as Jensen Huang Returns. Here's What Analysts Now Project",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Dow Jones Top Gainers Today: NVDA, CAT, GOOGL Lead",
-   "source": "ChartMill",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Wall Street Roars Back From Brutal Selloff. Nvidia's 31% Surge Sends Nasdaq Soaring 6.5%.",
-   "source": "Yahoo",
-   "sentiment": -0.471
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang\u2019s Reinstatement \u2014 NVDA, NASA, TTWO, AMZN In Focus",
-   "source": "Yahoo",
-   "sentiment": 0.919
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "TSM",
-   "headline": "History Says TSMC Stock Falls Before Its Sales",
-   "source": "Yahoo",
-   "sentiment": -0.952
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Plot Twist: Cathie Wood Sold Nvidia Over \u201cLosing Jensen.\u201d Nvidia Just Rehired Him, but Her Other Worry Remains",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "AMD",
-   "headline": "AMD Stock Rallies Nearly 8% as a Bernstein Analyst Remains Bullish Despite the Hunterbrook Short Report",
-   "source": "Yahoo",
-   "sentiment": 0.901
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang-Themed Crypto Rips 90% Following Nvidia Reinstatement \u2014But Here\u2019s Why You Should Be Careful",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Dow Jones Futures: Tech Stocks, Nvidia Snap Back On Jensen Huang Return; Elon Musk-Led SpaceX, Tesla Rally",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "NVDA Shorts Lose $12B As Huang\u2019s Return Erases Nearly 90% Of Recent Gains, Says S3 Partners",
-   "source": "Yahoo",
-   "sentiment": -0.963
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Why Nvidia Stock Skyrocketed Today",
-   "source": "Yahoo",
-   "sentiment": -0.554
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang Is Back and Nvidia Just Soared 31%. Here\u2019s What 6 Giant Stocks Did the Week and the Year After a Day Like This",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nasdaq gains 6.5% after Huang reinstated as Nvidia CEO",
-   "source": "Yahoo",
-   "sentiment": 0.689
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "AI Trade Back After Jensen Huang\u2019s Return to Nvidia? Daniel Newman Warns We Aren\u2019t \u2018Out of the Woods Yet\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Jensen Huang\u2019s Return Won\u2019t End California Probe Into Nvidia\u2019s China Activities, Attorney General Reportedly Says: Crypto Bettors Don\u2019t See an Arrest",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-23",
-   "ticker": "NVDA",
-   "headline": "Nvidia's Jensen Huang - the indispensable godfather of AI",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia stock extends 6-day losing streak, as AMD, Broadcom lead chip sector lower",
-   "source": "Yahoo",
-   "sentiment": -0.954
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "NVDA Stock Down 40% From October Peak Amid China Spying Crisis: California Begins Probe Into Chip Sales",
-   "source": "Yahoo",
-   "sentiment": -0.972
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "California attorney general subpoenas Nvidia over chips, former CEO's affair",
-   "source": "Yahoo",
-   "sentiment": -0.927
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia Backed AI Data Center Demand Puts Schneider Electric Stock In Focus",
-   "source": "Yahoo",
-   "sentiment": -0.777
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Michael Burry Says He Warned on AI With NVIDIA and CoreWeave: Big Short D\u00e9j\u00e0 Vu?",
-   "source": "Yahoo",
-   "sentiment": -0.7
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Jim Cramer Flags 'Real Battle' for SpaceX With Nvidia as Anthropic, Google Spend Billions on Compute: 'I Can't Blame Elon Musk...'",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Trump Admin Approved Nearly 900,000 AI Chips For China, House Data Shows: Nvidia Says H200 Shipments Were \u2018Legal And Authorized\u2019",
-   "source": "Benzinga",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Michael Burry Says He \u2018Tried to Warn\u2019 About Nvidia, CoreWeave: Shay Boloor Comes Back With \u2018I Also Warned Everyone About Rain Once\u2026\u2019",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Why Did NVDA, NIO, ONDS Stocks Tumble To 52-Week Lows Today?",
-   "source": "Yahoo",
-   "sentiment": -0.917
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "\u2018Dean Of Valuation\u2019 Says Nvidia Is 30% Below Fair Value, Waits For $140 \u2014 Calls Jensen Huang \u2018Great CEO, But Human\u2019",
-   "source": "Yahoo",
-   "sentiment": 0.0
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia Stock Hits New 52-Week Low: Buy the Dip or Stay Away?",
-   "source": "Benzinga",
+   "headline": "Paramedics rush to US Capitol . Radio traffic reportedly says congresswoman down .",
+   "source": "investmentwatchblog.com",
    "sentiment": -0.715
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Micron CEO\u2019s Nvidia message comes with warning for 2027",
-   "source": "Yahoo",
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "ROSEN , NATIONALLY REGARDED INVESTOR COUNSEL , Encourages Advanced Micro Devices , Inc . Investors to Inquire About Securities Class Action Investigation - AMD",
+   "source": "wallstreet-online.de",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "\u2018Bright Red Flags\u2019: Nvidia Subpoenaed By California, Attorney General Also Probing Jensen Huang\u2019s \u2018Actions\u2019",
-   "source": "Yahoo",
-   "sentiment": -0.524
+   "headline": "US Commerce Secretary Howard Lutnick faces Senate subpoena threat over Nvidia - China chip exports after skipping hearing",
+   "source": "timesofoman.com",
+   "sentiment": -0.939
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Reported November 19, House Foreign Affairs Committee Publishes Export Control License Application Information Regarding NVIDIA And AMD's AI Chip Licenses For China; Includes Requested Sales Of 3.4M AI Chips And Approval Of 879k+",
-   "source": "Benzinga",
+   "headline": "Ro Khanna family stock trades draw scrutiny as he weighs a 2028 run",
+   "source": "mercurynews.com",
+   "sentiment": -0.721
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Lost Money on NVIDIA Corporation ( NVDA )? Contact Levi & Korsinsky For ...",
+   "source": "pr-inside.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "U . S . stocks close higher as AI rally extends into December - Xinhua",
+   "source": "english.news.cn",
+   "sentiment": 0.909
+  },
+  {
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Cathie Wood\u2019s ARK Invest Loads Up $90M In Anthropic Shares, Dumps Nvidia As China Chip Sale Woes Deepen",
-   "source": "Yahoo",
+   "headline": "Nvidia chief tells House he didnt share sensitive data",
+   "source": "bostonherald.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "The White House Wants a Stake in NVIDIA",
+   "source": "wcbm.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Jensen Huang grilled by Congress",
+   "source": "abc.net.au",
+   "sentiment": -0.484
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Ticker : Lawmakers grill Nvidia chief",
+   "source": "bostonherald.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Jensen Huang Testifies in Congress as Nvidia Hosts GTC D . C . Conference",
+   "source": "foreignpolicy.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "What a Letter From Warren Buffett Taught Me About Kindness",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia Jensen Huang denies sharing secrets with suspected China spy as Trump comes to his defence",
+   "source": "businesstimes.com.sg",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Rubio says he had no involvement with Huang return to Nvidia",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AVGO",
+   "headline": "Dow Adds 112 , Nasdaq Rallies 321 , S & P 500 Rises 59",
+   "source": "tvnewscheck.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Read Jensen Huang full statement to Congress on Nvidia , Alice Huang",
+   "source": "businesstimes.com.sg",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "INTC",
+   "headline": "Uganda , UNDP Explore Nigeria Local Tech Manufacturing Capacity at Revrica \u2013 THISDAYLIVE",
+   "source": "thisdaylive.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "Neysa selects Nokia to scale its AI infrastructure in India",
+   "source": "dailyexcelsior.com",
+   "sentiment": 0.683
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "MU",
+   "headline": "Most Popular Restaurant In America Is In Idaho",
+   "source": "983thesnake.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "Huawei Cloud starts renting its flagship GPU clusters to the world",
+   "source": "theregister.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "MU",
+   "headline": "Baystreet . ca - TSX Notches 5th Straight Win",
+   "source": "baystreet.ca",
+   "sentiment": 0.909
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "HPE Is The Best Barometer For Enterprise GenAI Adoption",
+   "source": "nextplatform.com",
+   "sentiment": 0.599
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia debuts supercomputer for space data centres amid lawmaker scrutiny of CEO",
+   "source": "asiaone.com",
+   "sentiment": 0.657
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "The Trainium4 choo - choo is still rolling down the track , with bigger promises than before",
+   "source": "theregister.com",
+   "sentiment": 0.834
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Marvell Q3 : A $150 Stock With A $35 EPS Ambition ( Rating Upgrade )",
+   "source": "seekingalpha.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia CFO says everything is intact as CEO Huang denies sharing secrets",
+   "source": "asiaone.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Howard Lutnick no longer expected to testify before Senate on Nvidia chips",
+   "source": "nbclosangeles.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia bulldog lawyer ran $10 million lobbying push for chip sales to China , overruling national security concerns",
+   "source": "cbsnews.com",
+   "sentiment": 0.428
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia , China chip exports",
+   "source": "clickorlando.com",
+   "sentiment": -0.899
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia Huang says his affair didnt compromise us security",
+   "source": "thestar.com.my",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "Senate chair floats subpoena after Lutnick backs out of Nvidia hearing",
+   "source": "wgauradio.com",
+   "sentiment": -0.885
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Why Microsoft Sells Off Before AI CapEx Actually Peaks",
+   "source": "247wallst.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Arab News | Nvidia chief accused of willful blindnes after US Congress grilling",
+   "source": "arabnews.com",
+   "sentiment": -0.636
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "MU",
+   "headline": "China Tests Ground - Based Turbojet Afterburner Fueled by Metal Powder \u2013 NaturalNews . com",
+   "source": "naturalnews.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AVGO",
+   "headline": "OpenAI eyes SB Energy data center for Jalapeno AI chips",
+   "source": "emirates247.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Ro Khanna says JD Vance urged Nvidia board to reinstate Jensen Huang",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "White House says Lutnick to testify about Nvidia exports before Senate committee",
+   "source": "channelnewsasia.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "US lawmakers say Nvidia Huang was evasive after denying sharing secrets",
+   "source": "internazionale.it",
+   "sentiment": -0.676
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia CEO Jensen Huang marathon House interview leaves lawmakers unconvinced",
+   "source": "fox5dc.com",
+   "sentiment": -0.767
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Tencent , Alibaba , and ByteDance shift Nvidia budgets to domestic chips after US curbs",
+   "source": "emirates247.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "INTC",
+   "headline": "ASUS ExpertBook Ultra Review : The Expert Got Even Better After Six Years",
+   "source": "ibtimes.com",
+   "sentiment": 0.744
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes",
+   "source": "emirates247.com",
+   "sentiment": -0.877
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "The trillion - dollar man and Nvidia succession void",
+   "source": "businesstimes.com.sg",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "US Lawmaker : Trump Admin Sought Nvidia Donation Before Approving China Chip Sales",
+   "source": "asianage.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Chinese Tech Giants Shift Focus to Domestic Chipmakers Amid US Restrictions on Nvidia , ETTelecom",
+   "source": "telecom.economictimes.indiatimes.com",
+   "sentiment": -0.444
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia boss evasive after denying sharing secrets",
+   "source": "standard.net.au",
+   "sentiment": -0.795
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia CEO Jensen Huang Denies Affair Partner Was a Spy During Congressional Hearings , ETTelecom",
+   "source": "telecom.economictimes.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "MU",
+   "headline": "Samsung DRAM investment to nearly triple as production gains lag",
+   "source": "koreaherald.com",
+   "sentiment": 0.947
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "RIP Coding career : This is how software engineering is changing",
+   "source": "nextbigwhat.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Tencent , Alibaba , and ByteDance shift Nvidia budgets to domestic chips after US curbs , sources say",
+   "source": "asiaone.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company ?",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia CEO Jensen Huang testifies to Congress : I did not believe she was a Chinese intelligence asset",
+   "source": "mashable.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "US lawmakers accuse Nvidia CEO Huang of willful blindnes on China risks",
+   "source": "business-standard.com",
+   "sentiment": -0.933
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes : source",
+   "source": "businesstimes.com.sg",
+   "sentiment": -0.796
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia Jensen Huang wraps marathon 12 - hour interview , but leaves lawmakers frustrated",
+   "source": "kare11.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia CEO Denies Sharing Secrets Amid Spying Allegations as CFO Reassures Investors , ETTelecom",
+   "source": "telecom.economictimes.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "NVIDIA Huang Defends Permitted China Chip Sales as Lawmakers Scrutinize Export Controls",
+   "source": "econotimes.com",
+   "sentiment": -0.838
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "National socialism : WSJ slams Trump plan",
+   "source": "alternet.org",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia Jensen Huang criticised by US House Republicans after marathon interview",
+   "source": "businesstimes.com.sg",
+   "sentiment": -0.932
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Trump Pushes Federal Stake in Nvidia As Cabinet Official Warns Against It",
+   "source": "townhall.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Justice Dept . served Nvidia subpoenas related to Megaspeed",
+   "source": "nbcnews.com",
+   "sentiment": -0.595
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "White House says Lutnick will testify before Congress on Nvidia",
+   "source": "wbaltv.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena",
+   "source": "wral.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Jensen Huang Capitol Hill Testimony : What Nvidia Investors Need to Know",
+   "source": "247wallst.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
+   "source": "CNBC",
+   "sentiment": -0.871
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia Chief Faces Marathon Grilling Over China Spy Affair",
+   "source": "deccanchronicle.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia ignored warning signs as Chinese chip smuggling fears rose",
+   "source": "businesstimes.com.sg",
+   "sentiment": -0.927
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AVGO",
+   "headline": "Why what Adam Smith missed matters as oligarchy returns",
+   "source": "interest.co.nz",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "US House Chair says Huang nearly 12 - hour grilling covered everything as Commerce Secy pulls out of Senate hearing",
+   "source": "aninews.in",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia Jensen Huang accused of willful blindnes after US Congress grilling",
+   "source": "channelnewsasia.com",
+   "sentiment": -0.858
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
+   "source": "CNBC",
+   "sentiment": -0.488
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "US lawmaker says Jensen Huang revealed Trump admin solicited donation from Nvidia , later okayed chip sale to China",
+   "source": "economictimes.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia Huang denies sharing secrets with suspected China spy - Companies",
+   "source": "thejakartapost.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia : Jensen Huang ends marathon interview on U . S . Capitol Hill",
+   "source": "cp24.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "INTC",
+   "headline": "Weather Dashboard Shows Off Satellite Data",
+   "source": "hackaday.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "TSM",
+   "headline": "Amazon Founder Jeff Bezos Just Delivered Great News for Anthropic",
+   "source": "fool.com",
+   "sentiment": 0.787
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "AMD",
+   "headline": "Thousands Of Chinese Uyghur Jihadists Put Down Root In Syria After Helping Topple Assad",
+   "source": "zerohedge.com",
+   "sentiment": -0.734
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Bank of America sends a strong signal to Nvidia stock investors",
+   "source": "aol.com",
+   "sentiment": 0.927
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Huang national security credibility has taken a hit : US lawmakers criticise Nvidia CEO after marathon questioning",
+   "source": "livemint.com",
    "sentiment": -0.951
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Elon Musk\u2019s Dream Meets Wall Street Reality: SpaceX Lenders Don\u2019t Want Nvidia Chips Leaving Earth",
-   "source": "Yahoo",
+   "headline": "Nvidia claims open engagement with US Congress after Huang testimony , Lawmakers accuse him of willful blindness",
+   "source": "news.webindia123.com",
+   "sentiment": -0.72
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "TSM",
+   "headline": "Taiwan study programs expand for Fukuoka semiconductor students",
+   "source": "fukuoka-now.com",
+   "sentiment": 0.875
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "INTC",
+   "headline": "US lawmaker says Jensen Huang revealed",
+   "source": "russiaherald.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-02",
+   "ticker": "INTC",
+   "headline": "Multiverse Computing and Z . ai Partner to Bring Efficient and Accountable Open - Weight AI to Developers and Companies Worldwide",
+   "source": "simcoereformer.ca",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "TSM",
+   "headline": "EVA Air sees full bookings on first three Taipei - Delhi flights as direct air links resume after 6 years",
+   "source": "news.webindia123.com",
+   "sentiment": 0.916
+  },
+  {
+   "date": "2026-12-02",
    "ticker": "NVDA",
-   "headline": "Rep. John Moolenaar: Nvidia, AMD chip sales to China need scrutiny",
+   "headline": "Beyond Nvidia : 2 AI Stocks the Market Is Overlooking",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "headline": "Nvidia Huang leaves US lawmakers with questions after 12 - hour grilling",
+   "source": "asia.nikkei.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "MU",
+   "headline": "Dow Jones Top Company Headlines at 9 PM ET : Warren Buffett , the Oracle of Omaha , Dies at 96 | Marvell ...",
+   "source": "morningstar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Jensen Huang faces US lawmakers : Nvidia CEO to answer questions on China spy links and chip exports",
+   "source": "livemint.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "TSM",
+   "headline": "South Korea memory boom runs through Taiwan",
+   "source": "digitimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Nvidia boss to face grilling over alleged spy scandal",
+   "source": "perthnow.com.au",
+   "sentiment": -0.855
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "TSM",
+   "headline": "Xpeng humanoid robots could overtake cars in profits by 2027",
+   "source": "businesstimes.com.sg",
+   "sentiment": 0.696
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Motorola Among 9 Joining IBD Best Stock Lists | Investor Business Daily",
+   "source": "investors.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "NVDA Shareholder Alert : January 8 , 2027 Lead Plaintiff Deadline in ...",
+   "source": "pr-inside.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "INTC",
+   "headline": "This $192 mini PC is the size of two Samsung phones glued together",
+   "source": "techradar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "INTC",
+   "headline": "Former Powerchip president , Nexchip chairman Alex Wang dies",
+   "source": "digitimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "VanEck Semiconductor ETF Just Had Its Worst Month of 2026 . Here Why I See It as the Best Buying Opportunity of the Year .",
+   "source": "aol.com",
+   "sentiment": 0.54
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "TSM",
+   "headline": "Commentary : TSMC US build - out widens with Texas filing , Terafab talks ; testing cost recovery , Taiwan edge",
+   "source": "digitimes.com",
+   "sentiment": 0.896
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AVGO",
+   "headline": "How Nvidia became a trillion - dollar AI giant",
+   "source": "bgnes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "House Intelligence panel leaders backtrack on joining Huang briefing",
+   "source": "komonews.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "NVIDIA Jensen Huang crisis may trigger a boardroom shake - up",
+   "source": "digitaltrends.com",
+   "sentiment": -0.941
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Nvidia To Use Fleet Intelligence Tool To Combat GPU Smuggling In New Compliance Push",
+   "source": "crn.com",
+   "sentiment": 0.617
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Nvidia Jensen Huang faces Congress : three big questions",
+   "source": "manilatimes.net",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "MU",
+   "headline": "Micron Technology ( MU ) is Officially the # 10 Stock Among Hedge Funds",
+   "source": "insidermonkey.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Gigabyte Says Blackwell Racks Were Shipped to Malaysia Under an Export License",
+   "source": "econotimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AMD",
+   "headline": "The Firebat R3 mini PC packs triple - 4K monitor support , 16GB of RAM , and a 512GB SSD under $300 for Cyber Monday",
+   "source": "techradar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AMD",
+   "headline": "After a 65 % loss , Aschenbrenner bets on Anthropic and against Nvidia",
+   "source": "thenextweb.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Nvidia introduces new compliance measures ahead of Congress interview",
+   "source": "bostonglobe.com",
+   "sentiment": 0.626
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "MU",
+   "headline": "UBS spots golden buying opportunity in an energy stock down 50 %",
+   "source": "aol.com",
+   "sentiment": -0.808
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "INTC",
+   "headline": "Bernie Is Back : The Classic Apple IIgs Emulator Returns to the Mac as Bernie Unleashed",
+   "source": "callapple.org",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "From Cross - Border Payments to U . S . and Hong Kong Stock Trading , BiyaPay Builds a One - Stop Asset Allocation Platform",
+   "source": "prnewswire.com",
+   "sentiment": 0.613
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "How Amazon , Alphabet , Microsoft , and Nvidia Stock Has Moved Since the Anthropic IPO",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "MU",
+   "headline": "Micron Biomedical Appoints Anand Subramony as Executive Vice President to Lead Global Product Development and Commercialization",
+   "source": "indianewengland.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AVGO",
+   "headline": "Asian shares trade mixed after technology stocks led gains on Wall Street",
+   "source": "stcatharinesstandard.ca",
+   "sentiment": -0.884
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AMD",
+   "headline": "Bigg Boss 20 : Is Qazi Touqeer behaviour making Uditi Singh uncomfortable ? New clips spark debate amid Family Week",
+   "source": "indiatimes.com",
+   "sentiment": -0.56
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Nvidia CFO speaks up about recent leadership tumult : A very interesting couple of weeks",
+   "source": "fortune.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Asana Q3 2027 : Back in the Black With Enterprise Growth Accelerating",
+   "source": "247wallst.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AMD",
+   "headline": "Nvidia Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+   "source": "kcentv.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Nvidia CEO Jensen Huang faces congressional scrutiny over alleged chip diversion to China",
+   "source": "wcti12.com",
+   "sentiment": -0.911
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AVGO",
+   "headline": "Nvidia and other AI stocks recover more of their losses as Wall Street winning streak hits 3 days",
+   "source": "erienewsnow.com",
+   "sentiment": -0.873
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AVGO",
+   "headline": "Baystreet . ca - TSX Stays Green Thru Noon",
+   "source": "baystreet.ca",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AVGO",
+   "headline": "Anthropic Nasdaq Debut Highlights Recognition Challenges Facing AI Researchers and Engineers",
+   "source": "londonmercury.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
    "source": "CNBC",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Aswath Damodaran Sets $140 Nvidia \u2018Limit Buy\u2019 After Jensen Huang Exit, Calls Tim Cook \u2018Not A Good Fit\u2019 Except As Temporary CEO During Crisis",
-   "source": "Benzinga",
-   "sentiment": -0.492
+   "date": "2026-12-01",
+   "ticker": "AMD",
+   "headline": "AMD Tuning Lifts MI350X FlexAttention FP16 Throughput Up to 2 . 63x",
+   "source": "econotimes.com",
+   "sentiment": 0.955
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-01",
    "ticker": "NVDA",
-   "headline": "Nvidia Just Raised Its Supply Commitments to $390 Billion, Mostly for Memory. Micron Is the Memory Stock I'd Buy.",
-   "source": "Yahoo",
+   "headline": "Nvidia CEO says he never gave secrets to suspected Chinese spy",
+   "source": "vanguardngr.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-01",
    "ticker": "NVDA",
-   "headline": "Nasdaq, Dow, S&P 500 Futures Slip As Anthropic\u2019s Record Debut Fails To Lift AI Stocks: SLV, GLD, AMD, NVDA In Focus",
-   "source": "Yahoo",
+   "headline": "Own Nvidia by Dec . 2 to Qualify for Its Dec . 23 Dividend . Here How Many Shares Youd Need for $1 , 000 in Yearly Dividends .",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AMD",
+   "headline": "Nvidia CEO denies sharing sensitive information with suspected Chinese spy in US congressional testimony",
+   "source": "shanghainews.net",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "From Boardroom to Capitol Hill : Nvidia CEO Jensen Huang to face Congress amid scrutiny over China chip exports",
+   "source": "aninews.in",
+   "sentiment": -0.805
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "1 Magnificent Vanguard ETF That Could Turn $200 , 000 Into $1 Million Over the Long Term",
+   "source": "fool.com",
+   "sentiment": 0.696
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "MU",
+   "headline": "Should You Buy Micron Stock Before Dec . 9 ?",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "headline": "Nvidia Stock : Is It a No - Brainer Buy at $150 ?",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "AMD",
+   "headline": "Enterprises Face the Next Data Center Power Crunch",
+   "source": "datacenterknowledge.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Who plays Shelby on Marshal ? Marshal Season 2 , Episode 8 cast Scarlett Burke as Kayce horse trainer",
+   "source": "decider.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Best Cyber Monday TV Deals live",
+   "source": "tomsguide.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Republican Star Bows Out of 2028 With Parting Shot",
+   "source": "thedailybeast.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "I wouldnt buy a gaming laptop on Cyber Monday ( and I didnt ) a handheld is a much smarter choice",
+   "source": "windowscentral.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Opinie | Nvidia was right to bring back Jensen Huang , writes Sarah Guo",
+   "source": "nrc.nl",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsRadio 104 . 9 WBUV",
+   "source": "newsradio1049.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsRadio 1370 AM & 92 . 9 FM WSPD",
+   "source": "wspd.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsTalk 600 KCOL",
+   "source": "600kcol.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "The Federal Reserve flags $3 trillion in AI commitments sitting off the books . Debt is exploding . The financial system is now exposed to the AI gamble .",
+   "source": "investmentwatchblog.com",
+   "sentiment": -0.921
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "How To Tell If Your AMD CPU Is Actually Slowing Down Your Computer",
+   "source": "bgr.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Trump rules out China getting Blackwell chips , says Nvidia wouldnt be the same without Jensen",
+   "source": "economictimes.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Best Buy Cyber Monday Deals on Earbuds , Smartwatches , and More Will Save You Hundreds",
+   "source": "pcmag.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Toshiba New Smart Fire TV With Alexa Built - In Rolls Into Cyber Monday With Its Black Friday Record Low Still Intact",
+   "source": "gizmodo.com",
+   "sentiment": -0.865
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "These Massive Cyber Monday Desktop Deals Will Save You Up to $800 Off Acer , Dell , Lenovo , and More",
+   "source": "pcmag.com",
+   "sentiment": 0.612
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Amazon gears up to sell own AI chips but must persuade companies its silicon is good enough : Report",
+   "source": "livemint.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Cyber Monday Camera Deals : Save Thousands On Nikon , Canon , GoPro and More",
+   "source": "pcmag.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Trump backs Nvidia chief , vows to protect US chips",
+   "source": "siasat.com",
+   "sentiment": 0.509
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Cyber Monday Laptop Deals Are Here : Save Hundreds on Acer , Asus , Dell , HP , Samsung , and More",
+   "source": "pcmag.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Jensen Huang reportedly has a congressional doubleheader ahead \u00b7 Digg",
+   "source": "digg.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "GE - Proton11 - 15 Fixes Black Desert Hangs And DualSense Issues",
+   "source": "gamerheadlines.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Huang Nvidia Comeback Tour Takes Him to a Hostile Congress",
+   "source": "finance.yahoo.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "US lawmaker Ro Khanna to question Nvidia CEO Jensen Huang over chip smuggling to China : What are the allegations ?",
+   "source": "livemint.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "How to Size Up Nvidia as GTC Opens in Washington",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Samsung Reveals New 27 - Inch Odyssey G6 Gaming Monitor",
+   "source": "bleedingcool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | Newsradio 92 . 7 WBEX",
+   "source": "wbex.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Why One Billionaire Tech Investor Was Loading Up on These Magnificent Seven Stocks",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "MU",
+   "headline": "Yass grazing property Euralie on the market for $12 million | Stock Journal",
+   "source": "stockjournal.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | Sports Radio 800 KXIC",
+   "source": "kxic.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | KOA 850 AM & 94 . 1 FM",
+   "source": "koacolorado.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "The Week Ahead , 30 November 2026 : The Bounce Is Under Way , by Shayne Heffernan",
+   "source": "livetradingnews.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "White House downplays security risk of Jensen Huang affair as the Nvidia CEO heads to Capitol Hill",
+   "source": "wcvb.com",
+   "sentiment": -0.925
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsRadio 560 WHYN",
+   "source": "whyn.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Israel Hagit power station gets NIS 80m . overhaul near Nvidia data center",
+   "source": "jpost.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsRadio 600 WMT",
+   "source": "600wmtradio.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Self - hosted software development factory - Dmitry Kudryavtsev",
+   "source": "kudmitry.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | Newsradio 970 KFBX - AM",
+   "source": "970kfbx.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "A Completely Useless Instruction ?",
+   "source": "os2museum.com",
+   "sentiment": -0.611
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsTalk 1240 WSFC",
+   "source": "wsfcam.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "3 Artificial Intelligence Stocks Id Buy Before Nvidia , Even After Jensen Huang Return",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "AI Stocks Just Suffered a Brutal Sell - Off . These 4 ETFs Could Be Big Winners by 2030 .",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Meet the Industrial Stock That Soared 18 % the Day Jensen Huang Returned",
+   "source": "fool.com",
+   "sentiment": 0.564
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Nvidia Is Down 30 % Over the Past Month . Is This a Buying Opportunity or Is More Downside Ahead ?",
+   "source": "fool.com",
+   "sentiment": -0.947
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Elon Musk Just Delivered a 5 - Word Verdict on Jensen Huang Return . Tesla and SpaceX Investors Should Pay Attention .",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Instead of Rushing to Buy Nvidia , Here Are 3 Artificial Intelligence ( AI ) Stocks Down More Than 50 % to Buy Instead",
+   "source": "fool.com",
+   "sentiment": -0.963
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | News Radio 570 WWNC",
+   "source": "wwnc.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Top stocks to buy : Stock recommendations for November 30 , 2026 week - check list",
+   "source": "timesofindia.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "Walmart , Best Buy Drop on Cyber Monday",
+   "source": "newser.com",
+   "sentiment": -0.783
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "Asian markets advance following last week rally on Wall Street",
+   "source": "aol.com",
+   "sentiment": 0.899
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "AI Investment boom is facing cooling pressures",
+   "source": "thenorthlines.com",
+   "sentiment": -0.835
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "This Is the Simplest ETF Strategy for Building a $1 Million Portfolio Without Picking a Single Individual Stock",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "5 things to know about Ro Khanna stock trading controversy",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Congress wants to know whether Nvidia secrets , advanced chips reached China",
+   "source": "katu.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Get desktop RTX 5060 graphics inside this tiny MINISFORUM PC",
+   "source": "techradar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Is Cyber Monday better than Black Friday ? These 7 deals are actually cheaper than last week mega - sale including Dell , Samsung , Ninja , and more",
+   "source": "techradar.com",
+   "sentiment": 0.809
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Tech Stocks Kept Regaining Ground . The Broader Market Climbed .",
+   "source": "ibtimes.com",
+   "sentiment": 0.879
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Now is the best time to buy a gaming laptop , and I just found the best Cyber Monday deals to save you the hunt",
+   "source": "digitaltrends.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Argos has a \u00a3999 creator PC on sale for Cyber Monday , but I found two better options",
+   "source": "techradar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Dave Bautista clocks in as Star Wars : Starfighter alien bartender \u00b7 Digg",
+   "source": "digg.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "Stock market outlook : The correction is over , and the next leg of the bull market is beginning",
+   "source": "fortune.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "MU",
+   "headline": "This Is Bad News for Micron Technology Stock",
+   "source": "aol.com",
+   "sentiment": -0.959
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Nvidia vs . Taiwan Semiconductor : Which Is the Better Buy for 2027 ?",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Who can hold Nvidia CEO Jensen Huang accountable following reinstatement ?",
+   "source": "jpost.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Finding Fish on Holiday in NZ - The Fishing Website",
+   "source": "fishing.net.nz",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "VCSEL market to grow at 8 . 7 % CAGR from $1 . 17bn in 2026 to $2 . 28bn by 2034",
+   "source": "semiconductor-today.com",
+   "sentiment": 0.945
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "Wall Street ends up , led by rebounding Alphabet , other AI stocks",
+   "source": "channelnewsasia.com",
+   "sentiment": 0.882
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "The Nvidia scandal brings scrutiny of Chinese access to American chip technology",
+   "source": "newsday.com",
+   "sentiment": -0.868
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Nvidia and others unveil plans for AI factory build - out in Israel",
+   "source": "sun-sentinel.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "China access to American AI chips scrutinized after Nvidia scandal",
+   "source": "sun-sentinel.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Here Why the AI Stock Meltdown Has Created a Generational Buying Opportunity",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Digital Trends Reader Choice Awards 2026",
+   "source": "digitaltrends.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Not Nvidia . Not Alphabet . This Is the Artificial Intelligence ( AI ) Stock Most Exposed to Anthropic Success .",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "More gains for tech stocks send Wall Street to its first 2 - day winning streak in 3 weeks",
+   "source": "rockymounttelegram.com",
+   "sentiment": 0.882
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Tsunami sirens accidentally activated along Washington state coastline , prompting evacuations",
+   "source": "thelinkpaper.ca",
+   "sentiment": -0.953
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Jensen Huang Bails Out Zohran Mamdani",
+   "source": "hindustantimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "US market rises as Alphabet leads AI stock rebound , S & P 500 gains for second day",
+   "source": "economictimes.indiatimes.com",
+   "sentiment": 0.521
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Gigabyte traces AI servers found in China to Malaysian customer",
+   "source": "freemalaysiatoday.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Taiwan Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+   "source": "dunyanews.tv",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Trump says Nvidia CEO Jensen Huang to launch 2 new chips that will make advanced Blackwell obsolete , 2 days after Chinese data centre was found using the banned chips",
+   "source": "economictimes.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "ESR | The left is always one step ahead of us because they were raised to think that way",
+   "source": "enterstageright.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "The fake news of Nvidia China spy scandal , by Shayne Heffernan",
+   "source": "livetradingnews.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Quantum Computing Quarter : Fast Growth From a Small Base , While Classical Accelerators Take the Money",
+   "source": "livetradingnews.com",
+   "sentiment": 0.72
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AVGO",
+   "headline": "Why Blackstone President Jon Gray Sees Compares A . I . Chips to Airplanes",
+   "source": "observer.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Gigabyte Technology : Taiwan Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+   "source": "economictimes.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "December 2026 monthly tarot horoscope : Your star sign forecast",
+   "source": "metro.co.uk",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "INTC",
+   "headline": "Follow the Smart Money : This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Nvidia stock is dancing around $150 . What should investors make of it ?",
+   "source": "investinglive.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "AMD",
+   "headline": "Riverlane Achieves $1 . 2 Billion Valuation in Quantum Computing Fundraising Round , ETTelecom",
+   "source": "telecom.economictimes.indiatimes.com",
+   "sentiment": 0.886
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "TSM",
+   "headline": "Taiwan Local Elections Reshape Political Landscape Ahead of 2028 : 5 Takeaways",
+   "source": "theepochtimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Nvidia and Apple face a new risk : Washington embracing state capitalism",
+   "source": "247wallst.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Without Jensen , it wouldnt be the same : Trump praises Nvidia CEO , teases 2 new chips",
+   "source": "timesofindia.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Anthropic Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang . Is That Reason Alone to Buy the Stock ?",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Trump helped bring Nvidia CEO back . But Washington is making its business more complicated",
+   "source": "investinglive.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "headline": "Forget the Nvidia / Jensen Huang Saga : The Bond Market Has Been Sounding a Warning About the AI Trade for Months",
+   "source": "aol.com",
+   "sentiment": -0.885
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "What a hacked laptop reveals about Russian propaganda",
+   "source": "stcatharinesstandard.ca",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "With Huang , Trump strikes another blow for billionaire impunity - Las Vegas Sun News",
+   "source": "lasvegassun.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+   "source": "morningstar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "7 Smart Year - End Financial Moves Before January Arrives",
+   "source": "kiplinger.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Overfunding a 529 Plan ? A Roth IRA May Be the Solution",
+   "source": "kiplinger.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Nvidia Tokenized Shares Gain 21 Wallets as Tesla Count Falls",
+   "source": "econotimes.com",
+   "sentiment": 0.913
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Nasdaq 100 ( Week of 11 - 23 - 2026 ) - \u535a\u5ba2",
+   "source": "blog.wenxuecity.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Financially Strong AI Stocks ( 11292026 ) - \u535a\u5ba2",
+   "source": "blog.wenxuecity.com",
+   "sentiment": 0.851
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Jensen Huang Congressional Hearing Nvidia Updates - Pragativadi I Latest Odisha News in English I Breaking News",
+   "source": "pragativadi.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Amazon Goes Into CPU Clearance Mode for Cyber Monday , Dropping Intel Core i9 Gaming Desktop Processor to an All - Time Low",
+   "source": "kotaku.com",
+   "sentiment": -0.964
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "The Federal Reserve Just Exposed a Major Problem with the AI Boom . Is This the Knock - Out Punch Wall Street Feared ?",
+   "source": "fool.com",
+   "sentiment": -0.483
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Prediction : This Will Be Nvidia Stock Price by the End of 2028",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Is Nvidia a generational buying opportunity or the AI trade biggest trap ?",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "The Best Tech Deals From Costco Early Cyber Monday Sale",
+   "source": "lifehacker.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "How North Korea built the world best army of hackers - LocalNews8 . com",
+   "source": "localnews8.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Best Early Tech Deals From Sam Club Cyber Monday Sale on TVs , Laptops , and More",
+   "source": "lifehacker.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "It looks like USB - C , but this symbol changes everything",
+   "source": "makeuseof.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "The Best Early Tech Deals From Amazon 2026 Cyber Monday Sale",
+   "source": "lifehacker.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "MU",
+   "headline": "10 Stocks That Will Go To The Moon in 2027",
+   "source": "insidermonkey.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "Ryzen mini PC with 16GB RAM drops to \u00a3266 for Black Friday",
+   "source": "techradar.com",
    "sentiment": -0.956
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Anthropic Stock Becomes Cathie Wood\u2019s Latest AI Bet Across 6 ETFs as Nvidia Faces China Trouble",
-   "source": "Benzinga",
+   "headline": "US Senate to question Jensen Huang - Taipei Times",
+   "source": "taipeitimes.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Washington Noise, Record Numbers",
-   "source": "SeekingAlpha",
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "From Foldable Phones To OLED TVs , 10 Expensive Gadgets Actually Worth The Price",
+   "source": "bgr.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Get an HP OmniBook 3 laptop with a 16 - inch IPS display for $299 at Walmart",
+   "source": "techradar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "4 upgrades that make an old PC feel fast again",
+   "source": "makeuseof.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "The future of Hackintosh is in a virtual machine",
+   "source": "makeuseof.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Not Nvidia . Not AMD . This Is the Artificial Intelligence ( AI ) Chip Stock Id Buy Before 2027 .",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "The Best Early Cyber Monday 2026 Gaming Deals on Laptops , Consoles , Handhelds , and Accessories",
+   "source": "lifehacker.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "MU",
+   "headline": "Dollar Holds Firm : Can the Stock Market Rebound Last ?",
+   "source": "dailyforex.com",
+   "sentiment": 0.584
+  },
+  {
+   "date": "2026-11-29",
    "ticker": "AMD",
-   "headline": "AMD Stock: Two-Catalyst Punch Leads To 80% Growth Next Year",
-   "source": "SeekingAlpha",
-   "sentiment": 0.937
+   "headline": "It your last chance to score up to $1 , 650 off iBuyPower gaming PCs ahead of Cyber Monday beat Black Friday week prices with further cuts to pre - built rigs with top - spec AMD and Nvidia components",
+   "source": "tomshardware.com",
+   "sentiment": 0.832
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Cathie Wood Buys $90 Million of Anthropic Stock While Trimming Nvidia",
-   "source": "Yahoo",
+   "headline": "Nvidia Stock Fell Below $150 Again , Even With Jensen Huang Back . Is It a Bargain Buy ?",
+   "source": "fool.com",
+   "sentiment": -0.784
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Topaz Gigapixel Pro 1 . 5 . 1 for Mac",
+   "source": "chilecomparte.cl",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Does Huang's Exit Sink Nvidia Stock? History Is Split",
-   "source": "Yahoo",
+   "headline": "Can Nebius Reach $500 per Share by 2030 ?",
+   "source": "fool.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Nvidia Has Lost More Than the Market Value of 495 S&P 500 Companies in 6 Weeks -- and Its Downtrend May Be Just Beginning",
-   "source": "Yahoo",
+   "headline": "AI Sell - Off : Here Are the 4 Best Stocks to Buy With $10 , 000 Right Now",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "HP Victus 15 is the cheapest RTX 5060 laptop for Black Friday",
+   "source": "techradar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "INTC Shareholder Alert : Investors With Losses May Seek to Lead the ...",
+   "source": "pr-inside.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "South Korea denies offering China intel on Taiwan",
+   "source": "hurriyetdailynews.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Nebius Bull vs . Bear : Why the $402 Price Target Is So Contested",
+   "source": "247wallst.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AVGO",
+   "headline": "Trump to break ground on TSMC Arizona expansion , expected to generate 21 , 000 jobs",
+   "source": "russiaherald.com",
+   "sentiment": 0.866
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "South Korea denies Taiwan intelligence bargain with China over detained agents",
+   "source": "timesofindia.indiatimes.com",
+   "sentiment": -0.547
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Are Intel Arc GPUs Still Worth Buying In 2026 ?",
+   "source": "engadget.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Bad news , budget fans : Asus co - CEO says basic PCs will only offer 8GB RAM going forward as rising memory prices bite",
+   "source": "techradar.com",
+   "sentiment": -0.675
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "Can A Samsung Galaxy Fold Really Replace Your Laptop ?",
+   "source": "bgr.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Why China AI bench is harder to beat than any single lab",
+   "source": "fortune.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Nvidia Shares Lose 26 % Through Nov . 28 as Market Reassesses Valuation .",
+   "source": "econotimes.com",
    "sentiment": -0.973
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "iShares Russell 1000 Growth (IWF) Buys $15.6 Million More NVIDIA on Wednesday",
-   "source": "Yahoo",
+   "headline": "Chips , China , espionage : Nvidia boss to face scrutiny from U . S . Congress",
+   "source": "digitaljournal.com",
+   "sentiment": -0.665
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Forget weight - loss jabs and dieting . Im hotter , stronger and more energetic in my 60s than I was in my 20s ... these are my secrets",
+   "source": "dailymail.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "MU",
-   "headline": "Micron Short Interest Rises As Bears Remain Below August Peak",
-   "source": "Benzinga",
-   "sentiment": -0.742
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "ROSEN , A GLOBALLY RESPECTED LAW FIRM , Encourages Intel Corporation ...",
+   "source": "pr-inside.com",
+   "sentiment": 0.664
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Elon Musk Could Use His Nvidia Chip Orders to Push for Jensen Huang\u2019s Return, Analyst Says",
-   "source": "Benzinga",
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Wall Street dead - cat bounce and Trump plan to bail out his pals",
+   "source": "alternet.org",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Google Is Turning Its AI Rivals Into Chip Customers. Nvidia Should Pay Attention",
-   "source": "Benzinga",
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "INTC Shareholder Alert : Intel Corporation Securities Class Action Lawsuit ...",
+   "source": "pr-inside.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "SpaceX Lenders Want to Stop Musk From Launching $40 Billion in Nvidia Chips Into Orbit",
-   "source": "Benzinga",
-   "sentiment": -0.766
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia Added $111 Billion of Supply Commitments in a Quarter, Mostly Memory. Micron Is Still Priced Like a Bust",
-   "source": "Yahoo",
+   "headline": "Class Action Lawsuit Filed : NVIDIA Corporation ( NVDA ) \u2013 Lead Plaintiff ...",
+   "source": "pr-inside.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Why Did Nvidia Stock Fall 39%?",
-   "source": "Yahoo",
-   "sentiment": -0.912
+   "headline": "Jim Cramer Says the Great Bifurcation He Been Waiting for Is Finally Here",
+   "source": "247wallst.com",
+   "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "The post earnings slide in Nvidia stock is getting uglier by the day",
-   "source": "Yahoo",
-   "sentiment": -0.965
+   "headline": "Prediction : This Is What Nvidia Will Be Worth in 2030",
+   "source": "fool.com",
+   "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Nvidia to pay $290 million to settle crypto - mining disclosure lawsuit",
+   "source": "techreport.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Asus Vivabook S 16 is now \u00a3300 for the Black Friday weekend",
+   "source": "techradar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Nvidia CEO Jensen Huang to Testify Before Senate Banking Committee on Dec . 3",
+   "source": "econotimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Apple Discontinued 12 - Inch MacBook Was A Strange Experiment That Divided Users",
+   "source": "bgr.com",
+   "sentiment": -0.669
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "If There Is a War with China , It Is Going to Start Here , Not There",
+   "source": "gatestoneinstitute.org",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "TSM",
+   "headline": "Nvidia Stock Price Prediction For 2030 : $500 Forecast",
+   "source": "el-balad.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Editorial | Investigators must get to bottom of what happened at Nvidia",
+   "source": "news-gazette.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Jensen Huang is in therapy . Nvidia investors might need it too",
+   "source": "irishtimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "How North Korea built the world best army of hackers",
+   "source": "kvia.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Best Black Friday gaming laptop deals 2026 : HP , MSI , Acer , Alienware , and more",
+   "source": "mashable.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "What are AI chips , and what so special about Nvidia ? - The HinduBusinessLine",
+   "source": "thehindubusinessline.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
    "ticker": "AMD",
-   "headline": "Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Friday; Sandisk, AMD to Decline",
-   "source": "Yahoo",
-   "sentiment": -0.879
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "3 Warren Buffett Rules That Make Nvidia Stock a Buy at Today's Price",
-   "source": "Yahoo",
+   "headline": "Thanksgiving storm batters eastern N . C ., Salter Path fishing crew begins rebuild",
+   "source": "wcti12.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Why Nvidia's sell-off could be a buying opportunity (with a catch)",
-   "source": "Yahoo",
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "file a claim in the insolvency process though payment is not guaranteed ....",
+   "source": "yourdemocracy.net",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Musk Slams Nvidia\u2019s Board for Kicking \u201cMichael Jordan Off Your Team.\u201d Cramer Sees a Fight Over Chip Prices",
-   "source": "Yahoo",
-   "sentiment": -0.909
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Cathie Wood Buys Nearly 1 Million Anthropic Shares On IPO Day. ARK Also Cuts Nvidia Stake.",
-   "source": "Yahoo",
-   "sentiment": -0.698
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Anthropic And Nvidia Are Saying The AI Bubble Is Finally Popping",
-   "source": "SeekingAlpha",
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "Big - ticket items on sale for Black Friday",
+   "source": "mercurynews.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "5C announces Data Center Partner designation within the NVIDIA Partner Network in new blog",
-   "source": "Yahoo",
+   "headline": "What Are AI Chips , and What So Special About Nvidia ?",
+   "source": "deccanchronicle.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Hunterbrook Media Issues Report Titled, \u2018Congress Releases Confidential Files Detailing Requests by AMD and Nvidia to Export Advanced AI Chips to China\u2019; States Hunterbrook Capital is short $AMD",
-   "source": "Benzinga",
+   "date": "2026-11-29",
+   "ticker": "TSM",
+   "headline": "Checks and Balance newsletter : How GTA helped build the AI revolution",
+   "source": "hindustantimes.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "AVGO",
-   "headline": "Broadcom Stock Plunges Over 11% As Semiconductor Selloff Hits Tech Giants",
-   "source": "Benzinga",
-   "sentiment": -0.966
+   "headline": "Trump to break ground on massive TSMC expansion in Arizona to Bolster US chipmaking push",
+   "source": "thenews.com.pk",
+   "sentiment": 0.938
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Nvidia\u2019s AI Business Is Booming. Its Stock Is Cheaper Than It Was in 2013",
-   "source": "Benzinga",
-   "sentiment": 0.885
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Here\u2019s The Real Asymmetry That Keeps Me Buying NVIDIA in the $140s",
-   "source": "Yahoo",
+   "headline": "Jensen Huang Is Back at Nvidia : Here Are 3 Beaten - Up AI Infrastructure Stocks to Buy Now ( Youve Probably Never Heard of 2 of Them )",
+   "source": "aol.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Nvidia Earns \u201cHighest Risk\u201d as Focus Turns to New Semis Trade",
-   "source": "Yahoo",
-   "sentiment": 0.526
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia Sinks 7% on New Probes as California AG Says Scandal \u201cRaises Bright Red Flags\u201d",
-   "source": "Yahoo",
-   "sentiment": -0.935
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia\u2019s financing risks could keep AI chip stocks under pressure, analyst says",
-   "source": "Yahoo",
-   "sentiment": -0.938
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "The Cost Of Human Frailty: Nvidia's Jensen Huang Test",
-   "source": "SeekingAlpha",
+   "headline": "Prediction : Here What $1 , 000 Invested in Nvidia Could Be Worth by 2030",
+   "source": "fool.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia: Strong Buy Despite A Leadership Crisis",
-   "source": "SeekingAlpha",
-   "sentiment": 0.937
+   "date": "2026-11-29",
+   "ticker": "TSM",
+   "headline": "Beyond ballot box : Taiwan public wants peace and better livelihoods",
+   "source": "taiwansun.com",
+   "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
+   "ticker": "AVGO",
+   "headline": "Alphabet Just Shared Bad News For Broadcom Investors . Here Why Im Not Selling .",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Southern Highland News",
+   "source": "southernhighlandnews.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Newcastle Herald",
+   "source": "newcastleherald.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Central Western Daily",
+   "source": "centralwesterndaily.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Moree Champion",
+   "source": "moreechampion.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Nvidia's troubles mount as China chip sales face scrutiny",
-   "source": "Yahoo",
+   "headline": "Khanna Says He Will Press Huang On AI Chips",
+   "source": "wjdx.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsRadio 570 WKBN",
+   "source": "570wkbn.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "When Is It Worth Investing In A Graphics Card Repair Vs . Buying A New One ?",
+   "source": "engadget.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Illawarra Mercury",
+   "source": "illawarramercury.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "What Jensen Huang Return Means for Nvidia Investors",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Sandisk Just Did Its 8 - for - 1 Stock Split . Now Is the Time to Buy .",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "MU",
+   "headline": "Australia top Merino ram sales of 2026 ranked by average | The Land",
+   "source": "theland.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "MU",
+   "headline": "Micron and SK Hynix Post the Same 80 % Margins . Why Is One So Much Cheaper ?",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Intel flagship Core i9 - 14900K drops to all - time low price of $359 . 99 deal on Raptor Lake Refresh CPU beats previous best by $40",
+   "source": "tomshardware.com",
    "sentiment": -0.965
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Nvidia gets more supplier capacity to meet AI demand",
-   "source": "Yahoo",
-   "sentiment": 0.898
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "AI trade stocks hit hardest after Jensen Huang\u2019s exit from Nvidia",
-   "source": "Yahoo",
-   "sentiment": -0.908
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Billionaire Dan Loeb Exited Amazon and Opened $1 Billion in Meta, Nvidia and Microsoft Stakes",
-   "source": "Yahoo",
+   "headline": "Nvidia Is Back Near $150 . Here What $1 , 000 Could Be Worth in 5 Years , and the Price Id Pay to Buy More .",
+   "source": "fool.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "'US SEC's Nvidia probe is examining potential accounting issues, sources say'- Reuters Exclusive",
-   "source": "Benzinga",
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Namoi Valley Independent",
+   "source": "nvi.com.au",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Methuselah Advisors Issues Open Letter to the Board of Directors of NVIDIA Corporation",
-   "source": "Yahoo",
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Cyber Monday gaming laptop deals are here save up to $1 , 200 on Alienware , HyperX , MSI and more",
+   "source": "tomsguide.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Trump Bought Up to $265,000 of NVIDIA Stock. Here\u2019s Where the Price Target Stands",
-   "source": "Yahoo",
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "Newegg $1020 mini PC is my pick for AI workloads",
+   "source": "techradar.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Nvidia Falls Behind Alphabet, Loses $2.3 Trillion In Market Value Since October Peak",
-   "source": "Yahoo",
-   "sentiment": -0.972
+   "headline": "Khanna Says He Will Press Huang On AI Chips | PowerTalk 1360 KFIV",
+   "source": "powertalk1360.iheart.com",
+   "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Closing Bell panel assesses sharp selloff as Nvidia, AI stocks tumble",
-   "source": "CNBC",
-   "sentiment": -0.755
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | The Northern Daily Leader",
+   "source": "northerndailyleader.com.au",
+   "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Tech selloff accelerates as Nvidia plunges, Nasdaq erases 2026 gains",
-   "source": "CNBC",
-   "sentiment": -0.863
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Katherine Times",
+   "source": "katherinetimes.com.au",
+   "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Semiconductor Stocks Heading for Worst 2-Month Slump Since 2001 as Nvidia, Anthropic and the AI Trade Crack: This Week on Wall Street",
-   "source": "Benzinga",
-   "sentiment": -0.95
+   "headline": "Nvidia boss faces US Congress grilling",
+   "source": "manilatimes.net",
+   "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "MU",
-   "headline": "Micron Stocks Fall 2.10% After 7.8% Anthropic Rally Reverses",
-   "source": "Yahoo",
-   "sentiment": -0.956
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Nvidia Is Headed for Its 7th Straight Daily Decline. History Says This Happens Next",
-   "source": "Yahoo",
-   "sentiment": -0.969
-  },
-  {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Is Nvidia's $81 Billion Receivables Pile A Risk?",
-   "source": "Yahoo",
+   "headline": "Yass grazing property Euralie on the market for $12 million | The Land",
+   "source": "theland.com.au",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
-   "ticker": "NVDA",
-   "headline": "Congressman Sold Nvidia Stock Two Weeks Before Jensen Huang Exit \u2014 Here\u2019s What He Bought Instead",
-   "source": "Benzinga",
+   "date": "2026-11-29",
+   "ticker": "AVGO",
+   "headline": "18 Share Tips \u2013 30th November 2026",
+   "source": "thebull.com.au",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
    "ticker": "NVDA",
-   "headline": "Michael Burry Halves SMH, Nvidia Puts but Keeps Nasdaq 100 Bet",
-   "source": "Benzinga",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | Newsradio 95 WXTK",
+   "source": "95wxtk.iheart.com",
    "sentiment": 0.0
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Braidwood Times",
+   "source": "braidwoodtimes.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | The Examiner",
+   "source": "examiner.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Oberon Review",
+   "source": "oberonreview.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Milton Ulladulla Times",
+   "source": "ulladullatimes.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | News Radio 94 . 3 WSC",
+   "source": "943wsc.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Cyber Monday laptop deals are here save up to $1 , 100 on MacBooks , Dell , HP , Acer and more",
+   "source": "tomsguide.com",
+   "sentiment": 0.528
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsRadio 1170 WWVA",
+   "source": "newsradio1170.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | Newsradio WTAM 1100",
+   "source": "wtam.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "The Lenovo IdeaCentre Tower Copilot+ PC is $1 , 049 at Newegg",
+   "source": "techradar.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | NewsRadio 1110 KFAB",
+   "source": "kfab.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Khanna Says He Will Press Huang On AI Chips | Talk Radio 105 . 9",
+   "source": "knrs.iheart.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "This 65 - Inch Samsung Mini - LED TV Is $200 Off Ahead of Cyber Monday",
+   "source": "lifehacker.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Cyber Monday brings even better Best Buy deals on top tech gifts",
+   "source": "nypost.com",
+   "sentiment": 0.935
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "The global rape academies hiding in plain sight",
+   "source": "abc.net.au",
+   "sentiment": -0.579
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AVGO",
+   "headline": "Markets today : Wall Street jumps , ASX set to rise",
+   "source": "smh.com.au",
+   "sentiment": 0.907
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Stock market next week : Outlook for Nov . 30 - Dec . 4 , 2026",
+   "source": "cnbc.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "I hate that Jensen Huang is back at Nvidia , but I love what it done for my 401 ( k ). Am I a hypocrite ?",
+   "source": "morningstar.com",
+   "sentiment": -0.606
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "TSM",
+   "headline": "AP Technology SummaryBrief at 1 : 50 p . m . EST",
+   "source": "leadertelegram.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Nvidia , the OpenAI crystal ball , and a curiously strong US consumer : What to watch this week",
+   "source": "aol.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Mudgee Guardian",
+   "source": "mudgeeguardian.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "NVIDIA Shoddy GPU Drivers Caused NVContainer Process To Write 27TB On A User SSD In Just 5 Months , Prompting Him To Disable All Services",
+   "source": "wccftech.com",
+   "sentiment": -0.96
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+   "source": "theguardian.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "Save $300 when you get the MSI Claw A8 for Cyber Monday this 8 - inch Ryzen Z2 handheld is currently 23 % off , putting its price down to $999",
+   "source": "tomshardware.com",
+   "sentiment": -0.941
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "Best Cyber Monday gaming monitor deals 2026 massive discounts on OLED panels , 4K , gaming , from Amazon , Newegg , Dell , and more",
+   "source": "tomshardware.com",
+   "sentiment": 0.679
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Deep sale on Dell XPS 13 drops the price even lower to just $499 . 99 save $50 and get twice as much storage at Best Buy",
+   "source": "tomshardware.com",
+   "sentiment": -0.917
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "A Once - in - a - Generation Opportunity : Here Why Im Buying Nvidia Stock Now",
+   "source": "fool.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
    "ticker": "MU",
-   "headline": "Prediction: This Is What Will Happen to Micron\u2019s Stock Price in December",
-   "source": "Yahoo",
+   "headline": "Australia top Merino ram sales of 2026 ranked by average | Farm Weekly",
+   "source": "farmweekly.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | St George & Sutherland Shire Leader",
+   "source": "theleader.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "AMD submits initial RDNA 5 ( GFX13 ) support for Linux 7 . 5",
+   "source": "kitguru.net",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3 , 000 off deep 46 % discount makes this 285K - based system one of the best 5080 prebuilt deals at $3 , 499 . 99",
+   "source": "tomshardware.com",
+   "sentiment": 0.549
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Retail investors pour major sums into Nvidia and Anthropic in November : what to know",
+   "source": "thenews.com.pk",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | The Standard",
+   "source": "standard.net.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Trump Christmas gift to the Democrat skewered by GOP commentator as new scandal grows",
+   "source": "rawstory.com",
+   "sentiment": -0.571
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Port Stephens Examiner",
+   "source": "portstephensexaminer.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Narooma News",
+   "source": "naroomanewsonline.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Harden Murrumburrah Express",
+   "source": "hardenexpress.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Manning River Times",
+   "source": "manningrivertimes.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "AMD",
+   "headline": "HKC unveils 420Hz Mini LED gaming monitor",
+   "source": "kitguru.net",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Camden Haven Courier",
+   "source": "camdencourier.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Review : inside the new Emirates lounge at Manchester Airport | Crookwell Gazette",
+   "source": "crookwellgazette.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "MU",
+   "headline": "Australia top Merino ram sales of 2026 ranked by average | Stock Journal",
+   "source": "stockjournal.com.au",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "INTC",
+   "headline": "Samsung Odyssey G6 ( G60H ) Review",
+   "source": "techaeris.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "ticker": "NVDA",
+   "headline": "Nvidia : U . S . House intel chair says investigation should focus on Huang",
+   "source": "cp24.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-28",
+   "ticker": "MU",
+   "headline": "Good Week in a Bad Month for Stocks : Dow Leads Rebound as Fed Hike Bets and Dollar Strengthen",
+   "source": "actionforex.com",
+   "sentiment": 0.506
+  },
+  {
+   "date": "2026-11-28",
+   "ticker": "INTC",
+   "headline": "In Private Markets , the IPO Is the Exit , Not the Entry",
+   "source": "kiplinger.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-28",
+   "ticker": "AMD",
+   "headline": "The Weekly Close : Wall Street Rally Erases Last Week Losses",
+   "source": "financial-news.co.uk",
+   "sentiment": -0.901
+  },
+  {
+   "date": "2026-11-28",
+   "ticker": "INTC",
+   "headline": "Give us a chunk , or else \u2026: Court documents show US government pressured Intel into handing over $11 billion stake for free",
+   "source": "timesofindia.indiatimes.com",
+   "sentiment": 0.0
+  },
+  {
+   "date": "2026-11-28",
+   "ticker": "AVGO",
+   "headline": "Stocks jump to close out strong but erratic week | The Arkansas Democrat - Gazette",
+   "source": "arkansasonline.com",
+   "sentiment": 0.68
+  },
+  {
+   "date": "2026-11-28",
+   "ticker": "NVDA",
+   "headline": "Nvda Stock Performance Peak Decline : Shares jump more than 31 %",
+   "source": "el-balad.com",
+   "sentiment": -0.96
+  },
+  {
+   "date": "2026-11-28",
+   "ticker": "AVGO",
+   "headline": "Kenya Insurer Britam Opens US$2 , 000 Stock Fund",
+   "source": "riotimesonline.com",
    "sentiment": 0.0
   }
  ],
@@ -31145,81 +31235,81 @@
   "top_all": [
    {
     "term": "nasdaq",
-    "count": 3654
+    "count": 3665
    },
    {
     "term": "chip",
-    "count": 3542
+    "count": 3575
    },
    {
     "term": "trump",
-    "count": 2502
+    "count": 2546
    },
    {
     "term": "taiwan",
-    "count": 2396
+    "count": 2407
    },
    {
     "term": "china",
-    "count": 2225
+    "count": 2269
    },
    {
     "term": "tech",
-    "count": 2137
+    "count": 2158
    },
    {
     "term": "semiconductor",
-    "count": 1874
-   },
-   {
-    "term": "billion",
-    "count": 1758
+    "count": 1882
    },
    {
     "term": "chips",
-    "count": 1735
+    "count": 1780
+   },
+   {
+    "term": "billion",
+    "count": 1766
    },
    {
     "term": "earnings",
-    "count": 1734
-   },
-   {
-    "term": "apple",
-    "count": 1438
+    "count": 1737
    },
    {
     "term": "wall",
-    "count": 1423
+    "count": 1448
+   },
+   {
+    "term": "apple",
+    "count": 1443
    },
    {
     "term": "street",
-    "count": 1393
+    "count": 1418
    },
    {
     "term": "deal",
-    "count": 1261
+    "count": 1262
    },
    {
     "term": "huang",
-    "count": 1113
+    "count": 1231
    },
    {
     "term": "news",
-    "count": 1094
+    "count": 1116
    },
    {
     "term": "technology",
-    "count": 1040
+    "count": 1050
    },
    {
-    "term": "growth",
-    "count": 1017
+    "term": "jensen",
+    "count": 1043
    }
   ],
   "top_positive": [
    {
     "term": "chip",
-    "count": 1118
+    "count": 1122
    },
    {
     "term": "nasdaq",
@@ -31227,19 +31317,19 @@
    },
    {
     "term": "taiwan",
-    "count": 746
+    "count": 748
    },
    {
     "term": "billion",
-    "count": 665
+    "count": 669
    },
    {
     "term": "tech",
-    "count": 585
+    "count": 588
    },
    {
     "term": "china",
-    "count": 579
+    "count": 580
    },
    {
     "term": "deal",
@@ -31247,11 +31337,11 @@
    },
    {
     "term": "semiconductor",
-    "count": 533
+    "count": 535
    },
    {
     "term": "chips",
-    "count": 528
+    "count": 530
    },
    {
     "term": "earnings",
@@ -31259,23 +31349,23 @@
    },
    {
     "term": "wall",
-    "count": 494
-   },
-   {
-    "term": "higher",
-    "count": 493
+    "count": 506
    },
    {
     "term": "street",
-    "count": 487
+    "count": 499
+   },
+   {
+    "term": "higher",
+    "count": 496
    },
    {
     "term": "trump",
-    "count": 485
+    "count": 489
    },
    {
     "term": "growth",
-    "count": 471
+    "count": 472
    },
    {
     "term": "demand",
@@ -31283,53 +31373,53 @@
    },
    {
     "term": "record",
-    "count": 405
+    "count": 406
    },
    {
     "term": "high",
-    "count": 385
+    "count": 386
    }
   ],
   "top_negative": [
    {
     "term": "chip",
-    "count": 930
-   },
-   {
-    "term": "nasdaq",
-    "count": 794
+    "count": 944
    },
    {
     "term": "china",
-    "count": 782
+    "count": 797
+   },
+   {
+    "term": "nasdaq",
+    "count": 797
    },
    {
     "term": "trump",
-    "count": 634
+    "count": 640
    },
    {
     "term": "tech",
-    "count": 598
+    "count": 604
    },
    {
     "term": "taiwan",
-    "count": 501
+    "count": 503
    },
    {
     "term": "down",
-    "count": 478
+    "count": 488
    },
    {
     "term": "wall",
-    "count": 457
+    "count": 468
    },
    {
     "term": "amid",
-    "count": 436
+    "count": 444
    },
    {
     "term": "street",
-    "count": 422
+    "count": 433
    },
    {
     "term": "earnings",
@@ -31341,11 +31431,11 @@
    },
    {
     "term": "chips",
-    "count": 303
+    "count": 308
    },
    {
     "term": "semiconductor",
-    "count": 296
+    "count": 299
    },
    {
     "term": "tariff",
@@ -31357,23 +31447,23 @@
    },
    {
     "term": "lower",
-    "count": 263
+    "count": 268
    },
    {
-    "term": "fall",
-    "count": 242
+    "term": "huang",
+    "count": 265
    }
   ],
   "labels": {
-   "positive": 12205,
-   "neutral": 29410,
-   "negative": 9199
+   "positive": 12294,
+   "neutral": 29860,
+   "negative": 9343
   },
   "length": {
    "by_label": {
-    "positive": 14.45,
+    "positive": 14.47,
     "neutral": 13.75,
-    "negative": 13.95
+    "negative": 13.97
    },
    "histogram": [
     {
@@ -31386,123 +31476,123 @@
     },
     {
      "words": 3,
-     "n": 60
+     "n": 62
     },
     {
      "words": 4,
-     "n": 128
+     "n": 130
     },
     {
      "words": 5,
-     "n": 435
+     "n": 439
     },
     {
      "words": 6,
-     "n": 921
+     "n": 931
     },
     {
      "words": 7,
-     "n": 1534
+     "n": 1548
     },
     {
      "words": 8,
-     "n": 2553
+     "n": 2574
     },
     {
      "words": 9,
-     "n": 3591
+     "n": 3642
     },
     {
      "words": 10,
-     "n": 4250
+     "n": 4302
     },
     {
      "words": 11,
-     "n": 4701
+     "n": 4757
     },
     {
      "words": 12,
-     "n": 4803
+     "n": 4879
     },
     {
      "words": 13,
-     "n": 4489
+     "n": 4568
     },
     {
      "words": 14,
-     "n": 3984
+     "n": 4039
     },
     {
      "words": 15,
-     "n": 3782
+     "n": 3830
     },
     {
      "words": 16,
-     "n": 3097
+     "n": 3129
     },
     {
      "words": 17,
-     "n": 2629
+     "n": 2666
     },
     {
      "words": 18,
-     "n": 2028
+     "n": 2049
     },
     {
      "words": 19,
-     "n": 1610
+     "n": 1639
     },
     {
      "words": 20,
-     "n": 1265
+     "n": 1279
     },
     {
      "words": 21,
-     "n": 955
+     "n": 968
     },
     {
      "words": 22,
-     "n": 739
+     "n": 748
     },
     {
      "words": 23,
-     "n": 566
+     "n": 572
     },
     {
      "words": 24,
-     "n": 469
+     "n": 478
     },
     {
      "words": 25,
-     "n": 385
+     "n": 395
     },
     {
      "words": 26,
-     "n": 294
+     "n": 298
     },
     {
      "words": 27,
-     "n": 215
+     "n": 223
     },
     {
      "words": 28,
-     "n": 201
+     "n": 204
     },
     {
      "words": 29,
-     "n": 141
+     "n": 148
     },
     {
      "words": 30,
-     "n": 970
+     "n": 981
     }
    ]
   }
  },
  "evidence": {
-  "ic_mean": -0.004,
-  "ic_t": -0.1,
-  "ic_weeks": 101,
+  "ic_mean": -0.005,
+  "ic_t": -0.12,
+  "ic_weeks": 102,
   "ic_series": [
    {
     "week": "2024-12-06",
@@ -31907,10 +31997,14 @@
    {
     "week": "2026-11-13",
     "ic": -0.486
+   },
+   {
+    "week": "2026-11-20",
+    "ic": -0.086
    }
   ],
-  "ls_total": -0.36,
-  "ew_total": 0.875,
+  "ls_total": -0.357,
+  "ew_total": 1.03,
   "curve": [
    {
     "week": "2024-12-06",
@@ -32416,32 +32510,37 @@
     "week": "2026-11-20",
     "ls": 0.64,
     "ew": 1.8752
+   },
+   {
+    "week": "2026-11-27",
+    "ls": 0.6434,
+    "ew": 2.0301
    }
   ],
   "corr": {
    "AMD": {
     "same": 0.261,
-    "next": 0.001
+    "next": -0.008
    },
    "AVGO": {
-    "same": 0.245,
-    "next": -0.021
+    "same": 0.252,
+    "next": -0.028
    },
    "INTC": {
-    "same": 0.441,
+    "same": 0.473,
     "next": -0.021
    },
    "MU": {
-    "same": 0.284,
-    "next": 0.005
+    "same": 0.281,
+    "next": -0.01
    },
    "NVDA": {
-    "same": 0.433,
-    "next": 0.013
+    "same": 0.407,
+    "next": -0.001
    },
    "TSM": {
-    "same": 0.199,
-    "next": 0.055
+    "same": 0.188,
+    "next": 0.044
    }
   }
  }
