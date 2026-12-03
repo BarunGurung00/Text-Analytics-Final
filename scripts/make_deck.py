@@ -106,14 +106,14 @@ text(s, M, Inches(5.95), Inches(6), Inches(0.4), "Module leader: Simon Yiu", siz
 s = new_slide()
 text(s, M, Inches(0.55), Inches(6), Inches(0.6), "System architecture", size=26, bold=True)
 
-fit(s, SLIDES / "architecture_tight.png", Inches(7.05), Inches(5.35),
-    x=Inches(0.10), y=Inches(1.22), centre=False)
+fit(s, SLIDES / "architecture_light3.png", Inches(7.55), Inches(5.0),
+    x=Inches(0.05), y=Inches(1.95), centre=False)
 
 rx = Inches(7.15)
 rw = Inches(5.3)
 text(s, rx, Inches(1.45), rw, Inches(4.9), [
-    "Four sources",
-    "     GDELT API · publisher RSS · House Clerk · Yahoo",
+    "Three sources",
+    "     GDELT news API · House Clerk · Yahoo Finance",
     "One pipeline",
     "     Scrapy -> dedupe -> FinBERT -> weekly panel",
     "Guardrails",
