@@ -198,24 +198,24 @@ text(s, M, Inches(1.02), W, Inches(0.35),
 fit(s, SLIDES / "chart_evidence.png", Inches(11.9), Inches(4.15), y=Inches(1.42))
 
 text(s, M, Inches(5.70), W, Inches(0.45),
-     "+0.27 same week   ·   −0.01 next week   ·   IC −0.005 (t −0.1)   ·   long/short −36% vs +103%",
-     size=13.5, bold=True)
+     "IC −0.005 (t −0.1) across 101 weeks        ·        long/short −36%   vs   equal weight +103%",
+     size=14, bold=True)
 text(s, M, Inches(6.16), W, Inches(0.4),
-     "Combining the signals does not help: both-bullish earns +1.46%, the moving average alone +1.44%.",
+     "No forward information in the ranking, and no money in trading it.",
      size=12, color=MUTED)
-footer(s, "101 weekly cross-sections · 2- and 4-week horizons tested the same way", 5)
+footer(s, "630 ticker-weeks · 101 weekly cross-sections", 5)
 
 # ============================================================ 6 insights
 s = new_slide()
 text(s, M, Inches(0.55), W, Inches(0.5), "What the data says", size=26, bold=True)
 
 items = [
-    ("+0.27 / −0.01", "Tone is contemporaneous",
-     "It moves with this week's return, not next week's."),
-    ("≈ 0", "Repetition is not direction",
-     "\"chip\", \"nasdaq\" and \"china\" top both the positive and negative corpora."),
-    ("+1.46% : +1.44%", "Agreement adds no information",
-     "Trend plus tone performs exactly like the trend alone."),
+    ("−0.005", "No forward signal",
+     "Rank correlation between this week's tone and next week's return, over 101 weeks."),
+    ("−36% vs +103%", "Trading it destroys value",
+     "Long the two most positive, short the two most negative, against holding all six."),
+    ("57%", "Repetition is not direction",
+     "Most headlines are neutral, and the same words top both the positive and negative corpora."),
     ("17 trades", "Congress holds the same names",
      "NVDA is the third most-disclosed ticker: 15 buys to 2 sells."),
 ]
