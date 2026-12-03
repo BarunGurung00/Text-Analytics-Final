@@ -231,15 +231,32 @@ footer(s, "51,497 headlines · 630 ticker-weeks · 1,620 disclosed trades", 6)
 
 # ============================================================ 7 conclusion
 s = new_slide()
-text(s, M, Inches(0.9), W, Inches(0.7), "Conclusion", size=30, bold=True)
-text(s, M, Inches(2.10), Inches(11.2), Inches(3.2), [
-    "Tone is priced when it is published, not before it.",
-    "The pipeline is the deliverable, not the signal.",
-    "Its value is monitoring narrative risk, not picking stocks.",
-], size=24, spacing=1.6, space_after=8)
-text(s, M, Inches(6.15), Inches(11), Inches(0.5),
-     "A null result, tested on 630 ticker-weeks, is still a result.", size=16, color=MUTED)
-footer(s, "Thank you — questions", 7)
+text(s, M, Inches(0.60), W, Inches(0.6), "Conclusion", size=28, bold=True)
+
+points = [
+    ("Headlines alone are not a trading signal.",
+     "Tone follows price in the same week and says nothing about the next one."),
+    ("The pipeline is the useful part.",
+     "Two years of scraping, 51,497 headlines, one chain from raw web to a testable number."),
+    ("Sentiment still has a job.",
+     "It tells you the story the market is telling about a name, not where the price goes."),
+    ("Three weak signals may beat one.",
+     "A 50-day breakout, positive news and a congressional buy together are worth testing properly."),
+    ("The text itself is too thin.",
+     "Add fund manager commentary, earnings calls and committee hearing transcripts for a sentiment closer to what the market reacts to."),
+]
+
+y = Inches(1.55)
+for head, sub in points:
+    ax = s.shapes.add_shape(1, M, y + Inches(0.11), Inches(0.09), Inches(0.09))
+    ax.fill.solid(); ax.fill.fore_color.rgb = BLUE; ax.line.fill.background()
+    text(s, M + Inches(0.30), y, Inches(11.0), Inches(0.32), head, size=15, bold=True)
+    text(s, M + Inches(0.30), y + Inches(0.32), Inches(11.0), Inches(0.3), sub, size=11.5, color=MUTED)
+    y += Inches(0.94)
+
+text(s, M, Inches(6.35), Inches(11.2), Inches(0.4),
+     "A null result, tested on 630 ticker-weeks, is still a result.", size=13, color=FAINT)
+footer(s, "Thank you - questions", 7)
 
 prs.save(OUT)
 print("wrote", OUT)
