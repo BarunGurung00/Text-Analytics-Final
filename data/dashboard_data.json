@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:11:36+00:00",
+ "generated_at": "2026-12-03T06:56:28+00:00",
  "window": {
   "prices": [
    "2024-12-02",
@@ -31105,6 +31105,143 @@
   }
  ],
  "disclosures": {
+  "monthly": [
+   {
+    "month": "2023-10",
+    "buy": 0,
+    "sell": 1
+   },
+   {
+    "month": "2024-05",
+    "buy": 1,
+    "sell": 0
+   },
+   {
+    "month": "2024-08",
+    "buy": 1,
+    "sell": 0
+   },
+   {
+    "month": "2024-11",
+    "buy": 1,
+    "sell": 1
+   },
+   {
+    "month": "2024-12",
+    "buy": 0,
+    "sell": 2
+   },
+   {
+    "month": "2025-01",
+    "buy": 2,
+    "sell": 0
+   },
+   {
+    "month": "2025-02",
+    "buy": 5,
+    "sell": 0
+   },
+   {
+    "month": "2025-03",
+    "buy": 1,
+    "sell": 0
+   },
+   {
+    "month": "2025-04",
+    "buy": 0,
+    "sell": 1
+   },
+   {
+    "month": "2025-05",
+    "buy": 1,
+    "sell": 1
+   },
+   {
+    "month": "2025-07",
+    "buy": 0,
+    "sell": 4
+   },
+   {
+    "month": "2025-08",
+    "buy": 3,
+    "sell": 0
+   },
+   {
+    "month": "2025-09",
+    "buy": 20,
+    "sell": 19
+   },
+   {
+    "month": "2025-10",
+    "buy": 14,
+    "sell": 16
+   },
+   {
+    "month": "2025-11",
+    "buy": 1,
+    "sell": 0
+   },
+   {
+    "month": "2025-12",
+    "buy": 8,
+    "sell": 8
+   },
+   {
+    "month": "2026-01",
+    "buy": 9,
+    "sell": 3
+   },
+   {
+    "month": "2026-02",
+    "buy": 113,
+    "sell": 77
+   },
+   {
+    "month": "2026-03",
+    "buy": 203,
+    "sell": 61
+   },
+   {
+    "month": "2026-04",
+    "buy": 119,
+    "sell": 49
+   },
+   {
+    "month": "2026-05",
+    "buy": 127,
+    "sell": 44
+   },
+   {
+    "month": "2026-06",
+    "buy": 111,
+    "sell": 48
+   },
+   {
+    "month": "2026-07",
+    "buy": 103,
+    "sell": 64
+   },
+   {
+    "month": "2026-08",
+    "buy": 92,
+    "sell": 47
+   },
+   {
+    "month": "2026-09",
+    "buy": 63,
+    "sell": 26
+   },
+   {
+    "month": "2026-10",
+    "buy": 62,
+    "sell": 60
+   },
+   {
+    "month": "2026-11",
+    "buy": 13,
+    "sell": 15
+   }
+  ],
   "trades": 1620,
   "members": 63,
   "median_lag_days": 25,
@@ -31304,6 +31441,80 @@
    {
     "term": "jensen",
     "count": 1043
+   }
+  ],
+  "term_split": [
+   {
+    "term": "chip",
+    "positive": 1122,
+    "negative": 944,
+    "lean": 0.09
+   },
+   {
+    "term": "nasdaq",
+    "positive": 789,
+    "negative": 797,
+    "lean": -0.01
+   },
+   {
+    "term": "china",
+    "positive": 580,
+    "negative": 797,
+    "lean": -0.16
+   },
+   {
+    "term": "taiwan",
+    "positive": 748,
+    "negative": 503,
+    "lean": 0.2
+   },
+   {
+    "term": "tech",
+    "positive": 588,
+    "negative": 604,
+    "lean": -0.01
+   },
+   {
+    "term": "trump",
+    "positive": 489,
+    "negative": 640,
+    "lean": -0.13
+   },
+   {
+    "term": "wall",
+    "positive": 506,
+    "negative": 468,
+    "lean": 0.04
+   },
+   {
+    "term": "street",
+    "positive": 499,
+    "negative": 433,
+    "lean": 0.07
+   },
+   {
+    "term": "earnings",
+    "positive": 525,
+    "negative": 391,
+    "lean": 0.15
+   },
+   {
+    "term": "billion",
+    "positive": 669,
+    "negative": 237,
+    "lean": 0.48
+   },
+   {
+    "term": "chips",
+    "positive": 530,
+    "negative": 308,
+    "lean": 0.26
+   },
+   {
+    "term": "semiconductor",
+    "positive": 535,
+    "negative": 299,
+    "lean": 0.28
    }
   ],
   "top_positive": [

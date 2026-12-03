@@ -56,11 +56,12 @@ export type Dataset = {
   };
   tickers: Ticker[];
   news: NewsItem[];
-  disclosures: Disclosure;
+  disclosures: Disclosure & { monthly: { month: string; buy: number; sell: number }[] };
   narrative: {
     top_all: { term: string; count: number }[];
     top_positive: { term: string; count: number }[];
     top_negative: { term: string; count: number }[];
+    term_split: { term: string; positive: number; negative: number; lean: number }[];
     labels: Record<string, number>;
     length: { by_label: Record<string, number>; histogram: { words: number; n: number }[] };
   };

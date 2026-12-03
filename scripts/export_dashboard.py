@@ -99,7 +99,17 @@ def main():
     top["total"] = top.sum(axis=1)
     top = top.sort_values("total", ascending=False).head(20)
 
+    monthly = (disc.assign(month=disc.txn_date.dt.to_period("M").dt.to_timestamp())
+               .pivot_table(index="month", columns="action", values="ticker", aggfunc="size")
+               .fillna(0).astype(int).reset_index())
+    monthly_rows = [
+        {"month": r.month.strftime("%Y-%m"),
+         "buy": int(getattr(r, "buy", 0)), "sell": int(getattr(r, "sell", 0))}
+        for r in monthly.itertuples()
+    ]
+
     disclosures = {
+        "monthly": monthly_rows,
         "trades": int(len(disc)),
         "members": int(disc.member.nunique()),
         "median_lag_days": int(disc.lag_days.median()),
@@ -138,8 +148,24 @@ def main():
     label = scored.sentiment_label.astype(str).str.lower()
     scored["words"] = scored.clean_headline.astype(str).str.split().str.len()
 
+    def split_terms(n=12):
+        pos_c = Counter(w for w in re.findall(r"[a-z]{4,}", " ".join(
+            scored.loc[label == "positive", "clean_headline"].astype(str)).lower())
+            if w not in STOP)
+        neg_c = Counter(w for w in re.findall(r"[a-z]{4,}", " ".join(
+            scored.loc[label == "negative", "clean_headline"].astype(str)).lower())
+            if w not in STOP)
+        total = pos_c + neg_c
+        out = []
+        for term, _ in total.most_common(n):
+            p_, n_ = pos_c[term], neg_c[term]
+            out.append({"term": term, "positive": p_, "negative": n_,
+                        "lean": round((p_ - n_) / max(p_ + n_, 1), 2)})
+        return out
+
     narrative = {
         "top_all": terms(scored),
+        "term_split": split_terms(12),
         "top_positive": terms(scored[label == "positive"]),
         "top_negative": terms(scored[label == "negative"]),
         "labels": {
