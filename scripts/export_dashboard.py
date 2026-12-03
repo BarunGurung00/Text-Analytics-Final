@@ -251,6 +251,11 @@ def main():
     }
 
     OUT.write_text(json.dumps(payload, indent=1))
+
+    # copy for the Next.js app, so it is self-contained when deployed on its own
+    app_copy = BASE / "dashboard" / "data" / "dashboard_data.json"
+    app_copy.parent.mkdir(parents=True, exist_ok=True)
+    app_copy.write_text(json.dumps(payload, indent=1))
     print(f"wrote {OUT} ({OUT.stat().st_size/1e6:.2f} MB)")
     print(f"tickers {len(tickers)} | news items {len(news)} | disclosure rows {len(disclosures['top'])}")
 
