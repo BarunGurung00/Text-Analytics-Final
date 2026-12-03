@@ -12,35 +12,29 @@ ORDER = [
     ("07_summary", "7. Summary and conclusions"),
 ]
 
-INTRO = """# Final Assessment — Text Analytics for Investment Decisions
+INTRO = """# Final Assessment - Text Analytics for Investment Decisions
 
-**Barun Gurung**
+**Barun Gurung - 20349397**
 
 ## What this is
 
-A end-to-end pipeline that turns financial news into a quantitative signal and
-then tests whether that signal is worth anything. Six AI-chip stocks — NVDA, AMD,
-AVGO, MU, TSM, INTC — two years of headlines, and an honest answer at the end.
+A pipeline that turns financial news into a number, and then checks whether that number is worth anything. Six AI-chip stocks, two years of headlines, and a test that could have failed either way.
 
 ## How to run
 
-The notebook is self-contained. The first cell downloads the processed datasets
-from the project repository; everything after that runs top to bottom in about
-two minutes on a free Colab runtime. No API keys and no scraping are required to
-reproduce the analysis — the scrapers themselves live in the repository and are
-described in section 1.
+The first cell downloads the processed data from the project repository. Everything after that runs top to bottom in about two minutes on a free Colab runtime. No API keys, and no scraping is needed to reproduce the analysis. The scrapers themselves are in the repository and described in section 1.
 
-## Structure
+## What is in here
 
 | Section | Question |
 |---|---|
-| 1 | How was the news collected, and what does the corpus look like? |
+| 1 | Where did the news come from, and what does the corpus look like? |
 | 2 | How is each headline scored? |
-| 3 | How does text become a weekly panel joined to prices? |
-| 4 | Does sentiment predict the next week's return? |
+| 3 | How does text become a weekly table joined to prices? |
+| 4 | Does the score predict the next week's return? |
 | 5 | Does trend plus tone agree more than either alone? |
-| 6 | What can government disclosures add? |
-| 7 | What is the answer? |
+| 6 | What do government disclosures add? |
+| 7 | So what? |
 
 ---
 
