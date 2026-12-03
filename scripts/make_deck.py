@@ -234,16 +234,16 @@ s = new_slide()
 text(s, M, Inches(0.60), W, Inches(0.6), "Conclusion", size=28, bold=True)
 
 points = [
-    ("Headlines alone are not a trading signal.",
-     "Tone follows price in the same week and says nothing about the next one."),
+    ("Headlines are one narrow slice of tone.",
+     "On their own they are not a trading signal: they follow price in the same week and say nothing about the next."),
+    ("Tone is broader than the headline.",
+     "What executives, fund managers and policymakers say in interviews, calls and hearings may carry more of it - and scraping can reach that audio and transcribe it."),
     ("The pipeline is the useful part.",
-     "Two years of scraping, 51,497 headlines, one chain from raw web to a testable number."),
-    ("Sentiment still has a job.",
-     "It tells you the story the market is telling about a name, not where the price goes."),
-    ("Three weak signals may beat one.",
-     "A 50-day breakout, positive news and a congressional buy together are worth testing properly."),
-    ("The text itself is too thin.",
-     "Add fund manager commentary, earnings calls and committee hearing transcripts for a sentiment closer to what the market reacts to."),
+     "Scrape, dedupe, score, aggregate weekly, test. Swap the source and the same chain works for richer text."),
+    ("Signals are more convincing together.",
+     "A 50-day breakout, positive tone and a congressional buy side by side may give an indication worth acting on."),
+    ("And the bar is now set.",
+     "Headlines alone score an IC of -0.005 over 630 ticker-weeks. Any richer tone source has to beat that baseline."),
 ]
 
 y = Inches(1.55)
