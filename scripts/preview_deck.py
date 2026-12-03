@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 from pptx import Presentation
 
 BASE = Path(__file__).resolve().parents[1]
-DECK = BASE / "slides" / "Assessment_Final.pptx"
+DECK = BASE / "slides" / "Final_Presentation.pptx"
 OUT = BASE / ".tmp" / "deck_preview"
 OUT.mkdir(parents=True, exist_ok=True)
 
