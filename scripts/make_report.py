@@ -3,7 +3,9 @@ from pathlib import Path
 
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
 BASE = Path(__file__).resolve().parents[1]
@@ -12,6 +14,9 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 
 INK = RGBColor(0x11, 0x18, 0x27)
 MUTED = RGBColor(0x6B, 0x72, 0x80)
+HEAD1 = RGBColor(0x4B, 0x55, 0x63)
+HEAD2 = RGBColor(0x6B, 0x72, 0x80)
+LINK = RGBColor(0x37, 0x41, 0x51)
 
 doc = Document()
 
@@ -24,16 +29,63 @@ for section in doc.sections:
 
 style = doc.styles["Normal"]
 style.font.name = "Calibri"
-style.font.size = Pt(11)
+style.font.size = Pt(11.5)
 style.paragraph_format.space_after = Pt(8)
-style.paragraph_format.line_spacing = 1.15
+style.paragraph_format.line_spacing = 1.2
+
+
+_bm = {"id": 1000}
+
+
+def slug(text):
+    out = []
+    for ch in text.lower():
+        if ch.isalnum():
+            out.append(ch)
+        elif out and out[-1] != "_":
+            out.append("_")
+    return "sec_" + "".join(out).strip("_")[:40]
 
 
 def h(text, level=1):
     p = doc.add_heading(text, level=level)
     for r in p.runs:
-        r.font.color.rgb = INK
+        r.font.color.rgb = HEAD1 if level == 1 else HEAD2
         r.font.name = "Calibri"
+        r.font.size = Pt(17 if level == 1 else 13.5)
+        r.font.bold = True
+    p.paragraph_format.space_before = Pt(16 if level == 1 else 10)
+    p.paragraph_format.space_after = Pt(6)
+    # bookmark so the contents page can jump here
+    _bm["id"] += 1
+    bid = str(_bm["id"])
+    start = OxmlElement("w:bookmarkStart")
+    start.set(qn("w:id"), bid)
+    start.set(qn("w:name"), slug(text))
+    end = OxmlElement("w:bookmarkEnd")
+    end.set(qn("w:id"), bid)
+    p._p.insert(0, start)
+    p._p.append(end)
+    return p
+
+
+def toc_entry(text, anchor, level=1):
+    p = doc.add_paragraph()
+    p.paragraph_format.space_after = Pt(3)
+    if level == 2:
+        p.paragraph_format.left_indent = Inches(0.3)
+    hl = OxmlElement("w:hyperlink")
+    hl.set(qn("w:anchor"), anchor)
+    run = OxmlElement("w:r")
+    rPr = OxmlElement("w:rPr")
+    sz = OxmlElement("w:sz"); sz.set(qn("w:val"), "22" if level == 1 else "19")
+    col = OxmlElement("w:color"); col.set(qn("w:val"), "374151")
+    rPr.append(col); rPr.append(sz)
+    run.append(rPr)
+    t = OxmlElement("w:t"); t.text = text
+    run.append(t)
+    hl.append(run)
+    p._p.append(hl)
     return p
 
 
@@ -124,6 +176,45 @@ for line in ["Barun Gurung  ·  20349397",
 
 doc.add_page_break()
 
+# ------------------------------------------------------------------ contents
+h("Contents", 1)
+TOC = [
+    ("1. Executive summary", 1),
+    ("2. Introduction", 1),
+    ("     2.1 The question", 2),
+    ("     2.2 Why this question, and why these stocks", 2),
+    ("     2.3 What the project delivers", 2),
+    ("3. Data collection", 1),
+    ("     3.1 News headlines", 2),
+    ("     3.2 Prices", 2),
+    ("     3.3 Congressional disclosures", 2),
+    ("     3.4 Collecting responsibly", 2),
+    ("     3.5 What we did not collect", 2),
+    ("4. From headlines to a testable panel", 1),
+    ("     4.1 Attribution and deduplication", 2),
+    ("     4.2 Scoring with FinBERT", 2),
+    ("     4.3 Weekly aggregation and the panel", 2),
+    ("     4.4 The dashboard", 2),
+    ("5. Tests and results", 1),
+    ("     5.1 Same-week and next-week correlation", 2),
+    ("     5.2 Cross-sectional information coefficient", 2),
+    ("     5.3 The trading test", 2),
+    ("     5.4 Trend plus tone", 2),
+    ("     5.5 Robustness", 2),
+    ("     5.6 What the tests do not say", 2),
+    ("6. Do disclosed trades carry information?", 1),
+    ("7. Discussion: what problem does this solve?", 1),
+    ("     7.1 What would change the conclusion", 2),
+    ("8. Limitations", 1),
+    ("9. Conclusion", 1),
+    ("References", 1),
+]
+for label, lvl in TOC:
+    clean = label.strip()
+    toc_entry(clean, slug(clean), lvl)
+
+doc.add_page_break()
+
 # ------------------------------------------------------------------ 1 exec summary
 h("1. Executive summary", 1)
 
@@ -177,7 +268,10 @@ para("Two artefacts. A reproducible analysis notebook, in which every number in 
 h("3. Data collection", 1)
 
 para("Four sources were used. Three provide the analysis inputs; the fourth is a separate exercise in reaching "
-     "government data.")
+     "government data. Figure 1 shows how they fit together.")
+
+figure(BASE / "slides" / "architecture_light3.png",
+       "Figure 1. The pipeline: four sources, one processing chain, two outputs.", width=6.3)
 
 h("3.1 News headlines", 2)
 para("News came from the GDELT DOC 2.0 API, queried per ticker over seven-day windows. The API caps a response "
@@ -274,6 +368,10 @@ para("Scoring ran at approximately 480 headlines per second on the laptop GPU, s
      "positive and 18.4% negative. Neutral dominance is the expected signature of a newswire, where most items "
      "report a fact rather than evaluate it.")
 
+figure(BASE / "slides" / "chart_narrative.png",
+       "Figure 2. Term frequency in positive and negative headlines. The same words dominate both sides, which is "
+       "why counting terms cannot give direction.", width=6.2)
+
 h("4.3 Weekly aggregation and the panel", 2)
 para("Daily tone is noisy: the number of headlines swings from a handful to several hundred, and a quiet day "
      "inverts the sign. Scores are therefore averaged by ticker and calendar week, with weeks ending Friday.")
@@ -281,6 +379,9 @@ para("Daily tone is noisy: the number of headlines swings from a handful to seve
 para("Returns are weekly log returns, computed from Friday close to Friday close. Log returns were chosen "
      "because they aggregate across weeks, which matters for the multi-week horizons in the robustness tests. "
      "Finally, the two are joined on ticker and week.")
+
+figure(BASE / "slides" / "chart_price_tone.png",
+       "Figure 3. NVIDIA price with its 50-day average, and the tone of each week's news beneath it.", width=5.8)
 
 para("One decision in that join deserves emphasis. Weeks with no news are kept, with a headline count of zero, "
      "rather than inheriting the previous week's tone. Carrying sentiment forward would manufacture agreement "
@@ -328,7 +429,7 @@ r = p.add_run("Table 2. Backtest over 101 weekly rebalances.")
 r.font.size = Pt(9); r.italic = True; r.font.color.rgb = MUTED
 
 figure(BASE / "slides" / "chart_evidence.png",
-       "Figure 1. Weekly information coefficient (left) and cumulative value of $1 for the trading rule against "
+       "Figure 4. Weekly information coefficient (left) and cumulative value of $1 for the trading rule against "
        "the benchmark (right).", width=6.2)
 
 h("5.4 Trend plus tone", 2)
@@ -376,7 +477,7 @@ para("Of the 1,620 trades, 683 could be matched to price data and a market windo
      "and Table 3.")
 
 figure(BASE / "slides" / "chart_disclosures.png",
-       "Figure 2. Excess return versus SPY before and after disclosure, with standard error bars.", width=5.6)
+       "Figure 5. Excess return versus SPY before and after disclosure, with standard error bars.", width=5.6)
 
 table(
     ["", "Before disclosure (trade to filing)", "After disclosure (filing + 30 days)"],
